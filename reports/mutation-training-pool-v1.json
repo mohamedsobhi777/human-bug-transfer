@@ -1,0 +1,80 @@
+{
+  "batches": [
+    {
+      "pool": "outputs/verified-mutations-v2",
+      "summary": {
+        "counts": {
+          "candidate_compile_failure": 3,
+          "candidates_considered": 481,
+          "invalid_candidate_inputs": 78,
+          "no_wrong_answer_witness": 129,
+          "public_execution_failure": 51,
+          "public_wrong_answer": 261,
+          "sample_passing_candidates": 166,
+          "unsupported_generator_command": 50,
+          "verified_inputs": 272
+        },
+        "problems_attempted": 12,
+        "retained_bugs": 37,
+        "role": "training_pool_construction",
+        "source_kind": "synthetic_mutation",
+        "status_counts": {
+          "no_retained_bugs": 2,
+          "verified": 10
+        }
+      },
+      "summary_sha256": "9d7e0e376b9338744395ad27d3c6cb28f9f0173b453853a393a48f12a52eac8a"
+    },
+    {
+      "pool": "outputs/verified-mutations-rest-v1",
+      "summary": {
+        "counts": {
+          "candidate_compile_failure": 25,
+          "candidates_considered": 2323,
+          "conflicting_sources": 3,
+          "generator_compile_failure": 1,
+          "invalid_candidate_inputs": 324,
+          "no_wrong_answer_witness": 553,
+          "public_execution_failure": 294,
+          "public_wrong_answer": 1263,
+          "reference_compile_failure": 8,
+          "reference_execution_failure": 7,
+          "sample_passing_candidates": 741,
+          "verified_inputs": 1457
+        },
+        "problems_attempted": 66,
+        "retained_bugs": 188,
+        "role": "training_pool_construction",
+        "source_kind": "synthetic_mutation",
+        "status_counts": {
+          "component_compile_failure": 1,
+          "no_retained_bugs": 13,
+          "no_source_proposals": 1,
+          "validator_negative_probe_accepted": 1,
+          "verified": 50
+        }
+      },
+      "summary_sha256": "2fe9c488d6ee02ddbd918222ccc4d76c3f8bddefa29bd2fb8df3165c763d7c07"
+    }
+  ],
+  "counts": {
+    "candidate_compile_failure": 28,
+    "candidates_considered": 2804,
+    "conflicting_sources": 3,
+    "generator_compile_failure": 1,
+    "invalid_candidate_inputs": 402,
+    "no_wrong_answer_witness": 682,
+    "public_execution_failure": 345,
+    "public_wrong_answer": 1524,
+    "reference_compile_failure": 8,
+    "reference_execution_failure": 7,
+    "sample_passing_candidates": 907,
+    "unsupported_generator_command": 50,
+    "verified_inputs": 1729
+  },
+  "note": "Counts precede symmetric stability filtering and token-context exclusions. Same-task matching yields 223 examples per source before stability filtering. No source-transfer training result.",
+  "problems_attempted": 78,
+  "retained_bugs": 225,
+  "role": "combined_mutation_training_pool",
+  "verified_problems": 60
+}

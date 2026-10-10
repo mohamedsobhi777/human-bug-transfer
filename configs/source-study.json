@@ -1,8 +1,16 @@
 {
   "shared_harness_repository": "https://github.com/mohamedsobhi777/counterexample-search-rl",
-  "shared_harness_commit": "0f5bd3b",
+  "shared_harness_commit": "98c0df2",
   "dataset_revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
-  "study_role": "development_source_audit",
-  "sources": ["human", "synthetic_mutation", "model_generated"],
-  "current_sources_available": ["human"]
+  "study_role": "verified_source_construction_and_matching",
+  "sources": [
+    "human",
+    "synthetic_mutation",
+    "model_generated"
+  ],
+  "current_sources_available": [
+    "human",
+    "synthetic_mutation"
+  ],
+  "source_screening": "Repeat stability audit required before final matched selection"
 }

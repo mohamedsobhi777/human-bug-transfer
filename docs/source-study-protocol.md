@@ -16,7 +16,7 @@ Policy: quarantine conflicting labels before source construction and verify ever
 6. Match samples per problem and report both example-count and token-budget controls.
 7. Split by problem before training; final human evaluation programs cannot appear in any training source.
 
-Only the **human source inventory** exists today. No synthetic pool or trained transfer result exists yet. The initial three-task pilot is for infrastructure validation, not the study dataset.
+Completed construction contains 441 human and 225 mutation records across 75 and 60 tasks respectively, before stability screening. Equal-count matching before stability filtering yields 223 examples per source on 60 tasks. Human repeat screening retains 440/441 records; mutation screening is running. No controlled transfer-training result exists yet. The initial three-task pilot is separate infrastructure development.
 
 ## Shared code
 
@@ -45,3 +45,5 @@ uv run python scripts/propose_mutations.py --verified-pool ../counterexample-sea
 The 12-task batch proposes mutations from one verified accepted parent per problem, using one binary-operator or small-integer edit. Its 603 proposals are not 603 verified bugs. This narrow mutation family and single-parent design are explicit limitations; they must not stand in for all synthetic errors. The matched-source audit selects equal counts on common problems deterministically by source hash. This controls problem coverage and example counts only, not token volume or difficulty. Model-generated sources and equal-token controls remain required for the intended study.
 
 The expanded mutation pass uses `configs/training-generator-commands-v1.json` in the shared repository. It preserves the argument lists used by the original human construction before the seeded shuffle and eight-command cap. The parser repair changes the lists for three training problems (425_A, 1391_C, 1369_D), so silently using the new lists would change this part of the source-construction comparison. All arguments still run directly in the generator sandbox, never through a shell.
+
+Future exports use the shared content-addressed statement repairs and the same public-pass-aware prompt for both sources. See the shared `docs/repaired-training-protocol.md`. The initial SFT development comparison jointly changed no training-source condition and is not evidence about human-versus-mutation transfer.
