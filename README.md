@@ -1,6 +1,6 @@
 # From Synthetic Bugs to Human Mistakes: Transfer in Counterexample Generation
 
-**Status:** verified human and mutation pools constructed; symmetric stability and tokenizer filtering yields 221 examples per source on 59 tasks. The first equal-example human-source training run is verified; mutation training is active. Controlled transfer results remain outstanding. See [current status](docs/status.md).
+**Status:** verified human and mutation pools constructed; symmetric stability and tokenizer filtering yields 221 examples per source on 59 tasks. Both equal-example source training runs are completed and verified; common held-out validation is starting. Controlled transfer results remain outstanding. See [current status](docs/status.md).
 
 ## Research question
 

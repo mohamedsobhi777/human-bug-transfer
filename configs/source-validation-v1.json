@@ -1,0 +1,42 @@
+{
+  "role": "source_transfer_validation_protocol",
+  "stage": "development_validation",
+  "selection": "Final three-epoch checkpoint selected before validation; no final-test execution.",
+  "comparison": "Equal examples and per-problem counts; unequal input and target tokens.",
+  "primary_outcome": "Equal-weight problem-mean discovery of verified normal-exit wrong answers on held-out human programs.",
+  "initial_attempts": 1,
+  "continuation": "Existing four-attempt feedback protocol; report attempt prefixes separately.",
+  "inference_harness_commit": "436ff89618fab8b69c9dc808134806456fea73de",
+  "inference_script_sha256": "f3dd752cd0b671cc51d5ff45f57dca2f92751c6dde6dcab72c29e49871c02ad9",
+  "judge_script_sha256": "db8a007a6924c1953a2371b38df4ff68c954b3d0bea708e78801e208d34e2f37",
+  "conditions": {
+    "human": {
+      "adapter_sha256": "3f1cdfbb4ba58092233296c15b1dec8edb2bc41dcfaf528c9e34317a2839b695",
+      "round_manifest_sha256": "2e75e11a84c942c6bdbcf6b0614b955ffeb680041bab16aff01135375a382ca3",
+      "requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+      "training_report_sha256": "02a5cb346726b8037ce7301738f173fb1cc7bb9066311f9f1b5e27e2a304a727"
+    },
+    "mutation": {
+      "adapter_sha256": "0c80d457b8b8908d504fa4f0412f69b7d71f05a2b87011cee7e72c50876af461",
+      "round_manifest_sha256": "72cbd42daea51cab4dfb4f27a3c1b6ecf57e29fe90e8ecb89bf3e2e7df522b8a",
+      "requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+      "training_report_sha256": "708af396aa9399e00f35c653c79cd1663d48558b88c8978f0e6f1326be3cee68"
+    }
+  },
+  "generation_config": {
+    "enable_thinking": false,
+    "initial_attempts": 1,
+    "max_context_tokens": 16384,
+    "max_input_bytes": 8192,
+    "max_new_tokens": 2048,
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "temperature": 0.7,
+    "top_k": 20,
+    "top_p": 0.8
+  },
+  "seed": 20261010,
+  "eligible": 112,
+  "source_export_manifest_sha256": "21b94f5ceb9e3a5c8f5895da131876bfa19566bb9813272a483148d2561452cf",
+  "stability_summary_sha256": "11ec42f57b3745c27b9e4f7b50150c6ed4b3bd5a7cf25d08c42fa1d505a353f4"
+}
