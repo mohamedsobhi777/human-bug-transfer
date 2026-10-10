@@ -63,3 +63,11 @@ Mutation-target completed 67 steps / one epoch in 196.7918 training seconds (197
 Independent local verification confirms every ordered GPU token-audit occurrence, all 504 finite adapter tensors and 252 nonzero LoRA-B tensors, and exact exposure: 266 forwards/examples, 442,456 full tokens, 78,267 target tokens. Canonical report: `reports/source-mutation-target-cap-v1.json`; W&B `rmlvdrg6`. Its 112-request first-attempt evaluation is prepared, with no inference outcome yet.
 
 Preserved the completed remote bundle at `/content/source-mutation-target-completed-v1` and launched human-full independently from the original base. Expected human-full exposure is 664 occurrences, 999,821 full tokens and 81,759 target tokens over 166 steps. Mutation-full remains pending. These token-cap controls do not equalize optimizer steps, both token axes, or wall time.
+
+## 2026-10-10: human full-token control verified; mutation full-token control launched
+
+Human-full completed 166 steps / one epoch in 457.9928 training seconds (459.1455 including final checks/saving), loss 0.9598384, peak allocated GPU memory 20,619,537,408 bytes. A terminal CLI observation timeout did not terminate the training: the existing VM contained completed artifacts, which were verified and archived without restarting. Downloaded archive SHA-256: `b206e78a3a4d5e18e987bf887a24974c771a367c29eb1ca06ab54c15404b1452`; adapter SHA-256: `a0c6bfd6476be54e84972893a718f28a0c8bcb2b85a62643d93ddcb330eb0f06`.
+
+All ordered token-audit occurrences, completion hashes, 504 finite adapter tensors and 252 nonzero LoRA-B tensors pass local verification. Actual exposure matches exactly: 664 forwards/examples, 999,821 full tokens and 81,759 target tokens. Canonical report: `reports/source-human-full-cap-v1.json`; W&B `zbfdohyp`. Prepared the common 112-request evaluation; no inference result yet.
+
+Preserved the completed bundle at `/content/source-human-full-completed-v1` and launched mutation-full from the original pinned base. Its frozen expected exposure is 606 occurrences, 999,625 full tokens and 155,037 target tokens over 152 optimizer steps. The three completed checkpoints and this fourth run remain subject to common held-out inference, independent judging and positive-finding audits.
