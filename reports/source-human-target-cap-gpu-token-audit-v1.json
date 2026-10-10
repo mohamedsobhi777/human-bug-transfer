@@ -1,0 +1,15 @@
+{
+  "role": "source_token_cap_gpu_token_audit",
+  "condition": "human-target",
+  "session": "icips-token-controls-v1",
+  "occurrences": 661,
+  "unique_examples": 221,
+  "unique_problems": 59,
+  "included": 661,
+  "full_tokens": 991085,
+  "target_tokens": 77408,
+  "expected_sha256": "966bfdb8ecc475251eea6635c420738b5149dda19f73c20faa8cee8e86c2890e",
+  "observed_sha256": "e377e1acd7f671e00331858f0d759cefb105950d853cb3c255a536d91983f4a0",
+  "ordered_occurrences_match": true,
+  "note": "Tokenization check only, not training completion or validation evidence."
+}

@@ -1,0 +1,14 @@
+{
+  "role": "training_exposure_hook_check",
+  "trainer_sha256": "48771ea88559bd360d0eb8059de89936de8f97af16235e7c853a9ac3d1d17707",
+  "torch": "2.11.0+cu130",
+  "counter": {
+    "forwards": 2,
+    "examples": 4,
+    "input_tokens": 10,
+    "target_tokens": 6
+  },
+  "excludes_padding_and_ignored_labels": true,
+  "excludes_eval": true,
+  "checkpoint_backward_not_double_counted": true
+}

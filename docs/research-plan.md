@@ -38,7 +38,7 @@ This paper studies data provenance and transfer, not a new RL algorithm. It is c
 
 ## Resources
 
-RTX 4090 Laptop GPU, approximately USD 700 Nebius credits, and Colab Pro are available. The user is open to expanding compute. Shared Qwen3-4B supervised development baselines have completed on a Colab A100. Source-controlled training remains outstanding; current matched sets and token budgets are recorded in `docs/status.md`.
+RTX 4090 Laptop GPU, approximately USD 700 Nebius credits, and Colab Pro are available. The user is open to expanding compute. Shared Qwen3-4B supervised development baselines have completed on a Colab A100. Both equal-example source conditions and their first validation are complete; token-budget controls are now prepared, with the first run launched. Current matched sets and token budgets are recorded in `docs/status.md`.
 
 ## Initial related work
 

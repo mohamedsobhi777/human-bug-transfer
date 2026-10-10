@@ -21,3 +21,9 @@ Next: explicit full-token/target-token controls, model-generated sources, repeat
 - [Human training](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/1b7tja7g)
 - [Mutation training](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/jh0grsaz)
 - [Human validation audit](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/tda5xcot)
+
+## Token-budget controls launched
+
+Four conditions are frozen in `reports/source-token-caps-preparation-v1.json` and `docs/token-budget-controls-v1.md`: human/mutation under 80,000 target-token or 1,000,000 full-sequence-token caps. Whole-example selection retains all 221 unique examples and 59 tasks in each condition; realized token counts and optimizer steps differ. These are common-cap, not exactly equal-token or equal-compute, controls.
+
+The first human-target run was launched on the separate `icips-token-controls-v1` A100 (Torch 2.11.0+cu130), from the original pinned base. Its downloaded GPU audit exactly matches all 661 ordered occurrences, with zero exclusions, 991,085 full tokens and 77,408 target tokens. The live frozen-trainer hook check passes for padding, evaluation and backward recomputation. These checks precede training completion; no new transfer outcome is claimed. The other three conditions have not started. Frozen bundles and preparation evidence are archived in [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/a0n8e9xj).
