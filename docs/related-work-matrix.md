@@ -20,3 +20,9 @@ This is an initial evidence-based positioning map, not a completed systematic re
 ## Still to extract
 
 Full training/inference configurations, released checkpoint licenses, exact dataset overlap, compute budgets, available validators, and whether prior work already runs the same training-source controls. These determine the final main-study protocol before expensive training.
+
+## Configuration extraction from the primary papers
+
+Agentic Verifier, sections 3.1–3.4 and 4.1: generates an executable input generator for a pair of programs; uses approximately 60K retained teacher trajectories to tune a continued-pretrained Qwen3-30B-A3B model, then GRPO with invalid/nondistinguishing/distinguishing rewards. Evaluation uses 512 tests per problem and solution-selection Best@8/64. Its teacher is Qwen3-235B-A22B-Thinking-2507. Our candidate-versus-reference setup and small-model budget curves differ, but this does not establish novelty. [Primary paper](https://arxiv.org/abs/2602.04254)
+
+ATGen, section 5.1 and appendix A.2: uses Qwen2.5-3B/7B-Instruct, veRL/GRPO, and GPT-4o-mini for adversarial code construction. **Appendix A.2 already compares sampled adversarial bugs against explicitly instructed synthetic bugs.** Therefore the second paper must cite this training-source ablation and go beyond it with matched problem/token controls and direct authentic-human evaluation. A simple synthetic-versus-realistic claim would be insufficient. [Primary paper](https://arxiv.org/abs/2510.14635)

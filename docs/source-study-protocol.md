@@ -27,3 +27,15 @@ python3 scripts/audit_sources.py --manifest ../counterexample-search-rl/data/man
 ```
 
 The source audit uses only standard Python and stores aggregate/per-problem counts, not contestant source code. Updating the shared harness pin must be intentional and recorded in the experiment log.
+
+## AST mutation implementation
+
+`src/bugtransfer/mutations.py` uses pinned tree-sitter C++ parsing to locate binary operators and small numeric literals. Each proposal changes exactly one syntax location and records parent/source SHA-256, byte offsets, old/new tokens, and operator family. Comments and string literals (including raw strings) are not edited. Parse-error parents are excluded. Compilation and public-example/failure-witness checks occur downstream; no proposal is automatically labeled a bug.
+
+After the shared verified pool is ready:
+
+```bash
+uv sync --extra dev
+env -u PYTHONPATH uv run pytest -q
+uv run python scripts/propose_mutations.py --verified-pool ../counterexample-search-rl/outputs/verified-pool-v1 --problem-pool ../counterexample-search-rl/data/pool --output outputs/mutation-proposals-v1
+```
