@@ -1,0 +1,45 @@
+{
+  "role": "source_token_cap_inference_backup",
+  "condition": "human-target",
+  "archive_receipt": {
+    "role": "source_token_cap_inference_archive_receipt",
+    "condition": "human-target",
+    "archive_sha256": "abbb65652096c081c895a03ab5cfe7978c048056df67c108b95d351553b92a14",
+    "archive_bytes": 14362,
+    "inference_request_sha256": "6c3404f13edf952154e4933ca6cc60cb023248c0529d46bfcc4ca07295db6b17",
+    "completion": {
+      "examples": 112,
+      "predictions_sha256": "8fb57bec97065210a18dcad28c008531769516b280e823ebaa4cda208084af86"
+    },
+    "metadata_sha256": "0624e28ea565dc9fe6a87278dd4970ccedc12b60d5d034f1639302acb320e157",
+    "note": "Remote packaging checks only; independent local judging and positive audits remain required."
+  },
+  "metadata": {
+    "role": "episode_round_inference",
+    "requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "manifest_sha256": "6202def0b29ccb186413821eea1e3fa9597a235adc00ba7d02762e9ec281fc14",
+    "adapter_sha256": "f8379a2fc66c0822189690c8480a7064a29f5ad47956aee86a440471cc69aa57",
+    "parameters": {
+      "enable_thinking": false,
+      "initial_attempts": 1,
+      "max_context_tokens": 16384,
+      "max_input_bytes": 8192,
+      "max_new_tokens": 2048,
+      "model": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "round_index": 0,
+    "seed": 20261010,
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.11.0+cu130"
+  },
+  "examples": 112,
+  "generated_tokens": 11624,
+  "prompt_tokens": 132877,
+  "generation_seconds": 1134.2592982229935,
+  "truncated": 4,
+  "status": "Complete inference downloaded and locally verified; independent judging and positive audits not yet complete."
+}
