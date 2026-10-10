@@ -78,6 +78,28 @@ def filter_stable(pool, audit_root, roots):
     return retained
 
 
+def filter_token_eligible(pool, report):
+    if report['role'] != 'training_token_audit': raise ValueError('Not a training token audit')
+    candidates = {(r['id'], r['source_sha256']): r for records in pool.values() for r in records}
+    tokens = {}
+    for row in report['rows']:
+        key = row['id'], row['source_sha256']
+        if key in tokens or row['split'] != 'train': raise ValueError('Duplicate or held-out token record')
+        if (row['total_tokens'] != row['prompt_tokens']+row['target_tokens']
+                or row['included'] != (row['total_tokens'] <= report['max_length'])):
+            raise ValueError('Inconsistent token accounting')
+        tokens[key] = row
+    if candidates.keys() != tokens.keys(): raise ValueError('Token audit candidate sets differ')
+    if any(tokens[k]['source_kind'] != candidates[k]['source_kind'] for k in candidates):
+        raise ValueError('Token audit source kinds differ')
+    retained = {}
+    for key, row in candidates.items():
+        if tokens[key]['included']: retained.setdefault(row['id'], []).append(row)
+    if sum(map(len, retained.values())) != report['included_examples']:
+        raise ValueError('Token audit included count differs')
+    return retained
+
+
 def audit(human, mutation):
     common = sorted(human.keys() & mutation.keys())
     matched = []
@@ -109,16 +131,36 @@ if __name__ == '__main__':
     parser.add_argument('--mutation', type=Path, action='append', required=True)
     parser.add_argument('--human-stability', type=Path)
     parser.add_argument('--mutation-stability', type=Path)
+    parser.add_argument('--human-token-audit', type=Path)
+    parser.add_argument('--mutation-token-audit', type=Path)
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     if bool(args.human_stability) != bool(args.mutation_stability):
         parser.error('Apply stability filtering symmetrically to both sources')
+    if bool(args.human_token_audit) != bool(args.mutation_token_audit):
+        parser.error('Apply token eligibility filtering symmetrically')
     human = load_pools(args.human, 'human'); mutation = load_pools(args.mutation, 'synthetic_mutation')
     if args.human_stability:
         human = filter_stable(human, args.human_stability, args.human)
         mutation = filter_stable(mutation, args.mutation_stability, args.mutation)
+    token_audits = None
+    if args.human_token_audit:
+        token_audits = [json.loads(path.read_text()) for path in [args.human_token_audit, args.mutation_token_audit]]
+        for key in ['model', 'revision', 'max_length', 'prompt_variant', 'statement_repairs_sha256']:
+            if token_audits[0][key] != token_audits[1][key]: raise ValueError('Token protocol differs: '+key)
+        human = filter_token_eligible(human, token_audits[0])
+        mutation = filter_token_eligible(mutation, token_audits[1])
     report = audit(human, mutation)
     report['stability_filtered'] = bool(args.human_stability)
+    report['token_eligibility_filtered'] = bool(token_audits)
+    if token_audits:
+        report['token_audit_sha256'] = {str(path): digest(path) for path in [args.human_token_audit, args.mutation_token_audit]}
+        report['selected_token_counts'] = {}
+        for kind, token_audit in zip(['human', 'synthetic_mutation'], token_audits):
+            selected = {(r['id'], h) for r in report['matched'] for h in r['sources'][kind]}
+            chosen = [r for r in token_audit['rows'] if (r['id'], r['source_sha256']) in selected]
+            report['selected_token_counts'][kind] = {key: sum(r[key] for r in chosen)
+                for key in ['prompt_tokens', 'target_tokens', 'total_tokens']}
     report['input_summary_hashes'] = {
         str(root): digest(root/'summary.json') for root in args.human+args.mutation
     }

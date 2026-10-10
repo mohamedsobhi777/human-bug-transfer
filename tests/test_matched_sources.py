@@ -23,3 +23,14 @@ def test_stability_rejects_wrong_pool_before_selection(tmp_path):
     (audit/'metadata.json').write_text(json.dumps({'pools': []}))
     with pytest.raises(ValueError, match='provenance'):
         api['filter_stable']({}, audit, [root])
+
+
+def test_context_filter_precedes_source_selection():
+    pool = {'p': [{'id': 'p', 'source_sha256': 'a', 'source_kind': 'human'},
+                  {'id': 'p', 'source_sha256': 'b', 'source_kind': 'human'}]}
+    report = {'role': 'training_token_audit', 'max_length': 10, 'included_examples': 1,
+              'rows': [dict(pool['p'][0], split='train', prompt_tokens=9, target_tokens=2, total_tokens=11, included=False),
+                       dict(pool['p'][1], split='train', prompt_tokens=7, target_tokens=2, total_tokens=9, included=True)]}
+    assert api['filter_token_eligible'](pool, report) == {'p': [pool['p'][1]]}
+    report['rows'][0]['included'] = True
+    with pytest.raises(ValueError, match='accounting'): api['filter_token_eligible'](pool, report)

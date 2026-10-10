@@ -1,6 +1,6 @@
 {
   "shared_harness_repository": "https://github.com/mohamedsobhi777/counterexample-search-rl",
-  "shared_harness_commit": "98c0df2",
+  "shared_harness_commit": "9008fc360395c535b8f7d6afd4bb233a23283f97",
   "dataset_revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
   "study_role": "verified_source_construction_and_matching",
   "sources": [
@@ -12,5 +12,5 @@
     "human",
     "synthetic_mutation"
   ],
-  "source_screening": "Repeat stability audit required before final matched selection"
+  "source_screening": "Symmetric repeat audit and exact tokenizer-context filtering completed; token-budget-controlled training remains pending"
 }

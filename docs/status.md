@@ -1,19 +1,15 @@
 # Current source-transfer state — 2026-10-10
 
-No controlled transfer-training comparison has been completed. The separate paper remains conditional on an independent contribution.
+No controlled transfer-training comparison has been completed. The second paper remains conditional on an independent contribution.
 
-The shared initial human pool contains 441 records on 75 training tasks. A three-epoch human-source development SFT run completed on 439 context-eligible examples; this is a companion-project baseline, not a source-transfer result. Its validation is running.
+Human construction contains 441 records on 75 tasks; repeat screening retains 440. Mutation construction contains 225 records on 60 tasks, from the initial 37 and expanded 188. Symmetric repeat screening retains 223 mutations on 59 tasks; two 1361_E candidates changed eligibility. No audit errors occurred. Variable output tokens still occur in some consistently failing programs, so this is not proof of determinism.
 
-The validation pool has 114 initial records on 19 tasks; repeated execution retains 112. Two candidates changed eligibility, including an uninitialized-variable program that produced the expected public output only 9/20 times. The training audit retains consistent outcomes for 440/441 candidates; six have variable witness-output tokens. A separate validator probe confirmed a missing solvability constraint on an excluded task. Initial witness verification is not a complete validity or determinism proof.
+All 666 original human/mutation records and their reference hashes pass the exact-overlap screen against 37,614 held-out source hashes. Near duplicates and pretraining contamination are not excluded.
 
-## Source construction
+Stable, token-eligible matching yields **221 examples per source on 59 shared tasks**. See `reports/matched-sources-token-eligible-v1.json`. The shared exports are `outputs/sft-matched-human-v1` and `outputs/sft-matched-mutation-v1`. Human/mutation prompt tokens are 305,463/306,717, target tokens 27,245/58,366, and full-sequence tokens 332,708/365,083 per pass. This is an equal-example comparison, not equal-token training. Model-generated sources, budget-controlled training, and transfer evaluation remain outstanding.
 
-- Initial 12-task mutation batch: 603 proposals, 481 considered, 37 retained on 10 tasks.
-- Initial deterministic matching: 37 human and 37 mutation examples, equal counts per common task. Token volume and difficulty are not yet matched.
-- Expanded batch: 2,975 proposals from 63 additional verified accepted parents. Verification is running in the shared repository at `outputs/verified-mutations-rest-v1`.
-- The expanded run freezes original human generator argument lists to avoid changing test-generation settings after the parser repair. See `docs/source-study-protocol.md`.
-- Model-generated sources remain to be constructed. The initial 441 human records and 37 mutations pass the shared exact-overlap audit against 37,614 held-out source hashes. The export guard is implemented; the expanded batch still needs its retrospective audit. Stability filtering must apply consistently across sources.
+The shared repaired baseline uses fixed statement repairs and the public-pass-aware prompt. Its full-human development training is active on Colab `icips-sft-repaired-v1`; it is not a source-transfer result. Previous matched-prompt development validation gives SFT 13/112 versus base 6/112 under equal decoding caps and unequal actual token cost. Final-test programs remain unexecuted.
 
-Next: complete these audits and source pools, recompute common-task and equal-token selections, then run the controlled transfer comparisons and uncertainty analysis. Broader benchmarks, final-test evaluation, reproducibility release, and the demo remain outstanding. See the shared repository's `docs/status.md` for active job details.
+Next: run the controlled source conditions with explicit token-budget controls, construct model-generated sources, and measure transfer with repeated seeds and problem-cluster uncertainty. Keep the broader benchmark, reproducibility release, and demo in scope. See the shared repository's `docs/status.md` for active computation and artifact handling.
 
-Initial mutation evidence: https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/yqydxr4e
+Token-eligible matching and source-token evidence: https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/xhs85ncu
