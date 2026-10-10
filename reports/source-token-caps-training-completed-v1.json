@@ -1,0 +1,80 @@
+{
+  "role": "completed_source_token_cap_training_summary",
+  "preparation_report_sha256": "7ec69f2c5792cc68a0f26af13ca461cb678991bec024bfc76c2f7ec22ec91214",
+  "validation_protocol_sha256": "316a5b6c2c3d08dd449f1e1a66486f9ae773b9ff21ce63c1013f6c96d39e5140",
+  "conditions": {
+    "human-target": {
+      "training_report_sha256": "345a0fa0134cace0cef81221ad1420334fc805d721cf8f9131856695e4159745",
+      "adapter_sha256": "f8379a2fc66c0822189690c8480a7064a29f5ad47956aee86a440471cc69aa57",
+      "budget_axis": "target",
+      "budget": 80000,
+      "exposure": {
+        "forwards": 661,
+        "examples": 661,
+        "input_tokens": 991085,
+        "target_tokens": 77408
+      },
+      "optimizer_steps": 166,
+      "train_runtime_seconds": 448.5086,
+      "peak_allocated_bytes": 20620321792,
+      "finite_adapter_tensors": 504,
+      "unique_examples": 221,
+      "unique_problems": 59
+    },
+    "mutation-target": {
+      "training_report_sha256": "59bc06bc716096b6e45d9c8b55fd13f08871a4433431e1bb7ed4512ab6adf28f",
+      "adapter_sha256": "2481337e80fc6568c19d5b7a21d98d402c88deea67dd70c4118f2fd7c66862dc",
+      "budget_axis": "target",
+      "budget": 80000,
+      "exposure": {
+        "forwards": 266,
+        "examples": 266,
+        "input_tokens": 442456,
+        "target_tokens": 78267
+      },
+      "optimizer_steps": 67,
+      "train_runtime_seconds": 196.7918,
+      "peak_allocated_bytes": 23901016576,
+      "finite_adapter_tensors": 504,
+      "unique_examples": 221,
+      "unique_problems": 59
+    },
+    "human-full": {
+      "training_report_sha256": "62551f0cb4fa72341992024b468437a29de04c8b0f761dae43bfc9eaf96942eb",
+      "adapter_sha256": "a0c6bfd6476be54e84972893a718f28a0c8bcb2b85a62643d93ddcb330eb0f06",
+      "budget_axis": "full",
+      "budget": 1000000,
+      "exposure": {
+        "forwards": 664,
+        "examples": 664,
+        "input_tokens": 999821,
+        "target_tokens": 81759
+      },
+      "optimizer_steps": 166,
+      "train_runtime_seconds": 457.9928,
+      "peak_allocated_bytes": 20619537408,
+      "finite_adapter_tensors": 504,
+      "unique_examples": 221,
+      "unique_problems": 59
+    },
+    "mutation-full": {
+      "training_report_sha256": "13a7c2fc140e587df0c57c6f0f52171c5f6383cab9557638726bdb78e43e8d0c",
+      "adapter_sha256": "18209157032639ca4e2f98e9a546531cd429275329cb998e458cb7020eb7ffc7",
+      "budget_axis": "full",
+      "budget": 1000000,
+      "exposure": {
+        "forwards": 606,
+        "examples": 606,
+        "input_tokens": 999625,
+        "target_tokens": 155037
+      },
+      "optimizer_steps": 152,
+      "train_runtime_seconds": 442.0835,
+      "peak_allocated_bytes": 23901013504,
+      "finite_adapter_tensors": 504,
+      "unique_examples": 221,
+      "unique_problems": 59
+    }
+  },
+  "note": "All four downloaded checkpoints and exact measured exposures verified. Training evidence only; no transfer-performance conclusion."
+}

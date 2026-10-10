@@ -13,7 +13,7 @@
 \textbf{Research in progress: data audit only; no transfer results.}
 \end{center}
 \begin{abstract}
-Synthetic incorrect programs offer a scalable source of supervision for automated testing, but their value for finding real human mistakes remains an empirical question. We propose a controlled study of counterexample generators trained on mutated correct programs, model-generated incorrect programs, and authentic contestant submissions. Using a common model and training procedure, we will compare transfer to held-out human submissions while controlling problem overlap, training volume, and inference budgets. The planned analysis examines performance across problem families and audited bug categories, as well as artifacts introduced by each data-generation process. We intend to release reproducible split manifests, evaluation code, and redistributable data artifacts. In an initial single-seed development comparison with 221 examples per source, human-trained and mutation-trained models find counterexamples for 10 and 13 of 112 held-out human programs, respectively. Training target-token exposure differs by a factor of 2.14, and paired problem-level uncertainty includes zero. These preliminary results do not establish source superiority; training-budget controls and broader evaluation remain outstanding.
+Synthetic incorrect programs offer a scalable source of supervision for automated testing, but their value for finding real human mistakes remains an empirical question. We propose a controlled study of counterexample generators trained on mutated correct programs, model-generated incorrect programs, and authentic contestant submissions. Using a common model and training procedure, we will compare transfer to held-out human submissions while controlling problem overlap, training volume, and inference budgets. The planned analysis examines performance across problem families and audited bug categories, as well as artifacts introduced by each data-generation process. We intend to release reproducible split manifests, evaluation code, and redistributable data artifacts. In an initial single-seed development comparison with 221 examples per source, human-trained and mutation-trained models find counterexamples for 10 and 13 of 112 held-out human programs, respectively. Training target-token exposure differs by a factor of 2.14, and paired problem-level uncertainty includes zero. These preliminary results do not establish source superiority; training-budget-controlled transfer comparisons and broader evaluation remain outstanding.
 \end{abstract}
 \section{Motivation and Research Question}
 Which training bug sources produce counterexample generators that generalize to real human mistakes on unseen problems?
@@ -71,13 +71,37 @@ Mutation & 175,098 & 13 & 8,990 \\
 
 Mutation minus human yields an equal-weight problem-mean discovery difference of 2.63 percentage points. A paired bootstrap of 19 whole problem clusters with 10,000 draws gives a descriptive 95\% interval of $-5.26$ to 10.53 points. The interval includes zero. Generation takes 263.5 seconds for human training and 894.4 seconds for mutation training; both use 132,877 prompt tokens. Three mutation responses reach the fixed 2,048-token cap and remain fully charged. These results establish neither a general mutation-source advantage nor equal-budget transfer: training target exposure is about 2.14 times higher for mutations, and realized inference cost also differs. The final checkpoints and common evaluation protocol were fixed before validation outcomes. Equal-token controls, model-generated sources, repeated seeds, and broader evaluation remain required for an independent source-transfer contribution.
 
+\subsection{Training-budget controls}
+We train four fresh-base conditions under common caps of 80,000 target tokens or 1,000,000 full-sequence tokens. Complete examples are selected from deterministically shuffled passes until the next example would exceed the cap; expensive examples are not skipped. All conditions retain the same 221 unique examples per source and 59 problems. One epoch over each materialized multiset uses the trainer's seeded shuffle. Unused budget is smaller than the next example's cost. Budgets were chosen during development after the initial comparison; no new validation outcomes enter selection.
+
+All four runs are complete. Downloaded checkpoint and log hashes, every ordered GPU token-audit occurrence, and exact measured exposure pass verification. All 504 adapter tensors per condition are finite, with 252 nonzero LoRA-B tensors and zero context exclusions. Table~\ref{tab:token-caps} records actual training exposure and runtime. Similar target-token volume still entails different full-sequence volume and optimizer-step counts; similar full-sequence volume leaves substantially different target-token exposure. These common caps do not equalize both token axes, gradient contributions or compute. A short single-thread CPU optimizer-resume diagnostic ran alongside part of the mutation full-token run; wall times describe the observed sessions.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Measured training under common caps. Each condition retains 221 unique examples on 59 training problems.}
+\label{tab:token-caps}
+\begin{tabular}{lrrrrr}
+\hline
+Source & Occurrences & Steps & Full tokens & Target tokens & Seconds \\
+\hline
+\multicolumn{6}{l}{Target-token cap: 80,000} \\
+Human & 661 & 166 & 991,085 & 77,408 & 448.5 \\
+Mutation & 266 & 67 & 442,456 & 78,267 & 196.8 \\
+\hline
+\multicolumn{6}{l}{Full-sequence-token cap: 1,000,000} \\
+Human & 664 & 166 & 999,821 & 81,759 & 458.0 \\
+Mutation & 606 & 152 & 999,625 & 155,037 & 442.1 \\
+\hline
+\end{tabular}
+\end{table}
+
+All four conditions have a frozen common first-attempt evaluation on the same 112 programs, prompts, sampling settings and action limits. Mutation-minus-human comparisons will be reported separately for both budget axes, including realized generation costs and paired whole-problem uncertainty. The first inference run is underway; no transfer result from these four controls is available yet.
+
 \section{Limitations and Reproducibility}
 Reference implementations and input validators can contain errors. Disagreements will be investigated, and generated tests will not be labeled successful solely on the model's judgment. Problem-level splitting reduces experimental leakage but cannot guarantee absence of pretraining contamination. Data redistribution and model release depend on applicable licenses. We plan to release code, configurations, split manifests, and permitted model artifacts after validation.
 
 This paper studies data provenance and transfer, not a new RL algorithm. It is conditional on a substantial independent dataset or empirical finding; otherwise the study should be folded into the primary paper.
-
-\subsection{Frozen training-budget controls}
-We prepare four fresh-base conditions under common caps of 80,000 target tokens or 1,000,000 full-sequence tokens. Complete examples are selected from deterministically shuffled passes until the next example would exceed the cap; expensive examples are not skipped. All conditions retain the same 221 unique examples per source and 59 problems. One epoch over each materialized multiset uses the existing trainer's seeded shuffle. The target-cap human/mutation conditions contain 661/266 occurrences and 77,408/78,267 target tokens; the full-sequence-cap conditions contain 664/606 occurrences and 999,821/999,625 full-sequence tokens. Unused budget is smaller than the next example's cost. These are common-cap controls, not exactly equal-token or equal-compute experiments: optimizer steps, repeated exposure, and the other token axis differ. Budgets were chosen during development after the initial comparison; no new validation outcomes enter selection. Bundles and expected exposure are frozen. The human target-cap run completed 166 optimizer steps in 448.5 training seconds. Downloaded checkpoint and log hashes pass verification, all 504 adapter tensors are finite, and the GPU token audit exactly matches all 661 planned occurrences with zero exclusions. Measured exposure is exactly 991,085 full-sequence and 77,408 target tokens. The mutation target-cap run independently completed 67 steps in 196.8 training seconds, consuming exactly 266 occurrences, 442,456 full-sequence tokens and 78,267 target tokens, with zero exclusions. Its downloaded hashes, ordered GPU audit and all 504 finite adapter tensors also pass verification. Thus similar target-token exposure still entails different full-sequence exposure, optimizer-step counts and runtime. The human full-sequence-cap run also completed and passed the same checkpoint, token-audit and finite-weight checks: 166 steps in 458.0 training seconds, with exactly 664 occurrences, 999,821 full-sequence tokens and 81,759 target tokens. The mutation full-sequence-cap run has started independently from the original base; its completion remains pending. All four conditions have a frozen common first-attempt evaluation on the same 112 programs, prompts, sampling settings and action limits. Mutation-minus-human comparisons will be reported separately for both budget axes, including realized token costs and paired whole-problem uncertainty. No transfer result from these controls is available yet.
 
 \bibliographystyle{plain}
 \bibliography{references}
