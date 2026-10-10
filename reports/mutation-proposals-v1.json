@@ -1,0 +1,86 @@
+{
+  "limitations": [
+    "One verified accepted parent per problem.",
+    "Single AST operator or small-literal edits only.",
+    "Proposal counts are not verified bug counts."
+  ],
+  "problems": [
+    {
+      "id": "1007_E",
+      "parent_sha256": "49aebd4f4bdf4616d0d36d83edf8183dd72b81861a307324b80c43e1afa34398",
+      "unverified_mutations": 80
+    },
+    {
+      "id": "1012_B",
+      "parent_sha256": "9823096563e609ea4654d8671dd6d0b8d4ee206e93965493938f3bc4be805922",
+      "unverified_mutations": 31
+    },
+    {
+      "id": "1037_B",
+      "parent_sha256": "3220a1f345e0512d737cc12cb4b27f9fb869bd12a1b6489ce25d7d4144d8550f",
+      "unverified_mutations": 36
+    },
+    {
+      "id": "1065_F",
+      "parent_sha256": "a836b671067ffa67a5b07a3c80f334a242843c700651142feedd175814ae4feb",
+      "unverified_mutations": 52
+    },
+    {
+      "id": "1081_D",
+      "parent_sha256": "cbc208f2f43a1ec84175a3c543c4c6b106b753eed9d04422eff082f6d4bbf5ff",
+      "unverified_mutations": 27
+    },
+    {
+      "id": "1081_G",
+      "parent_sha256": "f0daf82c4adfabc5618ebaff7170a58a722729cd9f43f63e8fbc87ed47bdcf70",
+      "unverified_mutations": 80
+    },
+    {
+      "id": "1096_E",
+      "parent_sha256": "1b52b21858cc3eb8fec84b0027abf100b56753bba48d07dcb30d20912b8bf96e",
+      "unverified_mutations": 80
+    },
+    {
+      "id": "1101_A",
+      "parent_sha256": "267f1142702c957d4a82516d3d3bf0cdf0efad57879a77aea9d817f0ce6cffff",
+      "unverified_mutations": 26
+    },
+    {
+      "id": "1129_D",
+      "parent_sha256": "f480d9c14b332f788d437178fb00bcfbf320aba28024f97f5e5bac80de4f278e",
+      "unverified_mutations": 80
+    },
+    {
+      "id": "1136_D",
+      "parent_sha256": "802c8bf7fa9381c0697ffdca287191dcf9f59efe409d708d5b0d1d55211931ea",
+      "unverified_mutations": 43
+    },
+    {
+      "id": "1144_B",
+      "parent_sha256": "cbe6155634d20b5f891a7c694e734707e927272226bc96fe220a249f0489bcbf",
+      "unverified_mutations": 35
+    },
+    {
+      "id": "1165_A",
+      "parent_sha256": "c53c872032b9edf99cb0ae38c40c2c291b5ce9e0e22b443ce458322a0b1c25d4",
+      "unverified_mutations": 33
+    }
+  ],
+  "proposal_files_sha256": {
+    "1007_E.json": "052645c7a3959f96d7bba60a207ddb7c4148a498791f8db62cb7445a2b98938a",
+    "1012_B.json": "f2ddf36cbd9892904e1eeda3a96770fef87c31b2e8f59a321535a1c39588b060",
+    "1037_B.json": "7e3104ea18174ca1d051a0e05286db4922ca4c2dd0dac39c5206557053403580",
+    "1065_F.json": "5e7aa41bdde5fb3ad780505143be496b5aefccee99509be7d34e04dbcb8ee614",
+    "1081_D.json": "a940a560f7eb1f3c86bdc6573399496795c6943e4d3f3f22aed4e219db9fe1e6",
+    "1081_G.json": "1dd5d0115654af7068b7ae72a43ec2f117bc9dbd36c0fa8b931c47c6f0f1c233",
+    "1096_E.json": "a4fcf88d0fb2c28d407cc5f0e182891f0ae2b43447924489f12492a0aae740b8",
+    "1101_A.json": "fc698fa2a3eafaa64af408b5f3bb6c55e04766dfdfbd534c896a74cb5cacb4ab",
+    "1129_D.json": "2610cc5a65829f4251a0a5a3a91a79f1c53d03d98d13da0173e31acf2638e26b",
+    "1136_D.json": "f7c42f7f20f7084858b9f7d1c47b2aaa143df10f94715f69e529b1d73810c660",
+    "1144_B.json": "9377cfdfd7e0aca9d994a0d30da81782f5be16dc4e2685e151a29ee258d55fcc",
+    "1165_A.json": "64594db63d757437cd01364e111ad84c59ee519d7fc09f4afa633f77f7bcd861",
+    "summary.json": "e89ab9429dc941c6a97c086718ba70cee366d686b837f53fba4d1453e2498982"
+  },
+  "role": "unverified_source_proposals",
+  "total_proposals": 603
+}

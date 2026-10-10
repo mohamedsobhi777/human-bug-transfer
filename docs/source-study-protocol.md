@@ -39,3 +39,7 @@ uv sync --extra dev
 env -u PYTHONPATH uv run pytest -q
 uv run python scripts/propose_mutations.py --verified-pool ../counterexample-search-rl/outputs/verified-pool-v1 --problem-pool ../counterexample-search-rl/data/pool --output outputs/mutation-proposals-v1
 ```
+
+## First source-construction batch
+
+The 12-task batch proposes mutations from one verified accepted parent per problem, using one binary-operator or small-integer edit. Its 603 proposals are not 603 verified bugs. This narrow mutation family and single-parent design are explicit limitations; they must not stand in for all synthetic errors. The matched-source audit selects equal counts on common problems deterministically by source hash. This controls problem coverage and example counts only, not token volume or difficulty. Model-generated sources and equal-token controls remain required for the intended study.
