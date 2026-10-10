@@ -12,7 +12,7 @@ The validation pool has 114 initial records on 19 tasks; repeated execution reta
 - Initial deterministic matching: 37 human and 37 mutation examples, equal counts per common task. Token volume and difficulty are not yet matched.
 - Expanded batch: 2,975 proposals from 63 additional verified accepted parents. Verification is running in the shared repository at `outputs/verified-mutations-rest-v1`.
 - The expanded run freezes original human generator argument lists to avoid changing test-generation settings after the parser repair. See `docs/source-study-protocol.md`.
-- Model-generated sources remain to be constructed. New generated code must be checked against all held-out source hashes before training. Stability filtering must apply consistently across sources.
+- Model-generated sources remain to be constructed. The initial 441 human records and 37 mutations pass the shared exact-overlap audit against 37,614 held-out source hashes. The export guard is implemented; the expanded batch still needs its retrospective audit. Stability filtering must apply consistently across sources.
 
 Next: complete these audits and source pools, recompute common-task and equal-token selections, then run the controlled transfer comparisons and uncertainty analysis. Broader benchmarks, final-test evaluation, reproducibility release, and the demo remain outstanding. See the shared repository's `docs/status.md` for active job details.
 
