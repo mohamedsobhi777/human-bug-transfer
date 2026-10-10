@@ -1,0 +1,45 @@
+{
+  "role": "source_token_cap_inference_backup",
+  "condition": "mutation-target",
+  "archive_receipt": {
+    "role": "source_token_cap_inference_archive_receipt",
+    "condition": "mutation-target",
+    "archive_sha256": "9f1102b9651356e1d1e9749aafa90948f714db9a9de474f9feb8f26770f29f95",
+    "archive_bytes": 14482,
+    "inference_request_sha256": "2f82e8db77108b0fbb12e8dea597c36a0ad4fb53a4313dd880fe6d2d5451cf15",
+    "completion": {
+      "examples": 112,
+      "predictions_sha256": "b5d3edbed5581a8e9f7cf197b0edefd26ec9fe58209474332dd133170daee92c"
+    },
+    "metadata_sha256": "5eeef7f82843d7aebfd8eb5b6d1ee566bcca1a3dad6f185ced78de60417b60a0",
+    "note": "Remote packaging checks only; independent local judging and positive audits remain required."
+  },
+  "metadata": {
+    "role": "episode_round_inference",
+    "requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "manifest_sha256": "46e342b984348274a05349e988a40f51126defeabdade7696f73bb14850597bb",
+    "adapter_sha256": "2481337e80fc6568c19d5b7a21d98d402c88deea67dd70c4118f2fd7c66862dc",
+    "parameters": {
+      "enable_thinking": false,
+      "initial_attempts": 1,
+      "max_context_tokens": 16384,
+      "max_input_bytes": 8192,
+      "max_new_tokens": 2048,
+      "model": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "round_index": 0,
+    "seed": 20261010,
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.11.0+cu130"
+  },
+  "examples": 112,
+  "generated_tokens": 9555,
+  "prompt_tokens": 132877,
+  "generation_seconds": 942.1446412230034,
+  "truncated": 3,
+  "status": "Completed inference locally hash-verified; judging active and positive audit pending."
+}
