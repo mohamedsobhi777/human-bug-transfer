@@ -1,7 +1,9 @@
 # Current state — 2026-10-10
 
-The source audit is implemented and logged to the private W&B project. The manuscript includes the measured label conflicts and updated prior work. No transfer training has started; synthetic and model-generated source pools remain to be built.
+Both private repositories and Overleaf manuscripts are maintained. No transfer training has started.
 
-Use the shared repository's `docs/status.md` for the execution roadmap. The shared pilot found strong public-example bias, so future source eligibility requires passing valid public examples before retaining a witnessed wrong-answer program. Do not reuse the three-task development pilot as the main evaluation set.
+The shared CodeContests+ pool has 121 metadata-eligible tasks (78 train / 20 validation / 23 test), excluding the three development tasks. The first 12 training tasks yielded 72 human-source bugs that pass public examples and have independently checked wrong-answer witnesses. Cross-partition exact sources are quarantined. Held-out programs have not been executed.
 
-Next: establish a scalable validated problem pool, then construct matched human, mutation, and model-generated sources. Full SFT/RL and transfer experiments, benchmark expansion, and the public demo remain outstanding.
+The AST mutation pipeline produced 603 proposals from verified accepted parents on these same 12 tasks. It records source/parent hashes, edit locations, and operators. Three mutation tests pass. Proposals are being checked by the shared eligibility harness; they are not yet training examples.
+
+Next: finish mutation verification, construct model-generated bugs, expand coverage, and match source conditions by problem and training volume. SFT/RL, held-out evaluation, comprehensive benchmarks, and the demo remain outstanding. See the shared repository's `docs/status.md` for the execution roadmap.
