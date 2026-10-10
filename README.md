@@ -1,6 +1,6 @@
 # From Synthetic Bugs to Human Mistakes: Transfer in Counterexample Generation
 
-**Status:** verified human and mutation pools constructed; symmetric stability and tokenizer filtering yields 221 examples per source on 59 tasks. Both equal-example source training runs are completed and verified; the first common held-out validation is complete. The first audited comparison finds 10/112 (human) and 13/112 (mutation), with uncertainty including zero and unequal token exposure; broader controls remain outstanding. See [current status](docs/status.md).
+**Status:** verified human and mutation pools constructed; symmetric stability and tokenizer filtering yields 221 examples per source on 59 tasks. Both equal-example source training runs are completed and verified; the first common held-out validation is complete. The first audited comparison finds 10/112 (human) and 13/112 (mutation), with uncertainty including zero and unequal token exposure; the subsequent common target-token-cap comparison finds 16/112 versus 4/112, favoring human training in that single-seed condition. Full-sequence-cap validation and broader controls remain outstanding. See [current status](docs/status.md).
 
 ## Research question
 

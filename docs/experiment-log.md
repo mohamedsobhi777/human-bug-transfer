@@ -93,3 +93,11 @@ The completed condition finds 16/112. All sixteen positives across ten tasks pas
 ## 2026-10-10: mutation target-cap inference secured
 
 All 112 predictions complete with 9,555 generated tokens, 132,877 prompt tokens, 942.1446 generation seconds and three capped actions. Archive SHA-256 `9f1102b9651356e1d1e9749aafa90948f714db9a9de474f9feb8f26770f29f95`, prediction SHA-256 `b5d3edbed5581a8e9f7cf197b0edefd26ec9fe58209474332dd133170daee92c`. The downloaded archive, metadata, completion and prediction hashes pass checks. Independent local judging is active; positive audits and the paired source contrast remain pending. W&B backup: https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/hne1glw0. The GPU is temporarily used for the primary study's successful resume diagnostic and first fresh training rollout; both full-sequence-cap evaluation bundles remain queued, with frozen settings unchanged.
+
+## 2026-10-10: target-token-cap paired comparison complete
+
+Mutation finds 4/112 and all four discoveries (1030E, 1053C, 1107D, 709E) pass independent checks and twenty repeat wrong answers. The comparison binds both complete training conditions, frozen validation manifests and exact audit coverage: human 16/112 versus mutation 4/112. Mutation-minus-human equal-problem mean is -10.9649 percentage points; descriptive paired whole-problem 95% interval [-21.9298, -2.6316], 10,000 draws over nineteen problems. An actual audit mutated to nineteen repeat wrong answers is rejected before writing a comparison.
+
+Canonical report `reports/source-target-cap-validation-audited-v1.json`. This common target cap leaves unequal occurrences (661/266), optimizer steps (166/67) and full-token exposure (991,085/442,456). Five pooled-count differences come from 379A. Single seed and development selection apply; no general source-quality or equal-compute claim follows. Full-sequence-budget controls, repeated seeds and model-generated source comparisons remain outstanding.
+
+Paired report, both findings audits, training reports and frozen evaluation config are archived at https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/vrrqf9sn.
