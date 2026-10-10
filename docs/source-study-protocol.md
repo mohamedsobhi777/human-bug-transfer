@@ -1,0 +1,29 @@
+# Source-transfer study: execution plan
+
+## Initial audit result
+
+The first CodeContests training shard contains 272 problems with both correct and incorrect C++ source pools, before compilation or witness verification. Exact source hashing identifies four C++ program hashes assigned both correct and incorrect labels within the same problem, across three problems. These are conflicts in dataset labels, not proof of original judge errors; compilation settings, verdict types, and source collection may explain them.
+
+Policy: quarantine conflicting labels before source construction and verify every retained wrong program with a valid wrong-answer witness. Do not train directly on imported verdict labels.
+
+## Controlled source construction
+
+1. Use a common problem pool for all source conditions.
+2. Select and verify correct seed programs independently of test performance.
+3. Produce bounded, reproducible source mutations with operator IDs and parent hashes. Mutations that fail compilation are a separate outcome, not semantic bugs.
+4. Generate candidate mistakes with a versioned model/prompt and record token cost. Do not assume generated code is incorrect; require witnesses.
+5. Sample human incorrect sources from the same problems, deduplicate, and quarantine conflicting labels.
+6. Match samples per problem and report both example-count and token-budget controls.
+7. Split by problem before training; final human evaluation programs cannot appear in any training source.
+
+Only the **human source inventory** exists today. No synthetic pool or trained transfer result exists yet. The initial three-task pilot is for infrastructure validation, not the study dataset.
+
+## Shared code
+
+Use `configs/source-study.json` to identify the harness revision. Run the shared environment's `scripts/audit_data.py`, then:
+
+```bash
+python3 scripts/audit_sources.py --manifest ../counterexample-search-rl/data/manifests/train-shard-00000.json
+```
+
+The source audit uses only standard Python and stores aggregate/per-problem counts, not contestant source code. Updating the shared harness pin must be intentional and recorded in the experiment log.

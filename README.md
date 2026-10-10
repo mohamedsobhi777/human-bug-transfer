@@ -1,6 +1,6 @@
 # From Synthetic Bugs to Human Mistakes: Transfer in Counterexample Generation
 
-**Status:** research setup and provisional manuscript; no experiments or results yet.
+**Status:** data audit implemented; no trained models or transfer results yet.
 
 ## Research question
 
@@ -27,3 +27,7 @@ This paper studies data provenance and transfer, not a new RL algorithm. It is c
 The manuscript uses a standard article layout for drafting. It is not yet formatted for conference submission. Author names and affiliations have not been supplied. The abstract is prospective and must be revised from verified results before submission.
 
 No public license has been selected yet. Dataset and model licenses will be checked before redistribution. A public demo and open-source release are planned for later.
+
+## Current executable work
+
+See [source-study protocol](docs/source-study-protocol.md) and [measured source audit](reports/source-audit.json). The audit identifies paired C++ source pools and quarantinable exact-label conflicts.

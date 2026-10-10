@@ -1,0 +1,2409 @@
+{
+  "role": "development_only",
+  "manifest_sha256": "a48599253413f6f3b468184376be4f64afe2cf959de6119476eb006bd26bf85b",
+  "problems": 342,
+  "problems_with_correct_and_incorrect_cpp": 272,
+  "problems_with_conflicting_cpp_labels": 3,
+  "conflicting_cpp_labels_within_problem": 4,
+  "deduplicated_within_problem_correct_cpp": 44696,
+  "deduplicated_within_problem_incorrect_cpp": 106571,
+  "synthetic_mutation_programs": 0,
+  "model_generated_programs": 0,
+  "execution_validated_by_this_audit": false,
+  "per_problem": [
+    {
+      "problem": "brcktsrm",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "comm3",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "gcd2",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "luckybal",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "prpaln",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "tf01",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1012_E. Cycle sort",
+      "correct_cpp": 107,
+      "incorrect_cpp": 266,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1037_E. Trips",
+      "correct_cpp": 198,
+      "incorrect_cpp": 195,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1060_A. Phone Numbers",
+      "correct_cpp": 227,
+      "incorrect_cpp": 196,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1081_G. Mergesort Strikes Back",
+      "correct_cpp": 122,
+      "incorrect_cpp": 47,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1101_A. Minimum Integer",
+      "correct_cpp": 227,
+      "incorrect_cpp": 198,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1129_D. Isolation",
+      "correct_cpp": 141,
+      "incorrect_cpp": 194,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1149_E. Election Promises",
+      "correct_cpp": 137,
+      "incorrect_cpp": 174,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1170_E. Sliding Doors",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1189_D1. Add on a Tree",
+      "correct_cpp": 104,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1208_D. Restore Permutation",
+      "correct_cpp": 162,
+      "incorrect_cpp": 203,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1227_D1. Optimal Subsequences (Easy Version)",
+      "correct_cpp": 134,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1250_B. The Feast and the Bus",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1269_E. K Integers",
+      "correct_cpp": 60,
+      "incorrect_cpp": 111,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1291_E. Prefix Enlightenment",
+      "correct_cpp": 98,
+      "incorrect_cpp": 99,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1311_F. Moving Points",
+      "correct_cpp": 240,
+      "incorrect_cpp": 280,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1334_D. Minimum Euler Cycle",
+      "correct_cpp": 173,
+      "incorrect_cpp": 198,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1354_F. Summoning Minions",
+      "correct_cpp": 154,
+      "incorrect_cpp": 194,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1374_E1. Reading Books (easy version)",
+      "correct_cpp": 256,
+      "incorrect_cpp": 303,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1398_A. Bad Triangle",
+      "correct_cpp": 198,
+      "incorrect_cpp": 200,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1421_B. Putting Bricks in the Wall",
+      "correct_cpp": 183,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "143_A. Help Vasilisa the Wise 2",
+      "correct_cpp": 191,
+      "incorrect_cpp": 205,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1466_F. Euclid's nightmare",
+      "correct_cpp": 87,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1490_G. Old Floppy Drive ",
+      "correct_cpp": 83,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1513_C. Add One",
+      "correct_cpp": 86,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1540_C1. Converging Array (Easy Version)",
+      "correct_cpp": 91,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "168_A. Wizards and Demonstration",
+      "correct_cpp": 303,
+      "incorrect_cpp": 296,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "188_G. Array Sorting",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "20_B. Equation",
+      "correct_cpp": 181,
+      "incorrect_cpp": 416,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "235_D. Graph Game",
+      "correct_cpp": 163,
+      "incorrect_cpp": 131,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "260_B. Ancient Prophesy",
+      "correct_cpp": 178,
+      "incorrect_cpp": 244,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "284_B. Cows and Poker Game",
+      "correct_cpp": 199,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "309_B. Context Advertising",
+      "correct_cpp": 139,
+      "incorrect_cpp": 247,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "331_E2. Deja Vu",
+      "correct_cpp": 67,
+      "incorrect_cpp": 146,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "354_E. Lucky Number Representation",
+      "correct_cpp": 170,
+      "incorrect_cpp": 179,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "379_A. New Year Candles",
+      "correct_cpp": 297,
+      "incorrect_cpp": 298,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "39_H. Multiplication Table",
+      "correct_cpp": 227,
+      "incorrect_cpp": 171,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "425_D. Sereja and Squares",
+      "correct_cpp": 164,
+      "incorrect_cpp": 196,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "44_B. Cola",
+      "correct_cpp": 202,
+      "incorrect_cpp": 186,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "470_F. Pairwise Sums",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "494_D. Birthday",
+      "correct_cpp": 181,
+      "incorrect_cpp": 300,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "519_B. A and B and Compilation Errors",
+      "correct_cpp": 485,
+      "incorrect_cpp": 400,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "545_C. Woodcutters",
+      "correct_cpp": 356,
+      "incorrect_cpp": 476,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "571_E. Geometric Progressions",
+      "correct_cpp": 78,
+      "incorrect_cpp": 273,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "593_C. Beautiful Function",
+      "correct_cpp": 121,
+      "incorrect_cpp": 293,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "615_A. Bulbs",
+      "correct_cpp": 211,
+      "incorrect_cpp": 194,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "634_C. Factory Repairs",
+      "correct_cpp": 353,
+      "incorrect_cpp": 330,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "663_A. Rebus",
+      "correct_cpp": 265,
+      "incorrect_cpp": 312,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "687_D. Dividing Kingdom II",
+      "correct_cpp": 187,
+      "incorrect_cpp": 184,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "70_C. Lucky Tickets",
+      "correct_cpp": 115,
+      "incorrect_cpp": 176,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "730_J. Bottles",
+      "correct_cpp": 153,
+      "incorrect_cpp": 223,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "754_E. Dasha and cyclic table",
+      "correct_cpp": 154,
+      "incorrect_cpp": 181,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "776_A. A Serial Killer",
+      "correct_cpp": 246,
+      "incorrect_cpp": 193,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "7_B. Memory Manager",
+      "correct_cpp": 229,
+      "incorrect_cpp": 450,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "820_D. Mister B and PR Shifts",
+      "correct_cpp": 89,
+      "incorrect_cpp": 138,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "846_E. Chemistry in Berland",
+      "correct_cpp": 145,
+      "incorrect_cpp": 261,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "868_A. Bark to Unlock",
+      "correct_cpp": 222,
+      "incorrect_cpp": 195,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "893_D. Credit Card",
+      "correct_cpp": 176,
+      "incorrect_cpp": 346,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "915_A. Garden",
+      "correct_cpp": 250,
+      "incorrect_cpp": 192,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "938_B. Run For Your Prize",
+      "correct_cpp": 218,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "963_B. Destruction of a Tree",
+      "correct_cpp": 259,
+      "incorrect_cpp": 306,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "990_E. Post Lamps",
+      "correct_cpp": 172,
+      "incorrect_cpp": 223,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "appu-and-sugarcane-farm",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "chandu-and-his-girlfriend-returns",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "discover-the-monk",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "golu-and-coins-1",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "list-sort",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "monks-choice-of-numbers-1",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "playing-with-substrings",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "roys-life-cycle",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "subtraction-game-theory-1",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "vowel",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "p02613 AtCoder Beginner Contest 173 - Judge Status Summary",
+      "correct_cpp": 199,
+      "incorrect_cpp": 2624,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02744 Panasonic Programming Contest 2020 - String Equivalence",
+      "correct_cpp": 191,
+      "incorrect_cpp": 3180,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02879 AtCoder Beginner Contest 144 - 9x9",
+      "correct_cpp": 200,
+      "incorrect_cpp": 1782,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03013 AtCoder Beginner Contest 129 - Typical Stairs",
+      "correct_cpp": 187,
+      "incorrect_cpp": 6086,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03153 KEYENCE Programming Contest 2019 - Connecting Cities",
+      "correct_cpp": 185,
+      "incorrect_cpp": 847,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03297 AtCoder Grand Contest 026 - rng_10s",
+      "correct_cpp": 122,
+      "incorrect_cpp": 2917,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03455 AtCoder Beginner Contest 086 - Product",
+      "correct_cpp": 199,
+      "incorrect_cpp": 3441,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03616 AtCoder Regular Contest 082 - Sandglass",
+      "correct_cpp": 194,
+      "incorrect_cpp": 714,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03774 AtCoder Beginner Contest 057 - Checkpoints",
+      "correct_cpp": 197,
+      "incorrect_cpp": 1541,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03943 AtCoder Beginner Contest 047 - Fighting over Candies",
+      "correct_cpp": 198,
+      "incorrect_cpp": 1358,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00035 Is it Convex?",
+      "correct_cpp": 185,
+      "incorrect_cpp": 348,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00167 Bubble Sort",
+      "correct_cpp": 199,
+      "incorrect_cpp": 119,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00323 Metal Recycling",
+      "correct_cpp": 55,
+      "incorrect_cpp": 40,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00493 Zig-Zag Numbers",
+      "correct_cpp": 140,
+      "incorrect_cpp": 188,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00680 KND Factory",
+      "correct_cpp": 23,
+      "incorrect_cpp": 34,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00822 Weather Forecast",
+      "correct_cpp": 81,
+      "incorrect_cpp": 142,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00953 Animal Companion in Maze",
+      "correct_cpp": 17,
+      "incorrect_cpp": 61,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01086 Short Phrase",
+      "correct_cpp": 194,
+      "incorrect_cpp": 131,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01222 Walk under a Scorching Sun",
+      "correct_cpp": 4,
+      "incorrect_cpp": 5,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01356 Nearest Station",
+      "correct_cpp": 49,
+      "incorrect_cpp": 204,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01538 Kakezan",
+      "correct_cpp": 195,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01694 Step Aerobics",
+      "correct_cpp": 200,
+      "incorrect_cpp": 130,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01838 Optimal Tournament",
+      "correct_cpp": 3,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "p01974 Pigeonhole principle",
+      "correct_cpp": 94,
+      "incorrect_cpp": 34,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02120 Cluster Network",
+      "correct_cpp": 5,
+      "incorrect_cpp": 5,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02260 Selection Sort",
+      "correct_cpp": 197,
+      "incorrect_cpp": 638,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02408 Finding Missing Cards",
+      "correct_cpp": 197,
+      "incorrect_cpp": 1725,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "cdva1502",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "dbyz15t",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "ig01",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "muffins3",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "rrcode",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "walk",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "101_C. Vectors",
+      "correct_cpp": 206,
+      "incorrect_cpp": 320,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1043_A. Elections",
+      "correct_cpp": 213,
+      "incorrect_cpp": 197,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1065_F. Up and Down the Tree",
+      "correct_cpp": 178,
+      "incorrect_cpp": 193,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1088_D. Ehab and another another xor problem",
+      "correct_cpp": 163,
+      "incorrect_cpp": 281,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1107_D. Compression",
+      "correct_cpp": 156,
+      "incorrect_cpp": 226,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1136_D. Nastya Is Buying Lunch",
+      "correct_cpp": 190,
+      "incorrect_cpp": 200,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1155_A. Reverse a Substring",
+      "correct_cpp": 223,
+      "incorrect_cpp": 200,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1176_F. Destroy it!",
+      "correct_cpp": 149,
+      "incorrect_cpp": 299,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1195_D2. Submarine in the Rybinsk Sea (hard edition)",
+      "correct_cpp": 96,
+      "incorrect_cpp": 101,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1211_I. Unusual Graph",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1236_A. Stones",
+      "correct_cpp": 209,
+      "incorrect_cpp": 197,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1253_F. Cheap Robot",
+      "correct_cpp": 147,
+      "incorrect_cpp": 195,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1277_E. Two Fairs",
+      "correct_cpp": 102,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1297_E. Modernization of Treeland",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1320_F. Blocks and Sensors",
+      "correct_cpp": 42,
+      "incorrect_cpp": 63,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "133_D. Piet",
+      "correct_cpp": 92,
+      "incorrect_cpp": 79,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1361_E. James and the Chase",
+      "correct_cpp": 123,
+      "incorrect_cpp": 229,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1382_A. Common Subsequence",
+      "correct_cpp": 231,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1402_A. Fancy Fence",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1424_N. BubbleSquare Tokens",
+      "correct_cpp": 40,
+      "incorrect_cpp": 23,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1446_D2. Frequency Problem (Hard Version)",
+      "correct_cpp": 90,
+      "incorrect_cpp": 112,
+      "conflicting_label_hashes": 2,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1470_E. Strange Permutation",
+      "correct_cpp": 76,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1497_D. Genius",
+      "correct_cpp": 86,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "151_C. Win or Freeze",
+      "correct_cpp": 174,
+      "incorrect_cpp": 306,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1547_C. Pair Programming",
+      "correct_cpp": 97,
+      "incorrect_cpp": 99,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "174_E. Ancient Berland Hieroglyphs",
+      "correct_cpp": 26,
+      "incorrect_cpp": 36,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "195_A. Let's Watch Football",
+      "correct_cpp": 226,
+      "incorrect_cpp": 201,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "219_A. k-String",
+      "correct_cpp": 195,
+      "incorrect_cpp": 205,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "242_C. King's Path",
+      "correct_cpp": 190,
+      "incorrect_cpp": 194,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "268_A. Games",
+      "correct_cpp": 258,
+      "incorrect_cpp": 194,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "290_D. Orange",
+      "correct_cpp": 195,
+      "incorrect_cpp": 188,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "316_B2. EKG",
+      "correct_cpp": 136,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "339_A. Helpful Maths",
+      "correct_cpp": 329,
+      "incorrect_cpp": 219,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "361_C. Levko and Array Recovery",
+      "correct_cpp": 250,
+      "incorrect_cpp": 316,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "385_A. Bear and Raspberry",
+      "correct_cpp": 219,
+      "incorrect_cpp": 196,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "405_E. Graph Cutting",
+      "correct_cpp": 117,
+      "incorrect_cpp": 99,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "433_A. Kitahara Haruki's Gift",
+      "correct_cpp": 193,
+      "incorrect_cpp": 290,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "455_C. Civilization",
+      "correct_cpp": 171,
+      "incorrect_cpp": 205,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "478_A. Initial Bet",
+      "correct_cpp": 195,
+      "incorrect_cpp": 220,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "500_C. New Year Book Reading",
+      "correct_cpp": 290,
+      "incorrect_cpp": 292,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "526_A. King of Thieves",
+      "correct_cpp": 428,
+      "incorrect_cpp": 377,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "551_B. ZgukistringZ",
+      "correct_cpp": 176,
+      "incorrect_cpp": 243,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "578_C. Weakness and Poorness",
+      "correct_cpp": 268,
+      "incorrect_cpp": 348,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "5_A. Chat Server's Outgoing Traffic",
+      "correct_cpp": 223,
+      "incorrect_cpp": 198,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "621_D. Rat Kwesh and Cheese",
+      "correct_cpp": 296,
+      "incorrect_cpp": 730,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "643_B. Bear and Two Paths",
+      "correct_cpp": 306,
+      "incorrect_cpp": 331,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "670_B. Game of Robots",
+      "correct_cpp": 220,
+      "incorrect_cpp": 202,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "691_D. Swaps in Permutation",
+      "correct_cpp": 204,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "716_D. Complete The Graph",
+      "correct_cpp": 69,
+      "incorrect_cpp": 358,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "737_A. Road to Cinema",
+      "correct_cpp": 267,
+      "incorrect_cpp": 284,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "760_F. Bacterial Melee",
+      "correct_cpp": 63,
+      "incorrect_cpp": 40,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "784_B. Kids' Riddle",
+      "correct_cpp": 163,
+      "incorrect_cpp": 205,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "805_A. Fake NP",
+      "correct_cpp": 220,
+      "incorrect_cpp": 201,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "830_A. Office Keys",
+      "correct_cpp": 266,
+      "incorrect_cpp": 301,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "851_B. Arpa and an exam about geometry",
+      "correct_cpp": 182,
+      "incorrect_cpp": 341,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "875_D. High Cry",
+      "correct_cpp": 98,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "89_C. Chip Play",
+      "correct_cpp": 226,
+      "incorrect_cpp": 256,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "920_E. Connected Components?",
+      "correct_cpp": 175,
+      "incorrect_cpp": 197,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "949_C. Data Center Maintenance",
+      "correct_cpp": 240,
+      "incorrect_cpp": 292,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "977_B. Two-gram",
+      "correct_cpp": 244,
+      "incorrect_cpp": 200,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "996_F. Game",
+      "correct_cpp": 95,
+      "incorrect_cpp": 45,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "battle-of-stalingrad-1",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "class-homework",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "even-from-end-1",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "hermione-vs-draco",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "magic-gcd",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "new-world-11",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "professor-sharma",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "sherlock-and-kgb",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "the-competitive-class-3",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "xenny-and-range-sums",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "p02652 AtCoder Grand Contest 045 - 01 Unbalanced",
+      "correct_cpp": 187,
+      "incorrect_cpp": 715,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02781 AtCoder Beginner Contest 154 - Almost Everywhere Zero",
+      "correct_cpp": 192,
+      "incorrect_cpp": 2962,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02916 AtCoder Beginner Contest 140 - Buffet",
+      "correct_cpp": 197,
+      "incorrect_cpp": 1923,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03052 diverta 2019 Programming Contest - Edge Ordering",
+      "correct_cpp": 60,
+      "incorrect_cpp": 163,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03194 CADDi 2018 for Beginners - Product and GCD",
+      "correct_cpp": 200,
+      "incorrect_cpp": 2507,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03343 AtCoder Regular Contest 098 - Range Minimum Queries",
+      "correct_cpp": 195,
+      "incorrect_cpp": 1572,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03503 AtCoder Beginner Contest 080 - Shopping Street",
+      "correct_cpp": 185,
+      "incorrect_cpp": 1669,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03664 AtCoder Regular Contest 078 - Mole and Abandoned Mine",
+      "correct_cpp": 181,
+      "incorrect_cpp": 406,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03819 AtCoder Regular Contest 068 - Snuke Line",
+      "correct_cpp": 181,
+      "incorrect_cpp": 992,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03986 AtCoder Grand Contest 005 - STring",
+      "correct_cpp": 197,
+      "incorrect_cpp": 2436,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00074 Videotape",
+      "correct_cpp": 198,
+      "incorrect_cpp": 207,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00206 Next Trip",
+      "correct_cpp": 200,
+      "incorrect_cpp": 161,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00365 Age Difference",
+      "correct_cpp": 71,
+      "incorrect_cpp": 34,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00573 Commuter Pass",
+      "correct_cpp": 20,
+      "incorrect_cpp": 9,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00720 Earth Observation with a Mobile Robot Team",
+      "correct_cpp": 19,
+      "incorrect_cpp": 73,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00860 The Morning after Halloween",
+      "correct_cpp": 43,
+      "incorrect_cpp": 190,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00991 Grid",
+      "correct_cpp": 86,
+      "incorrect_cpp": 110,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01123 Let's Move Tiles!",
+      "correct_cpp": 1,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "p01262 Adaptive Time Slicing Quantization",
+      "correct_cpp": 4,
+      "incorrect_cpp": 20,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01422 Beautiful Currency",
+      "correct_cpp": 162,
+      "incorrect_cpp": 211,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01576 Exciting Bicycle",
+      "correct_cpp": 5,
+      "incorrect_cpp": 41,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01738 Gravity Point",
+      "correct_cpp": 3,
+      "incorrect_cpp": 2,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01878 Destiny Draw",
+      "correct_cpp": 18,
+      "incorrect_cpp": 27,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02014 Rough Sorting",
+      "correct_cpp": 8,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "p02157 Shuffle 2",
+      "correct_cpp": 14,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "p02298 Is-Convex",
+      "correct_cpp": 190,
+      "incorrect_cpp": 168,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02445 Swap",
+      "correct_cpp": 146,
+      "incorrect_cpp": 8,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "bogosort",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "colarr",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "gameaam",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "lucky5",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "proposal",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "tech07",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1012_B. Chemical table",
+      "correct_cpp": 291,
+      "incorrect_cpp": 294,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1037_B. Reach Median",
+      "correct_cpp": 196,
+      "incorrect_cpp": 200,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "105_C. Item World",
+      "correct_cpp": 119,
+      "incorrect_cpp": 191,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1081_D. Maximum Distance",
+      "correct_cpp": 162,
+      "incorrect_cpp": 213,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1100_D. Dasha and Chess",
+      "correct_cpp": 29,
+      "incorrect_cpp": 520,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1129_A2. Toy Train",
+      "correct_cpp": 97,
+      "incorrect_cpp": 101,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1149_B. Three Religions",
+      "correct_cpp": 268,
+      "incorrect_cpp": 291,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1170_B. Bad Days",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1189_A. Keanu Reeves",
+      "correct_cpp": 208,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1208_A. XORinacci",
+      "correct_cpp": 239,
+      "incorrect_cpp": 197,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1227_A. Math Problem",
+      "correct_cpp": 217,
+      "incorrect_cpp": 193,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "124_D. Squares",
+      "correct_cpp": 127,
+      "incorrect_cpp": 119,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1269_B. Modulo Equality",
+      "correct_cpp": 181,
+      "incorrect_cpp": 239,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1291_B. Array Sharpening",
+      "correct_cpp": 183,
+      "incorrect_cpp": 210,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1311_C. Perform the Combo",
+      "correct_cpp": 356,
+      "incorrect_cpp": 277,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1334_A. Level Statistics",
+      "correct_cpp": 170,
+      "incorrect_cpp": 236,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1354_C2. Not So Simple Polygon Embedding",
+      "correct_cpp": 148,
+      "incorrect_cpp": 101,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1374_B. Multiply by 2, divide by 6",
+      "correct_cpp": 236,
+      "incorrect_cpp": 197,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1397_C. Multiples of Length",
+      "correct_cpp": 92,
+      "incorrect_cpp": 147,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1420_D. Rescue Nibel!",
+      "correct_cpp": 164,
+      "incorrect_cpp": 196,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1439_C. Greedy Shopping",
+      "correct_cpp": 229,
+      "incorrect_cpp": 323,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1466_C. Canine poetry",
+      "correct_cpp": 90,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1490_D. Permutation Transformation",
+      "correct_cpp": 86,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1512_G. Short Task",
+      "correct_cpp": 11,
+      "incorrect_cpp": 100,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "153_E. Euclidean Distance",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "167_C. Wizards and Numbers",
+      "correct_cpp": 266,
+      "incorrect_cpp": 380,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "188_D. Asterisks",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "209_B. Pixels",
+      "correct_cpp": 141,
+      "incorrect_cpp": 175,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "235_A. LCM Challenge",
+      "correct_cpp": 185,
+      "incorrect_cpp": 368,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "25_D. Roads not only in Berland",
+      "correct_cpp": 185,
+      "incorrect_cpp": 197,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "283_D. Cows and Cool Sequences",
+      "correct_cpp": 159,
+      "incorrect_cpp": 208,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "306_C. White, Black and White Again",
+      "correct_cpp": 141,
+      "incorrect_cpp": 184,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "331_D2. Escaping on Beaveractor",
+      "correct_cpp": 35,
+      "incorrect_cpp": 37,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "354_B. Game with Strings",
+      "correct_cpp": 136,
+      "incorrect_cpp": 329,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "378_C. Maze",
+      "correct_cpp": 91,
+      "incorrect_cpp": 115,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "39_E. What Has Dirichlet Got to Do with That?",
+      "correct_cpp": 149,
+      "incorrect_cpp": 288,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "425_A. Sereja and Swaps",
+      "correct_cpp": 281,
+      "incorrect_cpp": 297,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "449_D. Jzzhu and Numbers",
+      "correct_cpp": 195,
+      "incorrect_cpp": 194,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "470_C. Eval",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "494_A. Treasure",
+      "correct_cpp": 541,
+      "incorrect_cpp": 679,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "518_E. Arthur and Questions",
+      "correct_cpp": 158,
+      "incorrect_cpp": 367,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "544_E. Remembering Strings",
+      "correct_cpp": 253,
+      "incorrect_cpp": 246,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "571_B. Minimization",
+      "correct_cpp": 275,
+      "incorrect_cpp": 302,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "592_E. BCPC",
+      "correct_cpp": 97,
+      "incorrect_cpp": 577,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "614_C. Peter and Snow Blower",
+      "correct_cpp": 261,
+      "incorrect_cpp": 392,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "633_H. Fibonacci-ish II",
+      "correct_cpp": 149,
+      "incorrect_cpp": 244,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "662_C. Binary Table",
+      "correct_cpp": 287,
+      "incorrect_cpp": 289,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "687_A. NP-Hard Problem",
+      "correct_cpp": 273,
+      "incorrect_cpp": 314,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "709_E. Centroids",
+      "correct_cpp": 85,
+      "incorrect_cpp": 174,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "730_G. Car Repair Shop",
+      "correct_cpp": 176,
+      "incorrect_cpp": 197,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "754_B. Ilya and tic-tac-toe game",
+      "correct_cpp": 181,
+      "incorrect_cpp": 205,
+      "conflicting_label_hashes": 1,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "774_K. Stepan and Vowels",
+      "correct_cpp": 159,
+      "incorrect_cpp": 125,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "79_D. Password",
+      "correct_cpp": 157,
+      "incorrect_cpp": 225,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "820_A. Mister B and Book Reading",
+      "correct_cpp": 220,
+      "incorrect_cpp": 198,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "846_B. Math Show",
+      "correct_cpp": 170,
+      "incorrect_cpp": 237,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "867_D. Gotta Go Fast",
+      "correct_cpp": 40,
+      "incorrect_cpp": 50,
+      "conflicting_label_hashes": 1,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "893_A. Chess For Three",
+      "correct_cpp": 225,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "914_F. Substrings in a String",
+      "correct_cpp": 94,
+      "incorrect_cpp": 118,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "937_D. Sleepy Game",
+      "correct_cpp": 85,
+      "incorrect_cpp": 168,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "962_F. Simple Cycles Edges",
+      "correct_cpp": 163,
+      "incorrect_cpp": 196,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "990_B. Micro-World",
+      "correct_cpp": 208,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "ankit-and-race-team-10",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "chandu-and-daspal-2",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "digital-numbers",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "give-me-my-test-monk",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "lexicographically-preceding-permutation",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "monks-birthday-party",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "play-with-string",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "roy-and-wobbly-numbers",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "substrings-count-3",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "vibhu-and-his-mathematics",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "p02610 AIsing Programming Contest 2020 - Camel Train",
+      "correct_cpp": 181,
+      "incorrect_cpp": 1452,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02741 Panasonic Programming Contest 2020 - Kth Term",
+      "correct_cpp": 199,
+      "incorrect_cpp": 1282,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02876 AtCoder Grand Contest 040 - Balance Beam",
+      "correct_cpp": 59,
+      "incorrect_cpp": 358,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03010 diverta 2019 Programming Contest 2 - Diverta City",
+      "correct_cpp": 107,
+      "incorrect_cpp": 455,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03150 KEYENCE Programming Contest 2019 - KEYENCE String",
+      "correct_cpp": 200,
+      "incorrect_cpp": 2925,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03294 AtCoder Beginner Contest 103 - Modulo Summation",
+      "correct_cpp": 196,
+      "incorrect_cpp": 1749,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03452 AtCoder Regular Contest 090 - People on a Line",
+      "correct_cpp": 199,
+      "incorrect_cpp": 2140,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03612 AtCoder Beginner Contest 072 - Derangement",
+      "correct_cpp": 191,
+      "incorrect_cpp": 2019,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03771 AtCoder Grand Contest 012 - Camel and Oases",
+      "correct_cpp": 185,
+      "incorrect_cpp": 539,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p03940 AtCoder Grand Contest 007 - Shik and Game",
+      "correct_cpp": 195,
+      "incorrect_cpp": 1259,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00032 Plastic Board",
+      "correct_cpp": 198,
+      "incorrect_cpp": 263,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00163 Highway Toll",
+      "correct_cpp": 106,
+      "incorrect_cpp": 145,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00320 Cuboid",
+      "correct_cpp": 88,
+      "incorrect_cpp": 125,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00490 Best Pizza",
+      "correct_cpp": 199,
+      "incorrect_cpp": 282,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00676 KND is So Sexy",
+      "correct_cpp": 107,
+      "incorrect_cpp": 45,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00819 Unreliable Message",
+      "correct_cpp": 195,
+      "incorrect_cpp": 149,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p00950 Infallibly Crack Perplexing Cryptarithm",
+      "correct_cpp": 69,
+      "incorrect_cpp": 117,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01083 RedBlue",
+      "correct_cpp": 8,
+      "incorrect_cpp": 25,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01219 Private Teacher",
+      "correct_cpp": 29,
+      "incorrect_cpp": 43,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01353 Rabbit Plays Games!",
+      "correct_cpp": 70,
+      "incorrect_cpp": 271,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01535 Markup language has Declined",
+      "correct_cpp": 6,
+      "incorrect_cpp": 46,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01691 Disappear Drive",
+      "correct_cpp": 12,
+      "incorrect_cpp": 10,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01835 Donut Decoration",
+      "correct_cpp": 38,
+      "incorrect_cpp": 25,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p01970 The Diversity of Prime Factorization",
+      "correct_cpp": 61,
+      "incorrect_cpp": 48,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02117 Picnic",
+      "correct_cpp": 10,
+      "incorrect_cpp": 31,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02257 Prime Numbers",
+      "correct_cpp": 198,
+      "incorrect_cpp": 2072,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "p02405 Print a Chessboard",
+      "correct_cpp": 200,
+      "incorrect_cpp": 815,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "anuwta",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "chsparr",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "etmx05",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "laddu",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "pcsc1",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "stadium",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1007_E. Mini Metro",
+      "correct_cpp": 77,
+      "incorrect_cpp": 120,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1030_E. Vasya and Good Sequences",
+      "correct_cpp": 85,
+      "incorrect_cpp": 158,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1053_C. Putting Boxes Together",
+      "correct_cpp": 269,
+      "incorrect_cpp": 420,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1075_D. Intersecting Subtrees",
+      "correct_cpp": 88,
+      "incorrect_cpp": 99,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1096_E. The Top Scorer",
+      "correct_cpp": 165,
+      "incorrect_cpp": 180,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1117_F. Crisp String",
+      "correct_cpp": 152,
+      "incorrect_cpp": 159,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1144_B. Parity Alternated Deletions",
+      "correct_cpp": 210,
+      "incorrect_cpp": 198,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1165_A. Remainder",
+      "correct_cpp": 222,
+      "incorrect_cpp": 198,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1184_B3. The Doctor Meets Vader (Hard)",
+      "correct_cpp": 64,
+      "incorrect_cpp": 152,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1202_C. You Are Given a WASD-string...",
+      "correct_cpp": 165,
+      "incorrect_cpp": 296,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1219_H. Function Composition",
+      "correct_cpp": 32,
+      "incorrect_cpp": 81,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1244_C. The Football Season",
+      "correct_cpp": 236,
+      "incorrect_cpp": 516,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1264_A. Beautiful Regional Contest",
+      "correct_cpp": 277,
+      "incorrect_cpp": 297,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1285_C. Fadi and LCM",
+      "correct_cpp": 82,
+      "incorrect_cpp": 202,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1304_E. 1-Trees and Queries",
+      "correct_cpp": 162,
+      "incorrect_cpp": 200,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1328_F. Make k Equal",
+      "correct_cpp": 340,
+      "incorrect_cpp": 505,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1348_F. Phoenix and Memory",
+      "correct_cpp": 147,
+      "incorrect_cpp": 242,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1369_D. TediousLee",
+      "correct_cpp": 216,
+      "incorrect_cpp": 191,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1391_C. Cyclic Permutations ",
+      "correct_cpp": 217,
+      "incorrect_cpp": 199,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1413_F. Roads and Ramen",
+      "correct_cpp": 160,
+      "incorrect_cpp": 224,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1431_I. Cyclic Shifts",
+      "correct_cpp": 0,
+      "incorrect_cpp": 0,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": false
+    },
+    {
+      "problem": "1455_F. String and Operations",
+      "correct_cpp": 76,
+      "incorrect_cpp": 99,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "147_B. Smile House",
+      "correct_cpp": 153,
+      "incorrect_cpp": 191,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    },
+    {
+      "problem": "1506_F. Triangular Paths",
+      "correct_cpp": 86,
+      "incorrect_cpp": 99,
+      "conflicting_label_hashes": 0,
+      "paired_pool_available": true
+    }
+  ]
+}
