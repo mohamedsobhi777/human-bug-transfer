@@ -16,7 +16,7 @@ Policy: quarantine conflicting labels before source construction and verify ever
 6. Match samples per problem and report both example-count and token-budget controls.
 7. Split by problem before training; final human evaluation programs cannot appear in any training source.
 
-Completed construction contains 441 human and 225 mutation records across 75 and 60 tasks respectively, before stability screening. Equal-count matching before stability filtering yields 223 examples per source on 60 tasks. Human repeat screening retains 440/441 records; mutation screening is running. No controlled transfer-training result exists yet. The initial three-task pilot is separate infrastructure development.
+Completed construction contains 441 human and 225 mutation records across 75 and 60 tasks respectively, before stability screening. Equal-count matching before stability filtering yields 223 examples per source on 60 tasks. Human repeat screening retains 440/441 records; mutation screening retains 223/225. Symmetric tokenizer filtering and matching yield 221 examples per source on 59 tasks. Both controlled training conditions are complete and independently verified; first-attempt human-source validation is audited, and mutation-source validation is being judged. No paired source-effect result exists yet. The initial three-task pilot is separate infrastructure development.
 
 ## Shared code
 
@@ -57,3 +57,7 @@ Use the matched repaired-statement exports with 221 examples each on 59 identica
 The human condition has 332,708 full / 27,245 target tokens per epoch; mutation has 365,083 / 58,366. Instrument actual training forwards rather than describing dataset totals as measured compute. The frozen three-epoch expectation is 663 examples, 998,124 full / 81,735 target tokens for human and 1,095,249 / 175,098 for mutation. A mismatch invalidates the run. This is an equal-example comparison, not equal tokens, difficulty, or a complete source study. Model-generated sources, equal-token controls, repeated seeds, and held-out evaluation remain required.
 
 The harness pin advances from 9008fc3 to 01130ea to include strict training-coverage guards and measured token exposure. Training bundles preserve exact trainer bytes and hashes. This update does not change prior construction or matched selections.
+
+## Frozen source-comparison checks
+
+`scripts/compare_source_validation.py` binds both completed first-attempt states to `configs/source-validation-v1.json`, checks their original round hashes and independently verified training-report hashes, and requires the expected checkpoint for each source. It rejects a human checkpoint supplied as the mutation condition. The training recipes must match except for source identity, dataset/manifest hashes, and token exposure. It then uses the shared problem-cluster comparison with human as control and mutation as treatment. Positive-finding audits remain separate prerequisites for manuscript claims. Equal examples do not imply equal input or target tokens.
