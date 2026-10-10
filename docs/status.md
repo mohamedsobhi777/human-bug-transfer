@@ -1,15 +1,19 @@
-# Current state — 2026-10-10
+# Current source-transfer state — 2026-10-10
 
-Both private repositories and Overleaf manuscripts are maintained. No transfer training has started.
+No controlled transfer-training comparison has been completed. The separate paper remains conditional on an independent contribution.
 
-The shared CodeContests+ pool has 121 metadata-eligible tasks (78 train / 20 validation / 23 test), excluding the three development tasks. The first 12 training tasks yielded 72 human-source bugs that pass public examples and have independently checked wrong-answer witnesses. Cross-partition exact sources are quarantined. Shared validation construction has begun; final-test programs remain untouched.
+The shared initial human pool contains 441 records on 75 training tasks. A three-epoch human-source development SFT run completed on 439 context-eligible examples; this is a companion-project baseline, not a source-transfer result. Its validation is running.
 
-The AST mutation pipeline produced 603 proposals from verified accepted parents on these same 12 tasks. It records source/parent hashes, edit locations, and operators. Three mutation tests pass. Verification completed: 37 retained mutations on 10 tasks, out of 481 considered proposals. Two tasks yielded no qualifying mutation. The common-problem audit selects 37 examples per source; matching token volume and difficulty remains outstanding. See `reports/matched-sources-initial-v1.json`.
+The validation pool has 114 initial records on 19 tasks; repeated execution retains 112. Two candidates changed eligibility, including an uninitialized-variable program that produced the expected public output only 9/20 times. The training audit retains consistent outcomes for 440/441 candidates; six have variable witness-output tokens. A separate validator probe confirmed a missing solvability constraint on an excluded task. Initial witness verification is not a complete validity or determinism proof.
 
-Next: construct model-generated bugs, expand coverage, and match source conditions by problem and training volume. SFT/RL, held-out evaluation, comprehensive benchmarks, and the demo remain outstanding. See the shared repository's `docs/status.md` for the execution roadmap.
+## Source construction
 
-Mutation-construction W&B run: https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/yqydxr4e
+- Initial 12-task mutation batch: 603 proposals, 481 considered, 37 retained on 10 tasks.
+- Initial deterministic matching: 37 human and 37 mutation examples, equal counts per common task. Token volume and difficulty are not yet matched.
+- Expanded batch: 2,975 proposals from 63 additional verified accepted parents. Verification is running in the shared repository at `outputs/verified-mutations-rest-v1`.
+- The expanded run freezes original human generator argument lists to avoid changing test-generation settings after the parser repair. See `docs/source-study-protocol.md`.
+- Model-generated sources remain to be constructed. New generated code must be checked against all held-out source hashes before training. Stability filtering must apply consistently across sources.
 
-The shared validation audit found a concrete missing solvability constraint in the 1291_E validator; that task remains excluded. Validator acceptance is not a complete validity proof. Constraint auditing remains necessary before final benchmark claims.
+Next: complete these audits and source pools, recompute common-task and equal-token selections, then run the controlled transfer comparisons and uncertainty analysis. Broader benchmarks, final-test evaluation, reproducibility release, and the demo remain outstanding. See the shared repository's `docs/status.md` for active job details.
 
-Expanded source construction: the remaining human batch finished, bringing the shared pool to 441 records on 75 training problems. Another 2,975 mutation proposals were generated from the 63 newly verified reference parents. Verification is running in the primary repository at `outputs/verified-mutations-rest-v1`, using frozen generator arguments from the original human run to keep candidate test inputs comparable despite the parser repair. Results and matched selection must be recomputed after that batch completes.
+Initial mutation evidence: https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/yqydxr4e
