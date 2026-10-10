@@ -29,3 +29,7 @@ Prepared both evaluation conditions before observing either result. They share t
 ## 2026-10-10: matched human-source validation audited
 
 The independently trained 221-example human-source checkpoint completes all 112 first-attempt predictions. Predicted-file SHA-256 `61a60e50d39e88c198a97e9bb8fa67cb72dd6a83f215e4b0e7ff055cce8d6a74` is verified after downloading. Judging finds 10 wrong answers, 84 accepted, 15 invalid inputs, one malformed response, and two runtime errors. All ten discoveries pass bounded independent oracles and 20 repeat wrong-answer executions, including an exhaustive two-runner assignment oracle for 938_B. Costs: 2,641 generated tokens, 132,877 prompt tokens, and 263.5454 generation seconds. Mutation inference remains active; no paired source-effect claim is made.
+
+## 2026-10-10: mutation-source inference secured
+
+All 112 predictions are downloaded and match completion SHA-256 `daf472dc481629fdfe3eae16f8545a00af60a3b61c8ec07c1b04db93c0d94c92`. Costs are 8,990 generated tokens and 894.4476 seconds, including three 2,048-token capped outputs, all retained in accounting. The CLI observation timed out after success; remote hashes were checked and artifacts collected without rerunning inference. Local independent judging is active. The source-comparison wrapper rejects a real human checkpoint substituted for the mutation condition; its positive execution remains pending the completed mutation round.
