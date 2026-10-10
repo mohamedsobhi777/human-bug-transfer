@@ -1,0 +1,56 @@
+{
+  "role": "source_token_cap_validation_protocol",
+  "stage": "development_validation",
+  "selection": "Final one-epoch checkpoint from each frozen whole-example multiset; no new validation-dependent checkpoint selection.",
+  "primary_outcome": "Equal-weight problem-mean discovery of verified normal-exit wrong answers on held-out human programs.",
+  "initial_attempts": 1,
+  "continuation": "Further attempt prefixes are secondary and require an explicit continuation record; this comparison uses the complete first attempt.",
+  "inference_harness_commit": "4d493c7b1d65fdc28e059d11a9589706c0f5e4ff",
+  "inference_script_sha256": "f3dd752cd0b671cc51d5ff45f57dca2f92751c6dde6dcab72c29e49871c02ad9",
+  "judge_script_sha256": "db8a007a6924c1953a2371b38df4ff68c954b3d0bea708e78801e208d34e2f37",
+  "reference_round_manifest_sha256": "2e75e11a84c942c6bdbcf6b0614b955ffeb680041bab16aff01135375a382ca3",
+  "requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+  "generation_config": {
+    "enable_thinking": false,
+    "initial_attempts": 1,
+    "max_context_tokens": 16384,
+    "max_input_bytes": 8192,
+    "max_new_tokens": 2048,
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "temperature": 0.7,
+    "top_k": 20,
+    "top_p": 0.8
+  },
+  "seed": 20261010,
+  "eligible": 112,
+  "source_export_manifest_sha256": "21b94f5ceb9e3a5c8f5895da131876bfa19566bb9813272a483148d2561452cf",
+  "stability_summary_sha256": "11ec42f57b3745c27b9e4f7b50150c6ed4b3bd5a7cf25d08c42fa1d505a353f4",
+  "conditions": {
+    "human-target": {
+      "config_path": "configs/source-human-target-cap-v1.json",
+      "config_sha256": "7f08173856d8b5c0e2d6b4b0a6a9b961f1038dcdb8076d1d7c2d891a425e3ac4",
+      "training_request_sha256": "0088c8fff2d4e2966026e2b3e10c78f7f55659de5eb79469588ae07460bd62eb",
+      "training_verifier_sha256": "56835ef3d7c8c8b608f6413ab2261f9861fc0554f33aaed265b932f414c9be68"
+    },
+    "mutation-target": {
+      "config_path": "configs/source-mutation-target-cap-v1.json",
+      "config_sha256": "1205077262daecb31186b927c92e5cfef567891b22a45d2b8865bf01b8d194ca",
+      "training_request_sha256": "c17f3917a63efd2c964ca2c104e467ba511deba64c4cfeb39647507dbd2ecbef",
+      "training_verifier_sha256": "56835ef3d7c8c8b608f6413ab2261f9861fc0554f33aaed265b932f414c9be68"
+    },
+    "human-full": {
+      "config_path": "configs/source-human-full-cap-v1.json",
+      "config_sha256": "ad1b5fdb2dea2cec692c36536099a1a888a4e489432a5b11453a3170fc1bf0e6",
+      "training_request_sha256": "aa096a85502f3b50e86a3aeff3a2e5b3d707c7fbf11c035c1b7ea381f077b75f",
+      "training_verifier_sha256": "56835ef3d7c8c8b608f6413ab2261f9861fc0554f33aaed265b932f414c9be68"
+    },
+    "mutation-full": {
+      "config_path": "configs/source-mutation-full-cap-v1.json",
+      "config_sha256": "7687d1d5f4749ebb5786bce598d29b7b781a35a9881907dd42eea5e29f10410a",
+      "training_request_sha256": "26a7df10fe8196ec766765c292e0735ad267d8a9a25024c361c647e3d009724a",
+      "training_verifier_sha256": "56835ef3d7c8c8b608f6413ab2261f9861fc0554f33aaed265b932f414c9be68"
+    }
+  },
+  "analysis": "Compare mutation minus human separately within each budget axis using equal-weight problem means and a paired whole-problem bootstrap. Report all four conditions and realized training/generation costs; no source winner selection across the two contrasts. Single-seed development evidence, not final-test evidence. Every positive requires independent semantic checking and 20 normal-exit wrong-answer repeats."
+}
