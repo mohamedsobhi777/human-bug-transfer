@@ -1,0 +1,118 @@
+{
+  "role": "audited_source_token_cap_first_attempt",
+  "condition": "human-target",
+  "evaluation": {
+    "active": 96,
+    "by_problem": {
+      "1030_E": {
+        "eligible": 6,
+        "found": 0
+      },
+      "1053_C": {
+        "eligible": 6,
+        "found": 0
+      },
+      "1107_D": {
+        "eligible": 6,
+        "found": 2
+      },
+      "1129_A2": {
+        "eligible": 6,
+        "found": 0
+      },
+      "1195_D2": {
+        "eligible": 6,
+        "found": 0
+      },
+      "1227_A": {
+        "eligible": 6,
+        "found": 1
+      },
+      "1334_D": {
+        "eligible": 6,
+        "found": 2
+      },
+      "167_C": {
+        "eligible": 6,
+        "found": 0
+      },
+      "331_E2": {
+        "eligible": 6,
+        "found": 0
+      },
+      "379_A": {
+        "eligible": 6,
+        "found": 5
+      },
+      "39_H": {
+        "eligible": 6,
+        "found": 1
+      },
+      "425_D": {
+        "eligible": 6,
+        "found": 1
+      },
+      "544_E": {
+        "eligible": 6,
+        "found": 0
+      },
+      "662_C": {
+        "eligible": 6,
+        "found": 0
+      },
+      "709_E": {
+        "eligible": 6,
+        "found": 1
+      },
+      "820_A": {
+        "eligible": 6,
+        "found": 1
+      },
+      "915_A": {
+        "eligible": 4,
+        "found": 1
+      },
+      "938_B": {
+        "eligible": 6,
+        "found": 1
+      },
+      "990_E": {
+        "eligible": 6,
+        "found": 0
+      }
+    },
+    "eligible": 112,
+    "executions": {
+      "candidate_runs": 95,
+      "checker_runs": 188,
+      "reference_runs": 190,
+      "validator_runs": 108
+    },
+    "found": 16,
+    "generated_tokens": 11624,
+    "generation_seconds": 1134.2592982229935,
+    "judgments_sha256": "584a4670a744216f08984f97c83a9a8ee4b6e670194d5aa671397374194a60d2",
+    "note": "Cumulative development evaluation, conditional on construction and stability screening. Oracle failures earn no discovery credit. Independent semantic and repeat audits remain required for positive findings.",
+    "prompt_tokens": 132877,
+    "role": "validation_episode_progress",
+    "round_manifest_sha256": "629089039fcae680c7ff4ed15d18af654ac2b710e2ce1450f7040f276d4a82c3",
+    "rounds_completed": 1,
+    "status_counts": {
+      "accepted": 77,
+      "candidate_runtime_error": 2,
+      "invalid_input": 13,
+      "invalid_json": 4,
+      "wrong_answer": 16
+    }
+  },
+  "audit": {
+    "positive_findings": 16,
+    "audit_sha256": "d126949853006528e0f4dc3aae394c03d959da61bc41bb39b0f4318bf4cea101",
+    "audit_script_sha256": "9c8328db1592bb10e19f4b87edc4e6196641cc3c6ed6d86a927a52c18f64f7e7",
+    "all_findings_semantically_checked_and_repeated_20": true
+  },
+  "training_report_sha256": "345a0fa0134cace0cef81221ad1420334fc805d721cf8f9131856695e4159745",
+  "adapter_sha256": "f8379a2fc66c0822189690c8480a7064a29f5ad47956aee86a440471cc69aa57",
+  "source_validation_protocol_sha256": "316a5b6c2c3d08dd449f1e1a66486f9ae773b9ff21ce63c1013f6c96d39e5140",
+  "note": "Single completed condition on the fixed development cohort. Paired mutation result and token-cap source contrast remain incomplete; no source advantage is established."
+}
