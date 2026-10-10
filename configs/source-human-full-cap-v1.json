@@ -1,0 +1,29 @@
+{
+  "budget": 1000000,
+  "budget_axis": "full",
+  "epochs": 1,
+  "expected_dataset_sha256": "1579115aaac12dbab0fccb0f40ebc4d1e71b6c8b505d00914061b6a27c450e11",
+  "expected_excluded_examples": 0,
+  "expected_included_examples": 664,
+  "expected_manifest_sha256": "78384acf57bf5b505cac113f3836d277910779dc3c795a3c5e918dd41a6a5bf4",
+  "expected_optimizer_steps": 166,
+  "expected_training_exposure": {
+    "examples": 664,
+    "forwards": 664,
+    "input_tokens": 999821,
+    "target_tokens": 81759
+  },
+  "gradient_accumulation": 4,
+  "learning_rate": 0.0001,
+  "lora_alpha": 32,
+  "lora_rank": 16,
+  "max_length": 8192,
+  "max_steps": -1,
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "role": "source_transfer_token_cap_training",
+  "save_strategy": "no",
+  "seed": 20261010,
+  "selection_rule": "Final one-epoch checkpoint on frozen whole-example token-cap multiset. Original base initialization; no new validation-dependent selection. Common caps do not imply equal realized tokens or compute.",
+  "source_kind": "human"
+}

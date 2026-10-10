@@ -1,0 +1,73 @@
+{
+  "conditions": {
+    "human-full": {
+      "budget": 1000000,
+      "exposure": {
+        "examples": 664,
+        "forwards": 664,
+        "input_tokens": 999821,
+        "target_tokens": 81759
+      },
+      "next_cost": 1227,
+      "optimizer_steps": 166,
+      "request_sha256": "aa096a85502f3b50e86a3aeff3a2e5b3d707c7fbf11c035c1b7ea381f077b75f",
+      "slack": 179,
+      "unique_examples": 221,
+      "unique_problems": 59,
+      "used": 999821
+    },
+    "human-target": {
+      "budget": 80000,
+      "exposure": {
+        "examples": 661,
+        "forwards": 661,
+        "input_tokens": 991085,
+        "target_tokens": 77408
+      },
+      "next_cost": 4312,
+      "optimizer_steps": 166,
+      "request_sha256": "0088c8fff2d4e2966026e2b3e10c78f7f55659de5eb79469588ae07460bd62eb",
+      "slack": 2592,
+      "unique_examples": 221,
+      "unique_problems": 59,
+      "used": 77408
+    },
+    "mutation-full": {
+      "budget": 1000000,
+      "exposure": {
+        "examples": 606,
+        "forwards": 606,
+        "input_tokens": 999625,
+        "target_tokens": 155037
+      },
+      "next_cost": 1976,
+      "optimizer_steps": 152,
+      "request_sha256": "26a7df10fe8196ec766765c292e0735ad267d8a9a25024c361c647e3d009724a",
+      "slack": 375,
+      "unique_examples": 221,
+      "unique_problems": 59,
+      "used": 999625
+    },
+    "mutation-target": {
+      "budget": 80000,
+      "exposure": {
+        "examples": 266,
+        "forwards": 266,
+        "input_tokens": 442456,
+        "target_tokens": 78267
+      },
+      "next_cost": 3553,
+      "optimizer_steps": 67,
+      "request_sha256": "c17f3917a63efd2c964ca2c104e467ba511deba64c4cfeb39647507dbd2ecbef",
+      "slack": 1733,
+      "unique_examples": 221,
+      "unique_problems": 59,
+      "used": 78267
+    }
+  },
+  "note": "Frozen intended exposure only. No training or transfer result yet; common caps leave different measured token counts and optimizer steps.",
+  "preparation_script_sha256": "9e0b21b65b312358d835cfec23002a4e0ba1d78abd18c804ae9d701b8d0078c1",
+  "role": "prepared_source_token_cap_conditions",
+  "selector_sha256": "5e88511bf92cac35de63ee43dea690282a0e454dbb4944240c8dfdc3796da6cc",
+  "trainer_sha256": "48771ea88559bd360d0eb8059de89936de8f97af16235e7c853a9ac3d1d17707"
+}
