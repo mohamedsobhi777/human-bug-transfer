@@ -12,7 +12,7 @@ Policy: quarantine conflicting labels before source construction and verify ever
 2. Select and verify correct seed programs independently of test performance.
 3. Produce bounded, reproducible source mutations with operator IDs and parent hashes. Mutations that fail compilation are a separate outcome, not semantic bugs.
 4. Generate candidate mistakes with a versioned model/prompt and record token cost. Do not assume generated code is incorrect; require witnesses.
-5. Sample human incorrect sources from the same problems, deduplicate, and quarantine conflicting labels.
+5. Sample human incorrect sources from the same problems, deduplicate, quarantine conflicting labels, and require passing all valid public examples before retaining a nontrivial wrong-answer candidate.
 6. Match samples per problem and report both example-count and token-budget controls.
 7. Split by problem before training; final human evaluation programs cannot appear in any training source.
 

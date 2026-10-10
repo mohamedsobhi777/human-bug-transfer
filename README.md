@@ -31,3 +31,5 @@ No public license has been selected yet. Dataset and model licenses will be chec
 ## Current executable work
 
 See [source-study protocol](docs/source-study-protocol.md) and [measured source audit](reports/source-audit.json). The audit identifies paired C++ source pools and quarantinable exact-label conflicts.
+
+Experiment tracking: https://wandb.ai/mohamedsobhi777/human-bug-transfer

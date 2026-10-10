@@ -38,7 +38,7 @@ This paper studies data provenance and transfer, not a new RL algorithm. It is c
 
 ## Resources
 
-RTX 4090 Laptop GPU, approximately USD 700 Nebius credits, and Colab Pro are available. The user is open to expanding compute. No cloud instances or paid jobs have been started. Exact model, framework, sample counts, and budgets will follow measured pilot throughput, rather than assumed feasibility.
+RTX 4090 Laptop GPU, approximately USD 700 Nebius credits, and Colab Pro are available. The user is open to expanding compute. A Colab A100 inference pilot has completed and its session was terminated; no model training has started. Exact model, framework, sample counts, and budgets will follow measured pilot throughput, rather than assumed feasibility.
 
 ## Initial related work
 

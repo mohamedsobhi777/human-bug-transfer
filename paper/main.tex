@@ -10,7 +10,7 @@
 \begin{document}
 \maketitle
 \begin{center}
-\textbf{Research protocol: no experimental results yet.}
+\textbf{Research in progress: data audit only; no transfer results.}
 \end{center}
 \begin{abstract}
 Synthetic incorrect programs offer a scalable source of supervision for automated testing, but their value for finding real human mistakes remains an empirical question. We propose a controlled study of counterexample generators trained on mutated correct programs, model-generated incorrect programs, and authentic contestant submissions. Using a common model and training procedure, we will compare transfer to held-out human submissions while controlling problem overlap, training volume, and inference budgets. The planned analysis examines performance across problem families and audited bug categories, as well as artifacts introduced by each data-generation process. We intend to release reproducible split manifests, evaluation code, and redistributable data artifacts. This working draft presents a study protocol; no experiments have been completed, and no source of training bugs is claimed to be superior.
@@ -21,6 +21,7 @@ Which training bug sources produce counterexample generators that generalize to 
 This manuscript records a proposed study. Its contribution and novelty require a full comparison with prior work and empirical validation.
 \section{Initial Related Work}
 CodeHacker studies targeted adversarial test generation for competitive programming submissions~\cite{shi2026codehacker}. Test Cases Scaling investigates reinforcement learning for sound and adversarial test generation~\cite{xu2026tcs}. UOJ-Bench evaluates code generation, hacking, and repair using real submissions~\cite{xu2026uoj}. These works establish substantial overlap with the broad topic. The final paper must position its specific research question against their methods and evaluation protocols.
+ATGen already studies adversarial reinforcement learning for test generation~\cite{li2025atgen}. Agentic Verifier combines multi-turn execution interaction with rejection fine-tuning and agentic reinforcement learning~\cite{ma2026agentic}. Consequently, neither adversarial RL nor multi-turn feedback alone constitutes a new contribution here. The planned experiments must establish a more specific result about controlled search budgets or training-source transfer.
 \section{Proposed Method}
 The study compares three training sources: mutations of verified correct programs, model-generated incorrect programs, and authentic incorrect contestant submissions. Every retained incorrect program must compile in the supported environment and have an independently verified failure witness. Compile failures are not treated as semantic bugs. Correctness labels inherited from a platform are treated as evidence to recheck, not as infallible ground truth.
 
@@ -34,7 +35,9 @@ We will audit a subset of bug labels and distinguish labels inferred automatical
 
 Potential confounders include differences in bug difficulty, programming language, problem coverage, and the models used to synthesize errors. We will explicitly examine whether conclusions survive matching or stratification on observable factors. Limitations include residual pretraining contamination and incomplete access to authentic contestant histories.
 \section{Results Status}
-No training runs or benchmark experiments have been completed. This section intentionally contains no numerical results. Claims will be added only after verification against recorded experiments.
+No training runs or transfer comparisons have been completed. An initial source audit of the first CodeContests training shard inspected 342 problems. Of these, 272 contain both correct and incorrect C++ source pools before execution filtering. Exact hashing found four C++ sources assigned both labels within the same problem, across three problems. These conflicts will be quarantined before training; their causes have not been established. No claim about original judge correctness follows from this observation.
+
+The audit is restricted to one training shard and does not estimate final benchmark eligibility. Mutated and model-generated training pools have not yet been constructed. The source manifest and audit script are versioned in the companion research repositories.
 \section{Limitations and Reproducibility}
 Reference implementations and input validators can contain errors. Disagreements will be investigated, and generated tests will not be labeled successful solely on the model's judgment. Problem-level splitting reduces experimental leakage but cannot guarantee absence of pretraining contamination. Data redistribution and model release depend on applicable licenses. We plan to release code, configurations, split manifests, and permitted model artifacts after validation.
 
