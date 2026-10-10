@@ -1,0 +1,198 @@
+{
+  "common_problems": 10,
+  "human_only": [
+    "1136_D",
+    "1165_A"
+  ],
+  "human_problems": 12,
+  "input_summary_hashes": {
+    "human": "442e0c2cbc77129f23ef34dd09ae4d770d9073391587569903c6c96ab07b29cf",
+    "synthetic_mutation": "9d7e0e376b9338744395ad27d3c6cb28f9f0173b453853a393a48f12a52eac8a"
+  },
+  "limitations": [
+    "Two-source coverage only; model-generated source is absent.",
+    "Equal examples do not match token counts or bug difficulty.",
+    "No training or transfer effect has been measured."
+  ],
+  "matched": [
+    {
+      "examples_per_source": 6,
+      "id": "1007_E",
+      "sources": {
+        "human": [
+          "19a6b9a87e6c19a26ce7e349c96e6e34bb5b2dd9452886a2ea1e29310e38ed2f",
+          "3cd9b73e0de4dc17cb2953fe1ed4d4bd6cf48e3560460cc8a5d1a530b7633532",
+          "70c9958d88ecd1be9565b9a8e3d7ca9183ce4d2f5891a1d72d041e51e041134f",
+          "9c85b8eec26508c1e3ed9f8538a8c691ac5fea48bf768b4377e8de089c7d6856",
+          "a6d9207657766e836ce6566345e23f2afa0d4eb96fd07c0c5ec76232cb5d151d",
+          "f75993b339529c398dfe7f0110bbb33cd599c580fca93fcba14c8ed3b786eea5"
+        ],
+        "synthetic_mutation": [
+          "1afcb3f54f98e02d7af0db7f0de4bfd7d2ef6a6679e032b85a32bba316ef86d4",
+          "35fd10d08dac9e79f52539eaa5ebb2dcaf4c02c8af175d428f229b5a3b1a7434",
+          "3f34091593685f2a003fb77c30affd89d3dbe73d320c7df503bc64819a9f01d4",
+          "a492a610f5f990eb48303313be0821e1699694d43e40dda01797b72fe5cf5945",
+          "d436af10cb1279bd69100e91ded1e71df8e2ace41f64b8683bc5f39fe4ea3c58",
+          "d8e0ad588d70178e541c44969c378bac32c76076f2a49d7fa5ee0e3d98797a9e"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 4,
+      "id": "1012_B",
+      "sources": {
+        "human": [
+          "05b85acfc2debde59932a5b15197d3b34e055c3ce3a161c83993e7286acd0b30",
+          "095d5b8859a2e55551cee05a2168749bce8b854690d21570208fc262460d6051",
+          "42e2d752730295923f1dcaf829a616b755729b8393991a2e4e7ed2dec35a010c",
+          "760cfaf174a40d2be89886e8a47eeef61990d7f4e0f94c2afd9d699280ba545e"
+        ],
+        "synthetic_mutation": [
+          "a981cc72412d80db0fb0168308667e2c5d5e709f2a312f9707d1a1022967d415",
+          "abb5812b2ee9a9baf1ef091211e63d68cd6040b38c03e0c47c6c8ea7ca9cab58",
+          "dafca18804158b0400d532cdf8e3026fa9cb0b1c790b4eff31bc0259b06d22b2",
+          "f4ab3fa442a5b7c3b1110be691b0288f167b3a971d49a8e0e99a8c1ab11cb25d"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 6,
+      "id": "1037_B",
+      "sources": {
+        "human": [
+          "0921d42ddfc82d7a988200fa4d7f046cd63548a30d7be58b1da843c78391e2ac",
+          "14aba6beb48042fbd47eaebd2331d739ccb78575639eb10957d9dbb98efb51c3",
+          "3c7c3a514e6e7252d9796306b389e8d373f7c0e650a49507471ae1a421206467",
+          "62044c57bcf72bfb6ecc6147b306aca59a26995a47fc928cf77cd7db950bcabc",
+          "7a1b5429b4b648cfbabc4e6e4c8d4556bd9410368bb3ac103889aab0e1e1da7e",
+          "7ba92a3930eb5a4173e070eb66be622a0ecab4fe8b63dd5561eea93106788242"
+        ],
+        "synthetic_mutation": [
+          "83540ee98f316be3c47eebfe79d42e0592c9ef4c2a15405832d4078c8993e08d",
+          "9d9ee3cd45ef8e1fe83944de81e7fe47073dc9ffd0c66b54496047275ca87e42",
+          "a862d56d8cbc39b826481805a9c324aa9352fae581568e47c999f208c9e0ef7b",
+          "c64891775c1036322ab9e7ca5e5eae9219bdace64e65348b471a19d18af68db3",
+          "fc879ddbdf9c0b796523e97a0254d7ade7344974bd789f97680071300122b121",
+          "fefaca7ebe4abd05b1166884cf8bdfd51a71dfd48015b94be63df6c65a3da27e"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 4,
+      "id": "1065_F",
+      "sources": {
+        "human": [
+          "0fb7987de34fad4dc0da6f6e2e088d5ebfcd5ecafd3868f26f4e533b6f12fa76",
+          "167c2c9c6983d70fd4ec1d55766c6fd001f68edba38a3f1abc6061c1a0f6d1b7",
+          "43010a43592a7d2ca3ffd3a4eed6bc790ebbbcf0534c1b933ad4bc47e1b5b1fa",
+          "8d0230d33e917e4f01c3de82f4a3c16de685b56d0a84bde17e7cf3475186326f"
+        ],
+        "synthetic_mutation": [
+          "309c8b2289f6d4f22716cef27629b6e3d5610c1b536054d44808e96067f6a589",
+          "a4fa01e864ed26ba43d115f811e1bd4e43733ce04e8a030b797de68207e5cc55",
+          "cb217a4df788326a56508d05409a19f7512fe64987894c97c073f573e7301463",
+          "f980fb1247d171f806e2cf5645ebcaf6798ca5688901fae1fd6b2c05fb467bb6"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 4,
+      "id": "1081_D",
+      "sources": {
+        "human": [
+          "240f18f489d4ff858e7834dc068cc1d9817cfc7479947243323972fdfc7f0727",
+          "3b6b417335c3cc2df3471293ee7b1a1957fb2c5f928dffc7bc6100c2a72e7a5d",
+          "3dc491d9266193af189a67252e37baf43381ac0a3530748e037b5200f8f3aafc",
+          "3e84067b82f559264b78538079859fe24246fe1add29276eee60594324a66bda"
+        ],
+        "synthetic_mutation": [
+          "108fa20d974e0154162cb1256dde6a3b9148d224e2a37cc244446791d2338af1",
+          "13023b6effa3c8adf97d992a51d426b7284f5785c4c9e4cdbda975b0812f1eb4",
+          "a786bc78654dc129472ad2a0ae21b1056d4584e2664993c7043a3220325f398b",
+          "a8dc742e3f5747efeca42dd04b8c2e4d6bccf7bbdfb332997c39426837e0a180"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 2,
+      "id": "1081_G",
+      "sources": {
+        "human": [
+          "0d3240cf7b83ad54510159110b884341574598f2824daaf338354c0bac706c6b",
+          "4bb0e061b596f8047510f9b76632be8839e99392e1967327972329bbf18793f3"
+        ],
+        "synthetic_mutation": [
+          "216389e3ccabed60893430274630e9b35b80892d1a32ff34dd73e599feebd7a4",
+          "9ba29a0ac54e0dd519367c3fb1354448757e42aa5696af4eb6eb3e5a1d93d20d"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 1,
+      "id": "1096_E",
+      "sources": {
+        "human": [
+          "310b03455f94c5654b38fb49731061b77f2972bd674d4be531ea119fd0f31244"
+        ],
+        "synthetic_mutation": [
+          "1d5ff3d350fccd41882f3b1f058ef322d9cbc76b5c07e6159aa0871848c591ef"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 1,
+      "id": "1101_A",
+      "sources": {
+        "human": [
+          "1f1790008352b956e411878d5cf1c64e6a3a45db1e6c071ffc1b128c95ab0828"
+        ],
+        "synthetic_mutation": [
+          "29e2e6c150419eeb3d57c4cb3668313944d70a4ab58d080b7a6a219ecc47fa98"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 6,
+      "id": "1129_D",
+      "sources": {
+        "human": [
+          "1acbb1a4c6ef977f5493c180389d001845f89b968f2a0ba8e184f9ca4aeb0283",
+          "342414db3c545d0491b710263fb15824509e0a79dd06c2e5911e6c7d7d8179b3",
+          "4f5c973d964a8cfdac69f8d8d9fff15477203c562c9a90dc49ccf3ec5a4846e9",
+          "63b2f7e1022b17843dcf8068dee656a156094fd3e670a8c1a80754ffaa51b5d8",
+          "659a8bf7aeaddc1be6a4b74f7486d875cccde50d32007af266ad99a522bdcb5b",
+          "818888a9c4bc672cac9bc3e3c0ceb91b4cba616d571a20bd416b2ad5070c5a21"
+        ],
+        "synthetic_mutation": [
+          "01413e4cd19e840050f626960c4102b9d4e41fac0211138ebf305f1cf6b04ab3",
+          "297c4254dcda34ebb9ea9b7052bb4999e003d296311fd6c3fb2b336cf82d050a",
+          "5262c8acea4a8442938159d79159b4847a73e5464f601d85b5a63265a5525140",
+          "6b7115255c84e7134e23d1c6d8b9803f517fe4c32cf2716ed1b9411dd3fe1344",
+          "98ccc77e2559770aa4d492b0128c84764c75d09bc80814b57ed9005164ad28fb",
+          "b486719e60b1df0f1986c81f83d307d0857f30ceaaf62f92cf97eba779a161d9"
+        ]
+      }
+    },
+    {
+      "examples_per_source": 3,
+      "id": "1144_B",
+      "sources": {
+        "human": [
+          "2a9d345cd16e51d4f9c18105b19fa820225bed3f7de9cfbbee76da3166206ed1",
+          "3be5e766936633d2e72e0db5d8d8e0b6c56aa28703b657cf2d00d407f777cd06",
+          "79ff0dc94042f13f8ad8c5aaa842b51ec377aecae7e648b7797a591800b8fe0f"
+        ],
+        "synthetic_mutation": [
+          "06a4a0447e1ed54582a16ad91ab7fe82a4d9056906c0a8b3e8b9f63c139cab5a",
+          "104d85016d95bfbb949bda5b2da2e9873abdc6a92cc8271bffc2cde2864df54a",
+          "51e2f8100d334f9381110a58155961cda490dd02f07c9eaca438f613d896ec5e"
+        ]
+      }
+    }
+  ],
+  "matched_examples_per_source": 37,
+  "mutation_only": [],
+  "mutation_problems": 10,
+  "role": "training_source_coverage_audit",
+  "selection": "Within each common problem, lowest source hashes up to the smaller source count."
+}
