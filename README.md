@@ -1,6 +1,6 @@
 # From Synthetic Bugs to Human Mistakes: Transfer in Counterexample Generation
 
-**Status:** data audit implemented; no trained models or transfer results yet.
+**Status:** verified human and mutation pools constructed; symmetric stability and tokenizer filtering yields 221 examples per source on 59 tasks. Controlled source-transfer training and results remain outstanding. See [current status](docs/status.md).
 
 ## Research question
 
@@ -16,7 +16,7 @@ Which training bug sources produce counterexample generators that generalize to 
 
 ## Layout
 
-`paper/` contains the LaTeX manuscript and bibliography. `docs/` contains the protocol, decisions, and experiment history. Implementation will be added after the data and evaluation pilot are specified; no training package is implemented yet.
+`paper/` contains the LaTeX manuscript and bibliography. `docs/` contains the protocol, decisions, and experiment history. `scripts/` implements source auditing, mutation construction, and matched selection. Training exports use the pinned shared harness.
 
 ## Scope
 
