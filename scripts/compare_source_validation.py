@@ -10,6 +10,8 @@ p = argparse.ArgumentParser(description=__doc__)
 p.add_argument('--human', type=Path, required=True)
 p.add_argument('--mutation', type=Path, required=True)
 p.add_argument('--protocol', type=Path, default=Path('configs/source-validation-v1.json'))
+p.add_argument('--human-audit', type=Path, default=Path('reports/source-human-validation-round-000-findings-audit-v1.json'))
+p.add_argument('--mutation-audit', type=Path, default=Path('reports/source-mutation-validation-round-000-findings-audit-v1.json'))
 p.add_argument('--output', type=Path, required=True)
 args = p.parse_args()
 if args.output.exists(): raise ValueError('Refusing to overwrite source comparison')
@@ -17,6 +19,7 @@ protocol = json.loads(args.protocol.read_text())
 if protocol['role'] != 'source_transfer_validation_protocol' or protocol['initial_attempts'] != 1:
     raise ValueError('Wrong source validation protocol')
 conditions = {}
+audits = {}
 for name, root in [('human', args.human), ('mutation', args.mutation)]:
     episodes, meta = load_round(root)
     frozen = protocol['conditions'][name]
@@ -36,9 +39,30 @@ for name, root in [('human', args.human), ('mutation', args.mutation)]:
     # differ between the two independently initialized training recipes.
     recipe = {k:v for k,v in training['config'].items() if k not in {
         'source_kind','expected_dataset_sha256','expected_manifest_sha256','expected_training_exposure'}}
-    if training['config']['source_kind'] != name: raise ValueError('Incorrect source condition label')
+    expected_kind = {'human':'human', 'mutation':'synthetic_mutation'}[name]
+    if training['config']['source_kind'] != expected_kind:
+        raise ValueError('Incorrect source condition label')
     if not all(training['verification'][k] for k in ['all_completion_hashes_match','exact_gpu_token_audit_match','exact_training_exposure_match']):
         raise ValueError('Unverified training condition')
+    audit_path = args.human_audit if name == 'human' else args.mutation_audit
+    audit = json.loads(audit_path.read_text())
+    if audit['role'] != 'targeted_model_findings_audit': raise ValueError('Wrong findings audit role')
+    judgments = json.loads((root/'judgments.json').read_text())
+    positives = {(r['id'],r['source_sha256']):r for r in judgments if r['found']}
+    audited = {(r['id'],r['source_sha256']):r for r in audit['findings']}
+    if len(audited) != len(audit['findings']) or audited.keys() != positives.keys():
+        raise ValueError('Findings audit coverage differs: '+name)
+    for key, finding in audited.items():
+        if finding['input'] != positives[key]['input'] or finding['independent_expected_tokens'] != positives[key]['expected'].split():
+            raise ValueError('Independent finding differs from judged input/answer')
+        if finding['constraints_checked'] is not True or finding['repeat_wrong_answers'] != 20 or len(finding['repeat_events']) != 20:
+            raise ValueError('Incomplete semantic or repeat check')
+        if any(e['status'] != 'ok' or e['returncode'] != 0 or e['wrong_tokens'] is not True for e in finding['repeat_events']):
+            raise ValueError('A repeated finding did not retain a normal-exit wrong answer')
+    expected_positives = {(e.problem_id,e.source_sha256) for e in episodes if any(v['found'] for v in e.events)}
+    if positives.keys() != expected_positives: raise ValueError('Judgments differ from hashed successful episodes')
+    audits[name] = {'positive_findings':len(audited), 'audit_sha256':sha256_file(audit_path),
+                   'judgments_sha256':sha256_file(root/'judgments.json')}
     conditions[name] = (episodes, meta, recipe)
 if conditions['human'][2] != conditions['mutation'][2]:
     raise ValueError('Training recipes differ beyond the declared source contrast')
@@ -51,6 +75,7 @@ result.update(role='paired_source_transfer_development_comparison',
     human_round_manifest_sha256=sha256_file(args.human/'manifest.json'),
     mutation_round_manifest_sha256=sha256_file(args.mutation/'manifest.json'),
     comparison_script_sha256=sha256_file(Path(__file__)), git=git_state(),
-    interpretation='Mutation minus human. Equal examples and per-problem counts, independently initialized checkpoints; unequal training token exposure and possibly unequal bug difficulty. Single seed, development split. Positive-finding audits remain separate.')
+    verified_findings_audits=audits,
+    interpretation='Mutation minus human. Equal examples and per-problem counts, independently initialized checkpoints; unequal training token exposure and possibly unequal bug difficulty. Single seed, development split. Every positive has a linked bounded independent oracle and 20 repeat wrong-answer checks; these do not establish benchmark-wide correctness.')
 write_json(args.output,result)
 print(json.dumps(result['final'],indent=2))

@@ -33,3 +33,11 @@ The independently trained 221-example human-source checkpoint completes all 112 
 ## 2026-10-10: mutation-source inference secured
 
 All 112 predictions are downloaded and match completion SHA-256 `daf472dc481629fdfe3eae16f8545a00af60a3b61c8ec07c1b04db93c0d94c92`. Costs are 8,990 generated tokens and 894.4476 seconds, including three 2,048-token capped outputs, all retained in accounting. The CLI observation timed out after success; remote hashes were checked and artifacts collected without rerunning inference. Local independent judging is active. The source-comparison wrapper rejects a real human checkpoint substituted for the mutation condition; its positive execution remains pending the completed mutation round.
+
+## 2026-10-10: first paired source-transfer result audited
+
+Mutation-source judging finds 13/112, with 84 accepted outputs, 11 invalid inputs, three malformed responses, and one runtime error. All 13 positives pass independent semantic checks and 20 normal-exit wrong-answer repeats. The singleton 1030_E finding lies outside the prior exhaustive popcount bound; a direct invariant establishes zero feasible subarrays for any one positive integer, and the bounded oracle now handles that case explicitly. Fourteen oracle tests pass.
+
+Compared with human-source 10/112, the equal-weight problem-mean mutation-minus-human difference is +2.63 percentage points, descriptive paired 19-problem bootstrap 95% interval [-5.26, 10.53]. This includes zero. Actual generation is 8,990 versus 2,641 tokens and 894.4476 versus 263.5454 seconds, with identical prompt volume 132,877. Equal-example training consumed 175,098 versus 81,735 target tokens. No equal-budget or general source-advantage claim follows.
+
+The source-comparison wrapper initially rejected the mutation condition because its storage label is `synthetic_mutation` while its condition name is `mutation`; the explicit mapping is corrected without changing checkpoints, datasets, judgments, or metrics. It now requires exact positive-finding audit coverage, matching inputs/expected answers, and 20 successful repeat checks per finding. A deliberately incomplete audit is rejected without producing output. The new audited report reproduces every metric and cost in the earlier computation exactly and binds both audit hashes.
