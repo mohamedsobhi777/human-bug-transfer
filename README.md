@@ -1,0 +1,29 @@
+# From Synthetic Bugs to Human Mistakes: Transfer in Counterexample Generation
+
+**Status:** research setup and provisional manuscript; no experiments or results yet.
+
+## Research question
+
+Which training bug sources produce counterexample generators that generalize to real human mistakes on unseen problems?
+
+## Projects
+
+- Private code repository: https://github.com/mohamedsobhi777/human-bug-transfer
+- Overleaf manuscript: https://www.overleaf.com/project/6aca307b83c2fdefd7a61ae4
+- Research protocol: [docs/research-plan.md](docs/research-plan.md)
+- Experiment record: [docs/experiment-log.md](docs/experiment-log.md)
+- Update workflow: [docs/workflow.md](docs/workflow.md)
+
+## Layout
+
+`paper/` contains the LaTeX manuscript and bibliography. `docs/` contains the protocol, decisions, and experiment history. Implementation will be added after the data and evaluation pilot are specified; no training package is implemented yet.
+
+## Scope
+
+This paper studies data provenance and transfer, not a new RL algorithm. It is conditional on a substantial independent dataset or empirical finding; otherwise the study should be folded into the primary paper.
+
+## Publication status
+
+The manuscript uses a standard article layout for drafting. It is not yet formatted for conference submission. Author names and affiliations have not been supplied. The abstract is prospective and must be revised from verified results before submission.
+
+No public license has been selected yet. Dataset and model licenses will be checked before redistribution. A public demo and open-source release are planned for later.

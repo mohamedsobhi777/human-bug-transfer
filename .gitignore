@@ -1,0 +1,28 @@
+# Credentials and machine-local state
+.env
+.env.*
+!.env.example
+.olauth
+.olcli.json
+.olcli*
+.olcache/
+.venv/
+__pycache__/
+*.pyc
+# Datasets, model weights, and generated runs
+/data/
+/checkpoints/
+/outputs/
+/runs/
+/wandb/
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+paper/main.pdf
