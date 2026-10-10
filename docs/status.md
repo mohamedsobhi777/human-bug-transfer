@@ -11,3 +11,5 @@ Next: construct model-generated bugs, expand coverage, and match source conditio
 Mutation-construction W&B run: https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/yqydxr4e
 
 The shared validation audit found a concrete missing solvability constraint in the 1291_E validator; that task remains excluded. Validator acceptance is not a complete validity proof. Constraint auditing remains necessary before final benchmark claims.
+
+Expanded source construction: the remaining human batch finished, bringing the shared pool to 441 records on 75 training problems. Another 2,975 mutation proposals were generated from the 63 newly verified reference parents. Verification is running in the primary repository at `outputs/verified-mutations-rest-v1`, using frozen generator arguments from the original human run to keep candidate test inputs comparable despite the parser repair. Results and matched selection must be recomputed after that batch completes.
