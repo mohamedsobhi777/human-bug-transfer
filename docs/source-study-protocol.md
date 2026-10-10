@@ -49,3 +49,11 @@ The expanded mutation pass uses `configs/training-generator-commands-v1.json` in
 Future exports use the shared content-addressed statement repairs and the same public-pass-aware prompt for both sources. See the shared `docs/repaired-training-protocol.md`. The initial SFT development comparison jointly changed no training-source condition and is not evidence about human-versus-mutation transfer.
 
 The token-eligible selection is frozen in `reports/matched-sources-token-eligible-v1.json`: 221 examples per source on 59 tasks. Human/mutation target volumes are 27,245/58,366 tokens. Equal-example runs must be labeled accordingly; equal full-token and target-token controls are separate conditions, not implied by matching example counts.
+
+## Frozen first equal-example training pair
+
+Use the matched repaired-statement exports with 221 examples each on 59 identical training problems. Reauditing the exact tokenizer finds zero context exclusions for either source. Initialize each condition independently from the pinned Qwen3-4B base (not the full-human SFT adapter), using seed 20261010, rank-16 LoRA, learning rate 1e-4, accumulation four, and three epochs. Select the final checkpoint before validation, using the existing shared SFT recipe. Separate configs pin dataset/manifest hashes and expected coverage; the shared trainer aborts if coverage differs.
+
+The human condition has 332,708 full / 27,245 target tokens per epoch; mutation has 365,083 / 58,366. Instrument actual training forwards rather than describing dataset totals as measured compute. The frozen three-epoch expectation is 663 examples, 998,124 full / 81,735 target tokens for human and 1,095,249 / 175,098 for mutation. A mismatch invalidates the run. This is an equal-example comparison, not equal tokens, difficulty, or a complete source study. Model-generated sources, equal-token controls, repeated seeds, and held-out evaluation remain required.
+
+The harness pin advances from 9008fc3 to 01130ea to include strict training-coverage guards and measured token exposure. Training bundles preserve exact trainer bytes and hashes. This update does not change prior construction or matched selections.

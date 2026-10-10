@@ -1,0 +1,26 @@
+{
+  "epochs": 3,
+  "expected_dataset_sha256": "e67da557c39061bb47db9344b222cf40a62c5c3d5b87d92c1556ed852ee295c8",
+  "expected_manifest_sha256": "6580d41a59ce2ece6ce14ae20f72a228f74bfce6af4ad6182f784915ddf0aecc",
+  "gradient_accumulation": 4,
+  "learning_rate": 0.0001,
+  "lora_alpha": 32,
+  "lora_rank": 16,
+  "max_length": 8192,
+  "max_steps": -1,
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "role": "source_transfer_equal_examples_training",
+  "save_strategy": "epoch",
+  "seed": 20261010,
+  "selection_rule": "Final three-epoch checkpoint from the same pinned untrained base and seed. Equal examples per problem across 59 common tasks; not an equal-token comparison. No validation-dependent checkpoint selection.",
+  "source_kind": "synthetic_mutation",
+  "expected_included_examples": 221,
+  "expected_excluded_examples": 0,
+  "expected_training_exposure": {
+    "forwards": 663,
+    "examples": 663,
+    "input_tokens": 1095249,
+    "target_tokens": 175098
+  }
+}

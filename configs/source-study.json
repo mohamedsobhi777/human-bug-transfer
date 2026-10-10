@@ -1,8 +1,8 @@
 {
   "shared_harness_repository": "https://github.com/mohamedsobhi777/counterexample-search-rl",
-  "shared_harness_commit": "9008fc360395c535b8f7d6afd4bb233a23283f97",
+  "shared_harness_commit": "01130eaf738eccc57b2a9dbefc18ae06e634f949",
   "dataset_revision": "802411c3010cb00d1b05bad57ca77365a3c699d6",
-  "study_role": "verified_source_construction_and_matching",
+  "study_role": "verified_source_construction_and_controlled_training",
   "sources": [
     "human",
     "synthetic_mutation",
@@ -12,5 +12,5 @@
     "human",
     "synthetic_mutation"
   ],
-  "source_screening": "Symmetric repeat audit and exact tokenizer-context filtering completed; token-budget-controlled training remains pending"
+  "source_screening": "221 examples per source / 59 shared tasks; equal-example training frozen; equal-token controls remain pending"
 }
