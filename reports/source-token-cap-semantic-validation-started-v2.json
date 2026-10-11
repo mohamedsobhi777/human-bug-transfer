@@ -1,0 +1,17 @@
+{
+  "role": "corrected_source_token_cap_validation_started",
+  "session": "icips-source-caps-semantic-v2",
+  "observation": {
+    "role": "corrected_cap_validation_observation",
+    "stage_exists": true,
+    "worker_log_exists": true,
+    "current_condition": "human-target",
+    "predictions": 18,
+    "traceback": false,
+    "archives": []
+  },
+  "launch_sha256": "08089edc83a65eb05ff4632c3650a81ccd018267098d2eb9c7c9f50a6c20a0c8",
+  "training_verification_sha256": "3a6ee22f1917d7790dbab9a8de24e98653e865b18c96a408f0d4f501300f31f5",
+  "launch_note": "Notebook runpy invocation rejected inherited kernel argv before creating any stage. Unchanged launcher then executed as a fresh subprocess; observed first 18 predictions prove actual inference progress. No retry over active or partial inference state.",
+  "note": "Frozen first-attempt validation, not final-test execution. Completion, program judging and independent positive audits remain outstanding."
+}
