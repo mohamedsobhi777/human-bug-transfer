@@ -40,7 +40,18 @@ def main():
     assert training['role'] == 'corrected_source_training_verified' and training['condition'] == args.condition
     assert manifest['source_condition'] == args.condition
     assert training['request_sha256'] == protocol['conditions'][args.condition]['training_request_sha256']
-    assert training['verifier_sha256'] == protocol['training_verifier_sha256']
+    expected_verifier = protocol['training_verifier_sha256']
+    if args.condition == 'mutation':
+        amendment_path = Path('configs/source-validation-verifier-amendment-v3.json')
+        amendment = json.loads(amendment_path.read_text())
+        assert amendment['role'] == 'source_validation_verifier_label_amendment'
+        assert amendment['condition'] == args.condition
+        assert amendment['parent_protocol_sha256'] == digest(protocol_path)
+        assert amendment['original_verifier_sha256'] == expected_verifier
+        assert manifest['training_verifier_amendment_sha256'] == digest(amendment_path)
+        expected_verifier = amendment['accepted_verifier_sha256']
+        assert expected_verifier == digest(Path('scripts/verify_semantic_source_training_v3.py'))
+    assert training['verifier_sha256'] == expected_verifier
     assert training['completion']['optimizer_steps'] == 168 and training['completion']['epoch'] == 3.0
     assert metadata['adapter_sha256'] == training['completion']['adapter_sha256']
     assert metadata['parameters'] == manifest['generation_config'] == protocol['generation_config']

@@ -21,11 +21,22 @@ protocol = json.loads(protocol_path.read_text())
 assert protocol['role'] == 'corrected_source_development_validation'
 v = json.loads(a.verification.read_text())
 frozen = protocol['conditions'][a.condition]
+expected_verifier = protocol['training_verifier_sha256']
+amendment_path = None
+if a.condition == 'mutation':
+    amendment_path = Path('configs/source-validation-verifier-amendment-v3.json')
+    amendment = json.loads(amendment_path.read_text())
+    assert amendment['role'] == 'source_validation_verifier_label_amendment'
+    assert amendment['condition'] == a.condition
+    assert amendment['parent_protocol_sha256'] == sha256_file(protocol_path)
+    assert amendment['original_verifier_sha256'] == expected_verifier
+    expected_verifier = amendment['accepted_verifier_sha256']
+    assert expected_verifier == sha256_file(Path('scripts/verify_semantic_source_training_v3.py'))
 if v['role'] != 'corrected_source_training_verified' or v['condition'] != a.condition:
     raise ValueError('Wrong verified source endpoint')
 if v['completion']['optimizer_steps'] != 168 or v['completion']['epoch'] != 3.0:
     raise ValueError('Only the fixed final checkpoint is eligible')
-if v['verifier_sha256'] != protocol['training_verifier_sha256'] or not v['exact_gpu_tokenization'] or not v['exact_exposure']:
+if v['verifier_sha256'] != expected_verifier or not v['exact_gpu_tokenization'] or not v['exact_exposure']:
     raise ValueError('Incomplete endpoint verification')
 if v['request_sha256'] != frozen['training_request_sha256']:
     raise ValueError('Different frozen source-training request')
@@ -58,6 +69,8 @@ manifest.update(git=git_state(), source_condition=a.condition,
     adapter_sha256=v['completion']['adapter_sha256'],
     corrected_training_verification_sha256=sha256_file(a.verification),
     corrected_validation_protocol_sha256=sha256_file(protocol_path))
+if amendment_path:
+    manifest['training_verifier_amendment_sha256'] = sha256_file(amendment_path)
 write_json(a.output/'manifest.json', manifest)
 write_json(a.output/'run.json', dict(output_name=f'semantic-source-{a.condition}-result',
     adapter_path=f'/content/icips-source-semantic-v2/{a.condition}/result/adapter'))

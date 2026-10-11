@@ -1,0 +1,11 @@
+{
+  "role": "corrected_source_verifier_label_reproduction",
+  "original_verifier_sha256": "810869c66f3995006420e52f6c6d91ea89ccbfa9a2c7e32e2d5614ccf77126a8",
+  "corrected_verifier_sha256": "c9ae44fa96a8b7980fd9f041ee97f9315bedd32a4efe1447122d263b846eba53",
+  "condition": "mutation",
+  "frozen_source_kind": "synthetic_mutation",
+  "original_returncode": 1,
+  "error": "ValueError: Wrong condition or unreviewed data",
+  "fix": "Explicit mapping from condition mutation to source_kind synthetic_mutation; no training or data changes.",
+  "training_rerun": false
+}

@@ -1,0 +1,22 @@
+{
+  "role": "corrected_source_validation_pair_prepared",
+  "requests": 112,
+  "problems": 19,
+  "identical_requests_and_states": true,
+  "requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+  "verifier_fix_human_regression_exact": true,
+  "amendment_sha256": "e149d926ab750d8a62429ec550ad59b02b1b084f3a909407093f0cbdf6aecb8a",
+  "conditions": {
+    "human": {
+      "manifest_sha256": "d9a2c3da74c30a5edf1b4d75bf6fa45b8d4ec12eed8efc0307c36bc77a780e16",
+      "launch_sha256": "fd372b8e0993e9f88c4ac8d98f3a038f111505910c652cda75306dca2ae5abd1",
+      "archive_sha256": "8acdfcae174805a921d944125bb05cdd652b9ee2e630c5203925461a0b122c1f"
+    },
+    "mutation": {
+      "manifest_sha256": "5a116b32c652439f65bc22c54fe8b390d9414811333466b5964444187d67770f",
+      "launch_sha256": "dd64f761a9c0524dbee1a9ce1727885ebd8ee0d214bac5b1703bcede33745ec9",
+      "archive_sha256": "bd451daef3e0066bae47ef70979d38c242880ce8e7548eaffdfa17ac24deb260"
+    }
+  },
+  "inference_started": false
+}

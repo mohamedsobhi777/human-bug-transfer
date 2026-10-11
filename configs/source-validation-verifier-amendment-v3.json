@@ -1,0 +1,12 @@
+{
+  "role": "source_validation_verifier_label_amendment",
+  "parent_protocol_sha256": "fc20a90063dbeb1b418cf7bfbbdf4053c127149f7f1155165cc93dab8093c1f4",
+  "condition": "mutation",
+  "original_verifier_sha256": "810869c66f3995006420e52f6c6d91ea89ccbfa9a2c7e32e2d5614ccf77126a8",
+  "accepted_verifier_sha256": "c9ae44fa96a8b7980fd9f041ee97f9315bedd32a4efe1447122d263b846eba53",
+  "reproduction_report_sha256": "d546a8fe336984c16182ffa5bd2cf37b5657ffb0a8ee9481588d55d891fa6d8b",
+  "reason": "Original checker compared the condition alias mutation with the canonical source_kind synthetic_mutation. Correct exactly that mapping; all other endpoint checks are unchanged.",
+  "training_data_recipe_checkpoint_unchanged": true,
+  "inference_requests_settings_unchanged": true,
+  "before_source_inference": true
+}
