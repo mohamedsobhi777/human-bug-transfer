@@ -132,6 +132,10 @@ result.update(role='paired_source_token_cap_development_comparison', budget_axis
     comparison_script_sha256=sha256_file(Path(__file__)), git=git_state(),
     verified_findings_audits=audits,
     execution_recovery=recovery_checks,
+    training_data_correction=dict(
+        audit_sha256=sha256_file(Path('reports/prophecy-training-constraint-audit-v1.json')),
+        diagnostic_only=True,
+        limitation='One invalid 260B human target was included in the human training conditions; corrected-data replication is required. Counts remain independently audited validation findings, not a clean source-effect estimate.'),
     interpretation='Mutation minus human. Common token cap within this axis, independently initialized checkpoints; whole-example slack, occurrence counts, optimizer steps and other-axis token exposure differ. All conditions retain the same unique example and problem coverage. Bug difficulty may differ. Single seed, development split. Every positive has a linked bounded independent oracle and 20 repeat wrong-answer checks; these do not establish benchmark-wide correctness.')
 write_json(args.output,result)
 print(json.dumps(result['final'],indent=2))

@@ -1,0 +1,407 @@
+{
+  "exports": [
+    {
+      "invalid_occurrences": 1,
+      "invalid_sources": [
+        "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48"
+      ],
+      "path": "outputs/sft-human-full-v1/train.jsonl",
+      "prophecy_rows": 6,
+      "sha256": "80137114898cd09dc92cddaf4fc036faa5801e6f12b0a9e8b69eb93d2fe7d24e",
+      "total_rows": 441
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "outputs/sft-human-initial-v1/train.jsonl",
+      "prophecy_rows": 0,
+      "sha256": "5218d50feb61c42dd49a5f536ed13acc8d5e7f098afc28214b3e30633e530210",
+      "total_rows": 72
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "outputs/sft-human-initial-v2/train.jsonl",
+      "prophecy_rows": 0,
+      "sha256": "5218d50feb61c42dd49a5f536ed13acc8d5e7f098afc28214b3e30633e530210",
+      "total_rows": 72
+    },
+    {
+      "invalid_occurrences": 1,
+      "invalid_sources": [
+        "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48"
+      ],
+      "path": "outputs/sft-human-stable-repaired-v1/train.jsonl",
+      "prophecy_rows": 6,
+      "sha256": "e9866ce96a09bf7dc09ffd6996508f9d2e54defe135e951382d06880033bc21b",
+      "total_rows": 440
+    },
+    {
+      "invalid_occurrences": 1,
+      "invalid_sources": [
+        "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48"
+      ],
+      "path": "outputs/sft-human-stable-v1/train.jsonl",
+      "prophecy_rows": 6,
+      "sha256": "36d91884bd4d1be42e821aa21749b27e03df9144e60756fa74547da20ab8c4f9",
+      "total_rows": 440
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "outputs/sft-matched-human-initial-v1/train.jsonl",
+      "prophecy_rows": 0,
+      "sha256": "25f3edb06bb4ba0acc0b36e817ba18badd881c9f0fd0ab1bbb497c76f1a36f7d",
+      "total_rows": 37
+    },
+    {
+      "invalid_occurrences": 1,
+      "invalid_sources": [
+        "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48"
+      ],
+      "path": "outputs/sft-matched-human-v1/train.jsonl",
+      "prophecy_rows": 6,
+      "sha256": "837d096d7036dfc1a570f9c3bb050b6c61198d5daf8d50d3df5e94e233aa3e42",
+      "total_rows": 221
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "outputs/sft-matched-mutation-v1/train.jsonl",
+      "prophecy_rows": 6,
+      "sha256": "e67da557c39061bb47db9344b222cf40a62c5c3d5b87d92c1556ed852ee295c8",
+      "total_rows": 221
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "outputs/sft-matched-mutations-initial-v1/train.jsonl",
+      "prophecy_rows": 0,
+      "sha256": "f9a11dcaa3dcb480d4c2c0900222f7dd15beb5dbc3a971b961b05b61c8e2f257",
+      "total_rows": 37
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "outputs/sft-mutation-stable-repaired-v1/train.jsonl",
+      "prophecy_rows": 6,
+      "sha256": "0d9bef221bb3bbc72e4b8e17c2f17701635e281d62fb428c2664429e7aa29123",
+      "total_rows": 223
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "outputs/sft-mutations-initial-v1/train.jsonl",
+      "prophecy_rows": 0,
+      "sha256": "f9a11dcaa3dcb480d4c2c0900222f7dd15beb5dbc3a971b961b05b61c8e2f257",
+      "total_rows": 37
+    },
+    {
+      "invalid_occurrences": 1,
+      "invalid_sources": [
+        "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48"
+      ],
+      "path": "../human-bug-transfer/outputs/source-equal-examples-v1/human/train.jsonl",
+      "prophecy_rows": 6,
+      "sha256": "837d096d7036dfc1a570f9c3bb050b6c61198d5daf8d50d3df5e94e233aa3e42",
+      "total_rows": 221
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "../human-bug-transfer/outputs/source-equal-examples-v1/mutation/train.jsonl",
+      "prophecy_rows": 6,
+      "sha256": "e67da557c39061bb47db9344b222cf40a62c5c3d5b87d92c1556ed852ee295c8",
+      "total_rows": 221
+    },
+    {
+      "invalid_occurrences": 3,
+      "invalid_sources": [
+        "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48"
+      ],
+      "path": "../human-bug-transfer/outputs/source-token-caps-v1/human-full/train.jsonl",
+      "prophecy_rows": 18,
+      "sha256": "1579115aaac12dbab0fccb0f40ebc4d1e71b6c8b505d00914061b6a27c450e11",
+      "total_rows": 664
+    },
+    {
+      "invalid_occurrences": 3,
+      "invalid_sources": [
+        "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48"
+      ],
+      "path": "../human-bug-transfer/outputs/source-token-caps-v1/human-target/train.jsonl",
+      "prophecy_rows": 18,
+      "sha256": "1747d34145ed5bed69ed418d60e07fd500841826577dd423db1583e3a7282b48",
+      "total_rows": 661
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "../human-bug-transfer/outputs/source-token-caps-v1/mutation-full/train.jsonl",
+      "prophecy_rows": 16,
+      "sha256": "15682e042fa9600106e4f7e0f79705e3672743e3b0cf6487ad501e29e38d9b8c",
+      "total_rows": 606
+    },
+    {
+      "invalid_occurrences": 0,
+      "invalid_sources": [],
+      "path": "../human-bug-transfer/outputs/source-token-caps-v1/mutation-target/train.jsonl",
+      "prophecy_rows": 7,
+      "sha256": "d98218d404b716189053f328de3e0893f4f8f8765f116c957ee2f6e3b08b4466",
+      "total_rows": 266
+    }
+  ],
+  "helper_sha256": "d6df1ad10d3777003e4666df3eca9dec648799169047d6bdeceb55beb1ea078b",
+  "limitation": "This audit covers 260B only. Agreement between references and repeat stability did not establish input conformance. Existing training conditions are development diagnostics pending corrected data and broader semantic audits. Validation findings retain their separate independent audits.",
+  "official_statement": "https://codeforces.com/problemset/problem/260/B",
+  "omitted_constraint": "At least one valid date, and exactly one date with maximal occurrence count.",
+  "online_actions": [
+    {
+      "counts": {},
+      "group_eligible_for_update": false,
+      "group_id": "c774537574429e789e36abd3ac11de43d676d914259f2f22d87040d87a251ede",
+      "input": "20-12-20145512-12-201328-11-201412-12-201329-02-2014.\n",
+      "reason": "lexical_or_length_constraint",
+      "reward": 0,
+      "rewards_path": "outputs/online-rloo-development-v1/round-001/rewards/rewards.jsonl",
+      "rewards_sha256": "afcdd222521adc2fd1960b8236a2ceb5a6258bcb22c83eee10e16ae4de9d7072",
+      "sample_index": 0,
+      "valid": false,
+      "winners": []
+    },
+    {
+      "counts": {
+        "12-04-2013": 1,
+        "12-10-2013": 1
+      },
+      "group_eligible_for_update": false,
+      "group_id": "c774537574429e789e36abd3ac11de43d676d914259f2f22d87040d87a251ede",
+      "input": "12-04-2013-12-10-2013-12-14-2013\n",
+      "reason": "tied_most_frequent_dates",
+      "reward": null,
+      "rewards_path": "outputs/online-rloo-development-v1/round-001/rewards/rewards.jsonl",
+      "rewards_sha256": "afcdd222521adc2fd1960b8236a2ceb5a6258bcb22c83eee10e16ae4de9d7072",
+      "sample_index": 1,
+      "valid": false,
+      "winners": [
+        "12-04-2013",
+        "12-10-2013"
+      ]
+    },
+    {
+      "counts": {
+        "27-04-2013": 1
+      },
+      "group_eligible_for_update": false,
+      "group_id": "c774537574429e789e36abd3ac11de43d676d914259f2f22d87040d87a251ede",
+      "input": "29-02-2013-27-04-2013\n",
+      "reason": "valid",
+      "reward": 0,
+      "rewards_path": "outputs/online-rloo-development-v1/round-001/rewards/rewards.jsonl",
+      "rewards_sha256": "afcdd222521adc2fd1960b8236a2ceb5a6258bcb22c83eee10e16ae4de9d7072",
+      "sample_index": 2,
+      "valid": true,
+      "winners": [
+        "27-04-2013"
+      ]
+    },
+    {
+      "counts": {
+        "13-07-2013": 1,
+        "30-06-2013": 2
+      },
+      "group_eligible_for_update": false,
+      "group_id": "c774537574429e789e36abd3ac11de43d676d914259f2f22d87040d87a251ede",
+      "input": "30-06-2013-07-2013-30-06-2013\n",
+      "reason": "valid",
+      "reward": 0,
+      "rewards_path": "outputs/online-rloo-development-v1/round-001/rewards/rewards.jsonl",
+      "rewards_sha256": "afcdd222521adc2fd1960b8236a2ceb5a6258bcb22c83eee10e16ae4de9d7072",
+      "sample_index": 3,
+      "valid": true,
+      "winners": [
+        "30-06-2013"
+      ]
+    }
+  ],
+  "original_sft_gpu_token_audit": {
+    "affected_rows": [
+      {
+        "id": "260_B",
+        "included": true,
+        "prompt_tokens": 1034,
+        "source_sha256": "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48",
+        "target_tokens": 17,
+        "total_tokens": 1051
+      }
+    ],
+    "path": "outputs/sft-human-repaired-v1/result/token-audit.json",
+    "sha256": "f88aebe33b721e904b367f78e21c1dd8f77b0075436b361be9be82d710d6c6a8"
+  },
+  "problem": "260_B",
+  "problem_record_sha256": "bcf5252fdf0c7ecb9ba04f361545385dfdd0b5b43677a72e1949565b593a4545",
+  "records": {
+    "human": {
+      "invalid_records": 1,
+      "path": "outputs/verified-pool-rest-v1/260_B-records.json",
+      "records": [
+        {
+          "counts": {
+            "12-12-2014": 1
+          },
+          "input": "00-12-2014-00-12-2014-00-12-2014-12-12-2014\n",
+          "reason": "valid",
+          "source_sha256": "1375656a637494168a4f10f2b35975157d88c7755804062fec07e8755caa568a",
+          "valid": true,
+          "winners": [
+            "12-12-2014"
+          ]
+        },
+        {
+          "counts": {},
+          "input": "32--020120\n",
+          "reason": "no_valid_date",
+          "source_sha256": "1ac3b0d78e82b53917812ef99fe5ed148bb207aecbff3968063a168f06331b48",
+          "valid": false,
+          "winners": []
+        },
+        {
+          "counts": {
+            "12-11-2013": 3,
+            "13-05-2014": 1,
+            "14-07-2013": 1,
+            "14-12-2013": 1,
+            "29-05-2013": 1
+          },
+          "input": "13-05-201412-11-2013-12-11-201314-12-201329-05-201306-24-188814-07-201312-11-201312-04-2010\n",
+          "reason": "valid",
+          "source_sha256": "cc1cfe475b1992eebc3f6b3ba8bf7a92954170482fac9839ead9f770290bb529",
+          "valid": true,
+          "winners": [
+            "12-11-2013"
+          ]
+        },
+        {
+          "counts": {
+            "13-02-2013": 1
+          },
+          "input": "29-02-2013-02-2013-29-02-2013\n",
+          "reason": "valid",
+          "source_sha256": "53960b5c3d5ec914315127d756ec86b622b107c16cc9dbea24f860540f0a2eab",
+          "valid": true,
+          "winners": [
+            "13-02-2013"
+          ]
+        },
+        {
+          "counts": {
+            "12-12-2014": 1
+          },
+          "input": "00-12-2014-00-12-2014-00-12-2014-12-12-2014\n",
+          "reason": "valid",
+          "source_sha256": "cb21e35e4781cd4e8ec680486cbcdd97983878fd90d5caa6a64649e4bed6cd42",
+          "valid": true,
+          "winners": [
+            "12-12-2014"
+          ]
+        },
+        {
+          "counts": {
+            "13-02-2013": 1
+          },
+          "input": "29-02-2013-02-2013-29-02-2013\n",
+          "reason": "valid",
+          "source_sha256": "b9a617959b71dac71d7026d4477049cb68cbc53e3112e73e87099a24be84f2d5",
+          "valid": true,
+          "winners": [
+            "13-02-2013"
+          ]
+        }
+      ],
+      "sha256": "3ead731e18081d09f129bfb46be3addaed65284c5eaa444aade1ae384ea57ac6"
+    },
+    "mutation": {
+      "invalid_records": 0,
+      "path": "outputs/verified-mutations-rest-v1/260_B-records.json",
+      "records": [
+        {
+          "counts": {
+            "01-01-2013": 1
+          },
+          "input": "20-12-2012----20-12-2012-----01-01-2013\n",
+          "reason": "valid",
+          "source_sha256": "2f3c979968d64ed5585b83cebf390a038c8fe439fecde2a8f55d0a26f5455bf3",
+          "valid": true,
+          "winners": [
+            "01-01-2013"
+          ]
+        },
+        {
+          "counts": {
+            "01-01-2013": 1
+          },
+          "input": "20-12-2012----20-12-2012-----01-01-2013\n",
+          "reason": "valid",
+          "source_sha256": "e44dbdf6b3dc70b707a4993def1b728d19407a9e9952acd93175edc1e4e541fe",
+          "valid": true,
+          "winners": [
+            "01-01-2013"
+          ]
+        },
+        {
+          "counts": {
+            "13-10-2014": 1,
+            "19-07-2014": 6
+          },
+          "input": "19-07-201419-07-201424-06-201719-07-201419-07-201413-10-201419-07-201468-01-201619-07-20142\n",
+          "reason": "valid",
+          "source_sha256": "28e737a4dc274793afe7a93000126f6c058805c3db6fb08656e07b1747cefd80",
+          "valid": true,
+          "winners": [
+            "19-07-2014"
+          ]
+        },
+        {
+          "counts": {
+            "31-12-2013": 1
+          },
+          "input": "31-12-2013\n",
+          "reason": "valid",
+          "source_sha256": "5ef883bf75271638e65590b37c4ed460cc798facea7e16679cc656464953621e",
+          "valid": true,
+          "winners": [
+            "31-12-2013"
+          ]
+        },
+        {
+          "counts": {
+            "01-01-2013": 1
+          },
+          "input": "20-12-2012----20-12-2012-----01-01-2013\n",
+          "reason": "valid",
+          "source_sha256": "5f450701cc0ece1bdd3e30540e5c1b16b1db45d20eab0eb2c02cb7d616937213",
+          "valid": true,
+          "winners": [
+            "01-01-2013"
+          ]
+        },
+        {
+          "counts": {
+            "31-12-2013": 1
+          },
+          "input": "31-12-2013\n",
+          "reason": "valid",
+          "source_sha256": "a4133f136976c292c4f88ea936f305516cda13ae95e80266699f321730bcb0c3",
+          "valid": true,
+          "winners": [
+            "31-12-2013"
+          ]
+        }
+      ],
+      "sha256": "653b0c7e48be857be5768a4fa52a18fcc64835966a78c1e3f9c70332ad5221e0"
+    }
+  },
+  "role": "training_semantic_constraint_audit",
+  "script_sha256": "e74246ef1834b097e582d072d8b8b052cb0b8dcd722ace02b800b3322c931a9e",
+  "supplied_validator_source": "#include \"testlib.h\"\n#include <bits/stdc++.h>\nusing namespace std;\nint main(int argc, char* argv[]) {\n    registerValidation(argc, argv);\n    string s = inf.readLine(\"[0-9-]+\", \"Prophesy\");\n    ensuref(s.length() <= 100000, \"Length of the Prophesy must not exceed 100000, but is %d\", (int)s.length());\n    inf.readEof();\n    return 0;\n}\n"
+}

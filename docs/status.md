@@ -1,6 +1,8 @@
 # Current source-transfer state — 2026-10-10
 
-Latest recovery state (2026-10-11): full-token human-source inference responses were lost with the Colab VM before download; only 112 progress records / 4,852 generated tokens survive, with no judged outcomes and unknown measured generation time. All trained adapters and audited target-cap comparisons remain preserved. Full-token replay requires an explicit amendment; mutation full-token inference has not run.
+**Current priority — semantic training-data correction:** one 260B human witness contains no valid date, violating the official unique-date guarantee. Its inclusion in the original GPU training audit and source-study human exports is confirmed; all six mutation witnesses for this problem pass the targeted check. Further updates under the existing online protocol must not execute. Prepared round-one bundles remain preserved but unexecuted. Existing models/results are development diagnostics pending corrected exports, broader constraint audits and replication.
+
+Latest recovery state (2026-10-11): full-token human-source inference responses were lost with the Colab VM before download; only 112 progress records / 4,852 generated tokens survive, with no judged outcomes and unknown measured generation time. All trained adapters and audited target-cap comparisons remain preserved. The explicit local recovery amendment is committed, human full-token replay completes all 112 responses and passes recovery verification (4,877 tokens, 188.8 seconds), and mutation full-token inference is running. Human independent program judging is active. Full-cap comparisons require linked recovery verification and retain lost-work costs and cross-hardware limitations.
 
 The first matched equal-example training and validation comparison is complete and audited. A separate paper remains conditional on a stronger independent contribution. Final-test programs remain unexecuted.
 

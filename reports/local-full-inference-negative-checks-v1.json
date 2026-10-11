@@ -1,0 +1,16 @@
+{
+  "role": "local_full_inference_negative_checks",
+  "source_verification_sha256": "7d930878872559852f7455b76f58fdd14fa2f59c213887cf88b3c9ecab9e7264",
+  "verifier_sha256": "330d1383c32f12f122dd85ca6e3b40147c3243fc502e42066edd86e03b0e687a",
+  "checks": {
+    "wrong_gpu": {
+      "rejected": true,
+      "reason": "Wrong inference identity or hardware"
+    },
+    "changed_seed": {
+      "rejected": true,
+      "reason": "Changed seed or invalid timing"
+    }
+  },
+  "note": "Actual completed human inference copied into isolated negative fixtures. A resealed changed seed and wrong GPU are rejected; original artifacts are untouched."
+}

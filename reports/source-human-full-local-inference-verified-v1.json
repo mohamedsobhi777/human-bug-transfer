@@ -1,0 +1,28 @@
+{
+  "amendment_sha256": "d15dc09a35ffaf333d0c899d3db51c81dea4467d8844fc5b174601420bb49eff",
+  "completion": {
+    "examples": 112,
+    "predictions_sha256": "9a52aa242f716ad04854eda47571b091a48ffbc6377e8f1dc0382e79c612dc0f"
+  },
+  "condition": "human-full",
+  "examples": 112,
+  "generated_tokens": 4877,
+  "generation_seconds": 188.7879374427721,
+  "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "lost_prior_work": {
+    "completed_progress_rows": 112,
+    "cost_rule": "Retain separately as irrecoverable work; unavailable seconds are unknown, not zero.",
+    "generated_tokens": 4852,
+    "generation_seconds": null,
+    "outcomes_judged": false,
+    "responses_available": false
+  },
+  "metadata_sha256": "1822dbdd0a137147df9cb9083d6b5fe72f4eaa37da0a435a83fa7b8024b6a9dd",
+  "note": "Inference identity and transport checks; independent program judgments and all-positive semantic/repeat audits remain required. Lost cost is separate, and unknown seconds are not zero.",
+  "original_request_sha256": "12899c81e4839ae62da9f557ac661f37ae8e5bfbe65507f8f616aabf191482fa",
+  "prompt_tokens": 132877,
+  "request_sha256": "c6982c3b59d679146eb86b86b88569703f11d2b96b2287347e2a4d57439e53ba",
+  "role": "verified_local_full_token_inference",
+  "torch": "2.11.0+cu130",
+  "verifier_sha256": "330d1383c32f12f122dd85ca6e3b40147c3243fc502e42066edd86e03b0e687a"
+}

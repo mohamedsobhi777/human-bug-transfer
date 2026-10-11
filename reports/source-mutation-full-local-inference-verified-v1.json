@@ -1,0 +1,21 @@
+{
+  "amendment_sha256": "d15dc09a35ffaf333d0c899d3db51c81dea4467d8844fc5b174601420bb49eff",
+  "completion": {
+    "examples": 112,
+    "predictions_sha256": "2df2ac7b45b5e887b83748bb1b51b2644f59109887884b77b566be90fd064fc5"
+  },
+  "condition": "mutation-full",
+  "examples": 112,
+  "generated_tokens": 2341,
+  "generation_seconds": 107.42025540210307,
+  "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "lost_prior_work": null,
+  "metadata_sha256": "a453754ef8404204a6a0497a1398c6953d03652934ffeab69c53def485f1e854",
+  "note": "Inference identity and transport checks; independent program judgments and all-positive semantic/repeat audits remain required. Lost cost is separate, and unknown seconds are not zero.",
+  "original_request_sha256": "19953e47eb627723c2ea849a24854946e49e9e27d48a7f560132e3232c3bf9ff",
+  "prompt_tokens": 132877,
+  "request_sha256": "b2221b1ff77430c1e7747545582b88c4a0103ac3aba0d17256b74f464b3b0ce7",
+  "role": "verified_local_full_token_inference",
+  "torch": "2.11.0+cu130",
+  "verifier_sha256": "330d1383c32f12f122dd85ca6e3b40147c3243fc502e42066edd86e03b0e687a"
+}

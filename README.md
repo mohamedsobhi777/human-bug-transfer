@@ -2,6 +2,8 @@
 
 **Status:** verified human and mutation pools constructed; symmetric stability and tokenizer filtering yields 221 examples per source on 59 tasks. Both equal-example source training runs are completed and verified; the first common held-out validation is complete. The first audited comparison finds 10/112 (human) and 13/112 (mutation), with uncertainty including zero and unequal token exposure; the subsequent common target-token-cap comparison finds 16/112 versus 4/112, favoring human training in that single-seed condition. Full-sequence-cap validation and broader controls remain outstanding. See [current status](docs/status.md).
 
+**Data correction (2026-10-11):** a statement-level audit found one invalid human training witness on 260B that the supplied validator and agreeing references accepted. It appears in the trained human conditions. Preserve existing results as development diagnostics; further online updates are held while semantic checks, corrected data and replication are prepared. Independently audited validation discoveries are not silently removed or relabeled.
+
 ## Research question
 
 Which training bug sources produce counterexample generators that generalize to real human mistakes on unseen problems?

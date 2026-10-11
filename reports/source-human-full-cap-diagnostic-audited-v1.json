@@ -1,0 +1,114 @@
+{
+  "role": "audited_source_full_cap_diagnostic",
+  "condition": "human-full",
+  "summary": {
+    "active": 98,
+    "by_problem": {
+      "1030_E": {
+        "eligible": 6,
+        "found": 1
+      },
+      "1053_C": {
+        "eligible": 6,
+        "found": 0
+      },
+      "1107_D": {
+        "eligible": 6,
+        "found": 1
+      },
+      "1129_A2": {
+        "eligible": 6,
+        "found": 0
+      },
+      "1195_D2": {
+        "eligible": 6,
+        "found": 3
+      },
+      "1227_A": {
+        "eligible": 6,
+        "found": 1
+      },
+      "1334_D": {
+        "eligible": 6,
+        "found": 1
+      },
+      "167_C": {
+        "eligible": 6,
+        "found": 0
+      },
+      "331_E2": {
+        "eligible": 6,
+        "found": 0
+      },
+      "379_A": {
+        "eligible": 6,
+        "found": 2
+      },
+      "39_H": {
+        "eligible": 6,
+        "found": 1
+      },
+      "425_D": {
+        "eligible": 6,
+        "found": 1
+      },
+      "544_E": {
+        "eligible": 6,
+        "found": 0
+      },
+      "662_C": {
+        "eligible": 6,
+        "found": 0
+      },
+      "709_E": {
+        "eligible": 6,
+        "found": 1
+      },
+      "820_A": {
+        "eligible": 6,
+        "found": 0
+      },
+      "915_A": {
+        "eligible": 4,
+        "found": 0
+      },
+      "938_B": {
+        "eligible": 6,
+        "found": 2
+      },
+      "990_E": {
+        "eligible": 6,
+        "found": 0
+      }
+    },
+    "eligible": 112,
+    "executions": {
+      "candidate_runs": 99,
+      "checker_runs": 196,
+      "reference_runs": 198,
+      "validator_runs": 109
+    },
+    "found": 14,
+    "generated_tokens": 4877,
+    "generation_seconds": 188.7879374427721,
+    "judgments_sha256": "df3d85302cdd103b67274e56734b5c6a4fc7ab8f3355ae359fa6cc4a32d90ca0",
+    "note": "Cumulative development evaluation, conditional on construction and stability screening. Oracle failures earn no discovery credit. Independent semantic and repeat audits remain required for positive findings.",
+    "prompt_tokens": 132877,
+    "role": "validation_episode_progress",
+    "round_manifest_sha256": "51722b81bebabdcbda86a4b6113300b4ab07f6e51dc9d3e41e27be492ac57543",
+    "rounds_completed": 1,
+    "status_counts": {
+      "accepted": 83,
+      "candidate_runtime_error": 2,
+      "invalid_input": 10,
+      "invalid_json": 3,
+      "wrong_answer": 14
+    }
+  },
+  "positive_findings": 14,
+  "findings_audit_sha256": "e1ec95cc7da66a0ba34cc41f42536ec27b0a77d0972b14e2f6ff6fb33eb122b5",
+  "inference_verification_sha256": "7d930878872559852f7455b76f58fdd14fa2f59c213887cf88b3c9ecab9e7264",
+  "training_data_audit_sha256": "fed821fbbc15ab5b6a876f291ed79a393225e8c7385aeb82e477489a1ae34177",
+  "diagnostic_only": true,
+  "note": "All fourteen validation positives pass independent semantic and twenty repeat checks. One invalid human training target was subsequently identified; corrected-data replication is required. Lost prior inference cost is recorded in the linked recovery verification. Mutation paired comparison remains pending."
+}
