@@ -13,6 +13,8 @@ p.add_argument('--mutation', type=Path, required=True)
 p.add_argument('--protocol', type=Path, default=Path('configs/source-token-cap-validation-v1.json'))
 p.add_argument('--human-audit', type=Path, required=True)
 p.add_argument('--mutation-audit', type=Path, required=True)
+p.add_argument('--human-inference-verification', type=Path)
+p.add_argument('--mutation-inference-verification', type=Path)
 p.add_argument('--output', type=Path, required=True)
 args = p.parse_args()
 if args.output.exists(): raise ValueError('Refusing to overwrite source comparison')
@@ -21,6 +23,7 @@ if protocol['role'] != 'source_token_cap_validation_protocol' or protocol['initi
     raise ValueError('Wrong source validation protocol')
 conditions = {}
 audits = {}
+recovery_checks = {}
 for name, root in [('human', args.human), ('mutation', args.mutation)]:
     episodes, meta = load_round(root)
     condition = name+'-'+args.axis
@@ -58,6 +61,32 @@ for name, root in [('human', args.human), ('mutation', args.mutation)]:
             raise ValueError('Evaluation provenance changed: '+key)
     if meta['mode'] != 'feedback' or len(episodes) != protocol['eligible']:
         raise ValueError('Wrong mode or coverage: '+name)
+    if args.axis == 'full':
+        # Full-cap responses were collected under the separately frozen local
+        # recovery amendment. Bind this fact and the lost cost to the analysis.
+        verification_path = getattr(args, name+'_inference_verification')
+        if verification_path is None:
+            raise ValueError('Full-cap comparison requires explicit recovery verification')
+        verified = json.loads(verification_path.read_text())
+        amendment_path = Path('configs/source-full-local-recovery-v1.json')
+        amendment = json.loads(amendment_path.read_text())
+        bundle = Path('outputs/source-token-caps-v1')/f'local-{condition}-inference-v1'
+        if (verified['role'] != 'verified_local_full_token_inference'
+            or verified['condition'] != condition or verified['examples'] != protocol['eligible']
+            or verified['amendment_sha256'] != sha256_file(amendment_path)
+            or verified['verifier_sha256'] != sha256_file(Path('scripts/verify_local_full_inference.py'))
+            or verified['request_sha256'] != sha256_file(bundle/'request.json')
+            or verified['metadata_sha256'] != sha256_file(bundle/'result/metadata.json')
+            or verified['completion'] != json.loads((bundle/'result/complete.json').read_text())
+            or verified['completion']['predictions_sha256'] != meta['predictions_sha256']
+            or sha256_file(bundle/'result/predictions.jsonl') != meta['predictions_sha256']
+            or verified['gpu'] != amendment['gpu'] or verified['torch'] != amendment['torch']):
+            raise ValueError('Full-cap recovery identity or hardware differs')
+        expected_lost = amendment['lost_human_full_work'] if name == 'human' else None
+        if verified['lost_prior_work'] != expected_lost:
+            raise ValueError('Lost inference work was omitted or altered')
+        recovery_checks[name] = dict(verification_sha256=sha256_file(verification_path),
+            report=verified, cross_axis_limitation=amendment['comparison_limitation'])
     for key in ['generation_config', 'seed', 'source_export_manifest_sha256', 'stability_summary_sha256']:
         if meta[key] != protocol[key]: raise ValueError('Validation protocol changed: '+key)
     # Only source identity, its data hashes, and measured token exposure may
@@ -102,6 +131,7 @@ result.update(role='paired_source_token_cap_development_comparison', budget_axis
     mutation_round_manifest_sha256=sha256_file(args.mutation/'manifest.json'),
     comparison_script_sha256=sha256_file(Path(__file__)), git=git_state(),
     verified_findings_audits=audits,
+    execution_recovery=recovery_checks,
     interpretation='Mutation minus human. Common token cap within this axis, independently initialized checkpoints; whole-example slack, occurrence counts, optimizer steps and other-axis token exposure differ. All conditions retain the same unique example and problem coverage. Bug difficulty may differ. Single seed, development split. Every positive has a linked bounded independent oracle and 20 repeat wrong-answer checks; these do not establish benchmark-wide correctness.')
 write_json(args.output,result)
 print(json.dumps(result['final'],indent=2))
