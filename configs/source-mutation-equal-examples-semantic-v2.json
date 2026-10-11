@@ -1,0 +1,32 @@
+{
+  "epochs": 3,
+  "expected_dataset_sha256": "e3469c9d8ede56b16f591a21bae416f79cc9e8be54d3c81420e59c6852d68545",
+  "expected_manifest_sha256": "de73dfbd0be1109bedcf6fb70ec967920f6f71d6d445dc888438265d5d83a870",
+  "gradient_accumulation": 4,
+  "learning_rate": 0.0001,
+  "lora_alpha": 32,
+  "lora_rank": 16,
+  "max_length": 8192,
+  "max_steps": -1,
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "role": "source_transfer_semantically_corrected_equal_examples_training",
+  "save_strategy": "epoch",
+  "seed": 20261010,
+  "selection_rule": "Final three-epoch checkpoint from the pinned fresh base and seed, corrected same221 source identities across59 common tasks. Equal examples are not equal tokens. No validation-dependent checkpoint selection.",
+  "source_kind": "synthetic_mutation",
+  "expected_included_examples": 221,
+  "expected_excluded_examples": 0,
+  "expected_training_exposure": {
+    "forwards": 663,
+    "examples": 663,
+    "input_tokens": 1095144,
+    "target_tokens": 174993
+  },
+  "expected_optimizer_steps": 168,
+  "required_gpu": "A100",
+  "required_torch": "2.11.0+cu130",
+  "shared_harness_commit": "80e304a2c75aaf074e75a1badf379bc328f0c4f8",
+  "shared_trainer_sha256": "48771ea88559bd360d0eb8059de89936de8f97af16235e7c853a9ac3d1d17707",
+  "corrected_matching_sha256": "38eb1ee33e5a67ec5ae90f22774e150c9ea0b4c309db0d03a6bca1d61c6272a9"
+}

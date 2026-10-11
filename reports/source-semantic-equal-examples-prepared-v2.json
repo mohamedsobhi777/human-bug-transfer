@@ -1,0 +1,31 @@
+{
+  "role": "corrected_source_training_bundles_prepared",
+  "conditions": {
+    "human": {
+      "request_sha256": "0176120b0b452a565b97a94c0416096304c77f31e834f09982680199b77b698b",
+      "archive_sha256": "d63600f60fdce2b22a1d48ba4607133d29a09f513af04f188a79270203c61364",
+      "training_exposure": {
+        "forwards": 663,
+        "examples": 663,
+        "input_tokens": 998019,
+        "target_tokens": 81630
+      }
+    },
+    "mutation": {
+      "request_sha256": "ce94d87456b5bd9d8e473795742043e988a41dd550574c1f47a39130a7b5dde5",
+      "archive_sha256": "42bd9370fe4d04a47888b1ffb31adc022147879791cddf8a2757c3c3bb8d79f7",
+      "training_exposure": {
+        "forwards": 663,
+        "examples": 663,
+        "input_tokens": 1095144,
+        "target_tokens": 174993
+      }
+    }
+  },
+  "examples_per_condition": 221,
+  "problems": 59,
+  "optimizer_steps_per_condition": 168,
+  "trainer_adaptation": "Root path only",
+  "training_started": false,
+  "preparer_sha256": "af37b2cdc9a85ddb59fd2b4b78e0f718bcb46bb0f57758e471fdf302f7f3f6e0"
+}
