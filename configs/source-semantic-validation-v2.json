@@ -1,0 +1,45 @@
+{
+  "role": "corrected_source_development_validation",
+  "checkpoint_selection": "Only independently verified final168-step,three-epoch corrected matched-source endpoints; same first-attempt protocol for both sources.",
+  "split": "validation",
+  "final_test_execution": false,
+  "programs": 112,
+  "problems": 19,
+  "source_round": "../counterexample-search-rl/outputs/episodes-sft-repaired-feedback-v1/round-000",
+  "source_manifest_sha256": "c7782eb2ee6936363b54be0b5678d1d52c64539fa973714db3d916017ea70f1e",
+  "source_requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+  "source_states_sha256": "aaf6bd6bc1bbfae514bfd32adfe37be09bc5963def45cf31e5361b95327638d6",
+  "generation_config": {
+    "enable_thinking": false,
+    "initial_attempts": 1,
+    "max_context_tokens": 16384,
+    "max_input_bytes": 8192,
+    "max_new_tokens": 2048,
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "temperature": 0.7,
+    "top_k": 20,
+    "top_p": 0.8
+  },
+  "seed": 20261010,
+  "inference_script_sha256": "f3dd752cd0b671cc51d5ff45f57dca2f92751c6dde6dcab72c29e49871c02ad9",
+  "judge_script_sha256": "db8a007a6924c1953a2371b38df4ff68c954b3d0bea708e78801e208d34e2f37",
+  "training_verifier_sha256": "810869c66f3995006420e52f6c6d91ea89ccbfa9a2c7e32e2d5614ccf77126a8",
+  "scope": "Initial fixed first-attempt development pass; preserve episode state for later four-attempt feedback/independent controls. Positives require independent semantic checks and repeated normal-exit failures. No final test or efficacy-based checkpoint selection.",
+  "conditions": {
+    "human": {
+      "training_config_path": "configs/source-human-equal-examples-semantic-v2.json",
+      "training_config_sha256": "e0775492c7e98e34a5bf95290556926cba3f18bdfebab3cdd9f806f34eb6aec7",
+      "training_request_sha256": "0176120b0b452a565b97a94c0416096304c77f31e834f09982680199b77b698b"
+    },
+    "mutation": {
+      "training_config_path": "configs/source-mutation-equal-examples-semantic-v2.json",
+      "training_config_sha256": "d32f1022a10dc9cb8a0781d0b5de83b13aec77dc44e2e09699363c312dd1b23b",
+      "training_request_sha256": "ce94d87456b5bd9d8e473795742043e988a41dd550574c1f47a39130a7b5dde5"
+    }
+  },
+  "comparison": "Equal examples and per-problem counts; unequal input and target tokens. Mutation minus human; paired problem bootstrap, 10000 draws, seed20261010; single training seed, development only.",
+  "required_gpu": "A100",
+  "required_torch": "2.11.0+cu130",
+  "shared_harness_commit": "1ed784782946e62a657646303cee6a2d94982d5e"
+}
