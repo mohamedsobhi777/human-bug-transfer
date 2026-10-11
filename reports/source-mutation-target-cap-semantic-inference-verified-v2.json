@@ -1,0 +1,24 @@
+{
+  "role": "corrected_token_cap_validation_inference_verified",
+  "condition": "mutation-target",
+  "passed": true,
+  "examples": 112,
+  "problems": 19,
+  "generated_tokens": 9602,
+  "prompt_tokens": 132877,
+  "generation_seconds": 930.3935308009989,
+  "truncated": 3,
+  "files_sha256": {
+    "configs/source-token-cap-semantic-validation-v2.json": "32f58c0286f34fe5858914b2ffc6298ba4ba92f2941905e803561fe14fcd6971",
+    "reports/source-mutation-target-cap-semantic-v2.json": "814db8b9847339970576699e25c6f0d337bd5ed416da0220b531ccab31a90f0a",
+    "configs/source-mutation-target-cap-semantic-v2.json": "8a1a01eae4bf28a281ffaf89188b0299abba731c6e6b8c1f7ef4245a7f42d2dd",
+    "outputs/source-token-caps-semantic-v2/mutation-target/request.json": "26bc7cc7af42ac25138362c124fb3ef2a96335230db60e970c91afba65c3cbc2",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-target-cap-semantic-v2/round-000/manifest.json": "a2b81c48c36ae2367f0db852e5d3e60205c982b3cd19734344defeea24fbc300",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-target-cap-semantic-v2/round-000/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "outputs/source-token-caps-semantic-v2/mutation-target-inference-downloaded/result/metadata.json": "d2afdd3d040dca002de024e2cc593f9e7d4ff8430b6ab2115f7813df0d1623fa",
+    "outputs/source-token-caps-semantic-v2/mutation-target-inference-downloaded/result/complete.json": "6065519a3bbf0c9b1773403fdebba8a98a01bac49c09df797e276fe86a22e435",
+    "outputs/source-token-caps-semantic-v2/mutation-target-inference-downloaded/result/predictions.jsonl": "d3496dbce7a2e2d7bcb180459c583a91b6a48d7b866fbf96205fb8860b52ff55",
+    "/home/mohamed/tries/2026-10-10-icips-2026/human-bug-transfer/scripts/verify_semantic_token_cap_inference.py": "52791bdd811086d18262a494c79a94b3a42e6abd6628adf3f651d35c06b2f2b3"
+  },
+  "note": "Exact ordered identities, prompts, seeds, metadata and reported token bounds verified. Raw generated token IDs were not retained; generation counts cannot be independently reconstructed from decoded text. No judging or efficacy claim."
+}
