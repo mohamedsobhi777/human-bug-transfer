@@ -1,0 +1,7 @@
+{
+  "role": "corrected_token_cap_verifier_gate",
+  "historical_request_rejected": true,
+  "rejected_before_result_read_or_output": true,
+  "verifier_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344",
+  "note": "Actual historical bundle rejected. Positive GPU endpoint verification awaits new training."
+}
