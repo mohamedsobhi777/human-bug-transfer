@@ -1,5 +1,11 @@
 # Current source-transfer state — 2026-10-11
 
+Corrected SFT validation inference is complete and independently checked: 112 ordered responses across 19 validation problems, 3,430 generated tokens, 132,877 prompt tokens, 344.8 generation seconds and no token-cap truncations. The downloaded archive matches the server SHA-256. The CLI reported an observation timeout after successful server completion; no responses were regenerated. Execution judging is running, and all positive findings still require independent semantic and repeat audits. [Inference artifacts](https://wandb.ai/mohamedsobhi777/counterexample-search-rl/runs/3e0kgtq0).
+
+Corrected matched-source training is running sequentially on a second A100 (`icips-source-semantic-v2`), starting each condition from the pinned fresh base model. Frozen inputs use 221 examples on 59 common tasks per source and the same three-epoch, 168-step recipe. Planned exposure is 81,630 human versus 174,993 mutation target tokens, and 998,019 versus 1,095,144 total input tokens. Equal examples do not equalize tokens. The input bundles and root-only trainer adaptations are archived in [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/7eycxdin); endpoint verification and common validation remain pending.
+
+Earlier milestone records below are chronological evidence and may describe states superseded by this update.
+
 Corrected SFT completed and independently verified:330 steps/3 epochs,438 included examples,exact177996 target-token exposure,504 finite adapter tensors. Final adapter b33e4423f655f47be776e08601ed782256de5c01bd47943bff329d41d3d8d831. Frozen112-program validation inference launched on the same A100; findings not yet judged. [Training run](https://wandb.ai/mohamedsobhi777/counterexample-search-rl/runs/b7gq8s9y).
 
 Corrected reward judge:33 targeted tests and a real sandbox invalid/valid260B integration pass. A separate hash-bound reward runner is prepared; full fresh-rollout integration is pending. Corrected SFT continues on its existing A100 session. [Judge evidence](https://wandb.ai/mohamedsobhi777/counterexample-search-rl/runs/z5lns437).
