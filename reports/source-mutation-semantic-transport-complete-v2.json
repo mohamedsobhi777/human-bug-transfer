@@ -1,0 +1,32 @@
+{
+  "role": "corrected_mutation_validation_transport_complete",
+  "examples": 112,
+  "archive_sha256": "64b3a005a8a0ad58a7b7e5da5cc693bbd0c4e30351604cbf079a8ed61d48b456",
+  "remote_archive_sha256": "64b3a005a8a0ad58a7b7e5da5cc693bbd0c4e30351604cbf079a8ed61d48b456",
+  "archive_bytes": 14285,
+  "all_preserved_prefixes_exact": true,
+  "backups": [
+    {
+      "path": "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/recovery-prefix-001.jsonl",
+      "responses": 79,
+      "sha256": "15c12822fb2a2aa7e6d87335b17e7dd239be959b5275b6218e4582d32e87b8da"
+    },
+    {
+      "path": "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/recovery-prefix-002.jsonl",
+      "responses": 79,
+      "sha256": "15c12822fb2a2aa7e6d87335b17e7dd239be959b5275b6218e4582d32e87b8da"
+    },
+    {
+      "path": "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/recovery-prefix-004.jsonl",
+      "responses": 80,
+      "sha256": "34f1e6d11162dfba41721484cfb08c8bed4eb94a2a03f43b220063fe1d4b3ca9"
+    },
+    {
+      "path": "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/recovery-prefix-005.jsonl",
+      "responses": 84,
+      "sha256": "754da1ffcd9432052a652858bc02d839e0977bba3c4b890da535fa1972e6491f"
+    }
+  ],
+  "regenerated_responses": 0,
+  "note": "Original GPU job completed after client connection loss. Kernel API and growing files confirmed continued execution. All responses recovered from the original completed artifact, with no rerun."
+}

@@ -1,0 +1,22 @@
+{
+  "role": "corrected_source_validation_inference_verified",
+  "condition": "mutation",
+  "passed": true,
+  "examples": 112,
+  "problems": 19,
+  "generated_tokens": 13787,
+  "prompt_tokens": 132877,
+  "generation_seconds": 1362.3662582209995,
+  "truncated": 5,
+  "files_sha256": {
+    "configs/source-semantic-validation-v2.json": "fc20a90063dbeb1b418cf7bfbbdf4053c127149f7f1155165cc93dab8093c1f4",
+    "reports/source-mutation-semantic-equal-examples-verified-v2.json": "5b7248e90b267d862b11554654fe49e6dd4542bcc87989c218549f6cf4935bbd",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/manifest.json": "5a116b32c652439f65bc22c54fe8b390d9414811333466b5964444187d67770f",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/result/metadata.json": "5809f8e93a3bea6e45ec45724c2318c79d1db8f952e3d8ea709b37218e2e8e73",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/result/complete.json": "85b2b5dc8376b6396aaceae1544f2fbaac850511e4f19d8569b7b908900f9c73",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-semantic-v2/round-000/result/predictions.jsonl": "4242b4ad4229bbac511dd0df1c6095b3c266d113c5a970474a00489a0abd6585",
+    "/home/mohamed/tries/2026-10-10-icips-2026/human-bug-transfer/scripts/verify_semantic_source_inference.py": "347741dc7aa002aaccb610d20009ca45b3122692fdb87ba81c0eb4cb084f2aa4"
+  },
+  "note": "Exact ordered identities, prompts, seeds, metadata and reported token bounds verified. Raw generated token IDs were not retained; generation counts cannot be independently reconstructed from decoded text. No judging or efficacy claim."
+}
