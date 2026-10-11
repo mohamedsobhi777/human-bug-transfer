@@ -1,0 +1,73 @@
+{
+  "conditions": {
+    "human-full": {
+      "budget": 1000000,
+      "exposure": {
+        "examples": 664,
+        "forwards": 664,
+        "input_tokens": 999716,
+        "target_tokens": 81654
+      },
+      "next_cost": 1227,
+      "optimizer_steps": 166,
+      "request_sha256": "407b54fc47a2b98c1242536bc336717b83a12e33cfbcf263d21e6aad64639fc1",
+      "slack": 284,
+      "unique_examples": 221,
+      "unique_problems": 59,
+      "used": 999716
+    },
+    "human-target": {
+      "budget": 80000,
+      "exposure": {
+        "examples": 661,
+        "forwards": 661,
+        "input_tokens": 990980,
+        "target_tokens": 77303
+      },
+      "next_cost": 4312,
+      "optimizer_steps": 166,
+      "request_sha256": "fb2235e4179d34d4eb69130ae1bfedf82c157c3d66c58260401357bfbba06bd3",
+      "slack": 2697,
+      "unique_examples": 221,
+      "unique_problems": 59,
+      "used": 77303
+    },
+    "mutation-full": {
+      "budget": 1000000,
+      "exposure": {
+        "examples": 606,
+        "forwards": 606,
+        "input_tokens": 999520,
+        "target_tokens": 154932
+      },
+      "next_cost": 1976,
+      "optimizer_steps": 152,
+      "request_sha256": "a912a38700f6d7ae981676a6cdb46403ccf9e8a058a23662112f47965aab61b2",
+      "slack": 480,
+      "unique_examples": 221,
+      "unique_problems": 59,
+      "used": 999520
+    },
+    "mutation-target": {
+      "budget": 80000,
+      "exposure": {
+        "examples": 266,
+        "forwards": 266,
+        "input_tokens": 442421,
+        "target_tokens": 78232
+      },
+      "next_cost": 3553,
+      "optimizer_steps": 67,
+      "request_sha256": "26bc7cc7af42ac25138362c124fb3ef2a96335230db60e970c91afba65c3cbc2",
+      "slack": 1768,
+      "unique_examples": 221,
+      "unique_problems": 59,
+      "used": 78232
+    }
+  },
+  "note": "Corrected-data replication of the previously frozen 80,000 target-token and 1,000,000 full-token caps, with unchanged selector, seed and trainer. Frozen intended exposure only. No training or transfer result yet; common caps leave different measured token counts and optimizer steps.",
+  "preparation_script_sha256": "ae8416ab8c3ba2ccc907baa3618452718958b19b2faeb4474a8fbb7bd744f2df",
+  "role": "prepared_corrected_source_token_cap_conditions",
+  "selector_sha256": "5e88511bf92cac35de63ee43dea690282a0e454dbb4944240c8dfdc3796da6cc",
+  "trainer_sha256": "48771ea88559bd360d0eb8059de89936de8f97af16235e7c853a9ac3d1d17707"
+}

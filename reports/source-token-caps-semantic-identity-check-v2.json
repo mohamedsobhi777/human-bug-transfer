@@ -1,0 +1,47 @@
+{
+  "role": "corrected_source_token_cap_identity_and_budget_check",
+  "conditions": {
+    "human-target": {
+      "occurrences": 661,
+      "same_ordered_source_identities_as_historical_control": true,
+      "changed_target_occurrences": 6,
+      "all_witness_hashes_match_targets": true,
+      "used": 77303,
+      "budget": 80000,
+      "next_whole_example_would_exceed_cap": true,
+      "request_sha256": "fb2235e4179d34d4eb69130ae1bfedf82c157c3d66c58260401357bfbba06bd3"
+    },
+    "human-full": {
+      "occurrences": 664,
+      "same_ordered_source_identities_as_historical_control": true,
+      "changed_target_occurrences": 6,
+      "all_witness_hashes_match_targets": true,
+      "used": 999716,
+      "budget": 1000000,
+      "next_whole_example_would_exceed_cap": true,
+      "request_sha256": "407b54fc47a2b98c1242536bc336717b83a12e33cfbcf263d21e6aad64639fc1"
+    },
+    "mutation-target": {
+      "occurrences": 266,
+      "same_ordered_source_identities_as_historical_control": true,
+      "changed_target_occurrences": 1,
+      "all_witness_hashes_match_targets": true,
+      "used": 78232,
+      "budget": 80000,
+      "next_whole_example_would_exceed_cap": true,
+      "request_sha256": "26bc7cc7af42ac25138362c124fb3ef2a96335230db60e970c91afba65c3cbc2"
+    },
+    "mutation-full": {
+      "occurrences": 606,
+      "same_ordered_source_identities_as_historical_control": true,
+      "changed_target_occurrences": 3,
+      "all_witness_hashes_match_targets": true,
+      "used": 999520,
+      "budget": 1000000,
+      "next_whole_example_would_exceed_cap": true,
+      "request_sha256": "a912a38700f6d7ae981676a6cdb46403ccf9e8a058a23662112f47965aab61b2"
+    }
+  },
+  "selector_unchanged": true,
+  "note": "All original ordered source identities and prompts retained under the unchanged selector and caps; only repaired assistant targets and their derived witness hashes differ. Prepared exposure only, no corrected cap training run yet."
+}
