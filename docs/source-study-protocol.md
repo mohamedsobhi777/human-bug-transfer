@@ -1,5 +1,15 @@
 # Source-transfer study: execution plan
 
+## Corrected execution status — 2026-10-11
+
+The construction and first-run sections below preserve the historical protocol. Their original targets and counts are superseded for new experiments by the corrected exports in the companion repository. Focused review of all 75 training problems repaired four human witnesses and one mutation witness without changing source identities; all corrected inputs pass the supplied validators and applicable supplements.
+
+The corrected equal-example comparison is complete: human 14/112 versus mutation 12/112, with all positives independently audited and a descriptive problem-level interval that includes zero. All four corrected token-cap models are trained and independently verified. Their common first-attempt validation is running under `configs/source-token-cap-semantic-validation-v2.json`. Report the target-token and full-sequence-token contrasts separately, including realized exposure and inference costs; do not select a source ranking from whichever budget looks favorable.
+
+The corrected comparison implementation is `scripts/compare_semantic_token_cap_validation.py`. It requires verified corrected checkpoints and predictions, exact first-attempt provenance, and complete independent positive-finding audits with twenty normal-exit wrong-answer repeats. Its statistical calculation uses the unchanged shared episode comparison. Historical completed rounds are rejected before analysis.
+
+Model-generated sources, repeated seeds, broader benchmarks, near-duplicate analysis and release/demo work remain open. The third source must use a versioned generator and preserve all generation/filtering costs; generated mistakes require the same independent witness and public-example gates as the other sources. A separate paper remains conditional on an independent contribution.
+
 ## Initial audit result
 
 The first CodeContests training shard contains 272 problems with both correct and incorrect C++ source pools, before compilation or witness verification. Exact source hashing identifies four C++ program hashes assigned both correct and incorrect labels within the same problem, across three problems. These are conflicts in dataset labels, not proof of original judge errors; compilation settings, verdict types, and source collection may explain them.

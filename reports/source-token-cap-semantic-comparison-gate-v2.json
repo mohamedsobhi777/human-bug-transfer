@@ -1,0 +1,8 @@
+{
+  "role": "corrected_source_token_cap_comparison_historical_rejection",
+  "passed": true,
+  "historical_round_rejected": true,
+  "no_comparison_output": true,
+  "script_sha256": "26e8586fe08e31fc3f15d77eec9b8bdb48e728f2a56bb2aadfdbe1012974ce35",
+  "note": "Actual historical complete judged round is rejected against corrected training identity before reading placeholder audit paths. Corrected positive comparison awaits completed inference and audits."
+}
