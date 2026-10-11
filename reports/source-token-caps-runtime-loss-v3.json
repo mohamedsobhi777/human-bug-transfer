@@ -1,0 +1,48 @@
+{
+  "role": "source_token_cap_confirmed_runtime_loss",
+  "session": "icips-source-caps-semantic-v2",
+  "endpoint": "gpu-a100-s-kkb-ass1c2-1ablyrmgy77xk",
+  "server_assignment_absent": true,
+  "archived_original_conditions": {
+    "human-target": {
+      "role": "corrected_source_token_cap_inference_archive",
+      "condition": "human-target",
+      "bytes": 14327,
+      "sha256": "d4b1f8d36c07df0b64f7d560357873d9e9c1f338e4a20651faf0deced821d2a5",
+      "path": "/content/source-semantic-cap-human-target-inference.tar.gz",
+      "request_sha256": "e906c3b7851821ed148b9ec40738b1f5e1d35c0b7c01e88c37c8f7d68c8d5ee4",
+      "completion_sha256": "c537b981e47e392f19ad122a296047664c505297c13eddcd81edfb4ea9b28eab"
+    },
+    "mutation-target": {
+      "role": "corrected_source_token_cap_inference_archive",
+      "condition": "mutation-target",
+      "bytes": 14471,
+      "sha256": "1a5b44041437232576e91338bdce84e1f3ffaba6f0722be94afd2fdb5323b3ee",
+      "path": "/content/source-semantic-cap-mutation-target-inference.tar.gz",
+      "request_sha256": "825de9fd8832040e960145ba83485327cbb3e4b9198ea2a8857adbc909c7beb0",
+      "completion_sha256": "5edd6f1a126b1983cc43acc85723e130fbdaaa1ad532c38a017a26f6816391f8"
+    }
+  },
+  "preserved_mutation_target_rows": 71,
+  "preserved_mutation_target_sha256": "0ea8b80c3417e8830b434311c4ae85445af73d6f22681b4025bc11d070783f1c",
+  "observed_progress": {
+    "human-target": {
+      "rows": 112,
+      "generated_tokens": 9645
+    },
+    "mutation-target": {
+      "rows": 112,
+      "generated_tokens": 9602
+    },
+    "human-full": {
+      "rows": 9,
+      "generated_tokens": 260
+    }
+  },
+  "last_worker_log_sha256": "9a5a3677c9b49fd8410d9f1dff42ed71cf443d96a218a11c2fc3a5345195d482",
+  "completed_mutation_target_remaining_lost_rows": 41,
+  "lost_mutation_target_generated_tokens": 7461,
+  "unknown_lost_work": "Human-full progressed beyond the last captured nine-row log prefix by an unknown amount; no responses are retained. No observation proves whether mutation-full ever started before runtime loss.",
+  "cause": "Unknown; server assignment absence is confirmed. Not inferred from an observation timeout.",
+  "recovery": "Requires a frozen execution-recovery amendment. Preserve 71 mutation-target responses exactly and regenerate only unavailable responses; keep observed lost compute as additional expenditure. Audited human-target result remains complete and unchanged."
+}

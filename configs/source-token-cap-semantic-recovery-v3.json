@@ -1,0 +1,48 @@
+{
+  "role": "corrected_source_token_cap_execution_recovery",
+  "parent_protocol_sha256": "32f58c0286f34fe5858914b2ffc6298ba4ba92f2941905e803561fe14fcd6971",
+  "runtime_loss_report_sha256": "63ae123b7a58ad040b91f175b3dc0886351cf35e2fab4d9a12a4005ddc744dda",
+  "reason": "Confirmed loss of the assigned A100 runtime; the original mutation-target archive was recorded remotely but not downloaded.",
+  "unchanged": [
+    "four final trained checkpoints",
+    "canonical ordered requests",
+    "per-request seeds",
+    "generation parameters and token caps",
+    "A100-SXM4-40GB and Torch 2.11.0+cu130",
+    "pinned transformers 4.57.1, accelerate 1.10.1, peft 0.17.1",
+    "judge, independent positive audits, denominators and comparison analysis"
+  ],
+  "conditions": {
+    "human-target": {
+      "action": "preserve complete original inference and audited result; no replay",
+      "inference_report_sha256": "e689bcab19c4b64107ff6c08352d4eabb923f9f102da75a6c56d78ac3eb3343d",
+      "audited_report_sha256": "25d62a506c9af2aee0d2ae42bfd692e2336e475d7e918b16149ed365c239e067"
+    },
+    "mutation-target": {
+      "action": "preserve exact first 71 responses and infer only unavailable final 41",
+      "prefix_sha256": "0ea8b80c3417e8830b434311c4ae85445af73d6f22681b4025bc11d070783f1c",
+      "preserved_rows": 71,
+      "missing_rows": 41,
+      "known_lost_generated_tokens": 7461,
+      "original_total_generated_tokens": 9602
+    },
+    "human-full": {
+      "action": "infer all 112 unavailable responses with original request seeds",
+      "known_lost_rows_lower_bound": 9,
+      "known_lost_generated_tokens_lower_bound": 260,
+      "additional_lost_work": "unknown"
+    },
+    "mutation-full": {
+      "action": "infer all 112 unavailable responses with original request seeds",
+      "original_start_status": "unknown; no captured start observation before loss"
+    }
+  },
+  "selection": "Recovery membership depends only on retained artifact availability. No outcomes from the unavailable responses have been judged or used to select repetitions. Saved responses must not be regenerated or replaced.",
+  "provenance": "Versioned recovery runner and verifier must bind this amendment and preserve original prefix bytes. Composite output metadata must disclose mixed original/recovery provenance; do not claim it matches the unavailable original archive.",
+  "costs": "Report retained realized generation costs separately from known lost-work tokens and unknown extra work. Do not conceal replay costs or infer missing wall times.",
+  "numerical_limit": "Matching hardware, versions and per-request seeds does not prove bitwise equivalence to unavailable original responses.",
+  "backup": "Start read-only local response collection during recovery, with ordered identity/seed/prefix checks. Transport observation failures do not authorize restarting or resampling.",
+  "required_validation": "Every complete condition must pass the original frozen inference verifier plus a versioned recovery-provenance verifier where applicable; all positives require independent semantic checking and twenty normal-exit wrong-answer repeats before paired comparisons.",
+  "stage": "development_validation",
+  "final_test_execution": false
+}
