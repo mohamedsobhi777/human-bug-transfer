@@ -1,0 +1,44 @@
+{
+  "role": "corrected_source_cap_recovery_started",
+  "session": "icips-source-caps-recovery-v3",
+  "launch": {
+    "role": "corrected_source_cap_recovery_worker_launched",
+    "pid": 3099,
+    "log": "/content/source-cap-recovery-v3/worker.log"
+  },
+  "models_restored": {
+    "role": "corrected_source_cap_models_restored",
+    "models": {
+      "mutation-target": {
+        "bytes": 125859792,
+        "sha256": "5fd3b45aa21c90bb6f6df786d06e5d2519c21a3d7a586621667a062134941fe4",
+        "completion_sha256": "cfda5da635de818063b356c661cacf594f81c24dd1229806fa729a48ec812c36",
+        "adapter_sha256": "4b0bd5e07b314a305183088839969a9f580e734031d7d839969971301d05ed91"
+      },
+      "human-full": {
+        "bytes": 125999181,
+        "sha256": "e1adf8463744e2b66695699a13df650ac9b5839d710dd61ba9351ec3874f4f02",
+        "completion_sha256": "2bf3b473ce06a40c88c1e084587f90b26d7dfdba37bbe082bbaffd2b9899a883",
+        "adapter_sha256": "746d030759c8261c955d649991f38848308c723c00390ee77ce017853e40ac88"
+      },
+      "mutation-full": {
+        "bytes": 125940479,
+        "sha256": "728a7672a7917a5fd476476b40dcd1e35b3f5a3658e3a99f727e5a4630ddf433",
+        "completion_sha256": "a6e4ac36b9ffda6e3459ff715baed4e7b987a63601bf869148434845f5c81c42",
+        "adapter_sha256": "6d7de9ce33e66683d9eeeeed798187fe89556b676aab444195bf5c1f9cde3cd4"
+      }
+    }
+  },
+  "files_sha256": {
+    "outputs/source-token-caps-semantic-v2/recovery-v3/models-restored.json": "49e9e3db804db0eb01779999e3a9e971b380c696fcf9f2a3cfa7b40948e184df",
+    "outputs/source-token-caps-semantic-v2/recovery-v3/launch.json": "68241cc6a510be5f460b7d3df497662afb165b2496bbd8d7733b403a9da065f1",
+    "outputs/source-token-caps-semantic-v2/recovery-v3/input.tar.gz": "fd99a12438730cf52fabe74f805fe7cc3220788b7c6206d93c9ba9471995d2de",
+    "configs/source-token-cap-semantic-recovery-v3.json": "b0be24762f5b4215748744100a150a80605f5d8bc3e4fb1cdc815444caae98ec",
+    "reports/source-token-caps-recovery-inputs-prepared-v3.json": "d920ab5c797432825f731a8b1684cbbbe307eb9a96d3fbee0bf09da6afd1a85f",
+    "reports/source-token-cap-recovery-checks-v3.json": "4da75e25966c54bbf9fda6fc6437d16b68df90744dbf2ca760cd38d92ca9879f",
+    "scripts/colab/restore_semantic_cap_models_v3.py": "18e8ab6d218307a55af19311ad29b0976635ff5ecb88cc6a454558e7704b9f96",
+    "scripts/collect_semantic_cap_recovery_v3.py": "ae69de3dce9d69f5832f17ab319b0ebfc9e92abd8dc77cc157c85d223791e23f",
+    "../counterexample-search-rl/scripts/backup_episode_responses.py": "d2bd2c448b99d5f91b60218734bd916424584aa2a92a188654d79df73e571de2"
+  },
+  "note": "All three checkpoint archives and adapter hashes restored exactly; pinned A100 software environment verified before launch. Sequential fresh inference processes preserve 71 mutation-target responses and regenerate only unavailable responses. Read-only local response and archive collectors launched. Human-target audited result unchanged; no recovery discovery result yet."
+}

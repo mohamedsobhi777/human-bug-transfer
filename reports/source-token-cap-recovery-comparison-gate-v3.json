@@ -1,0 +1,13 @@
+{
+  "role": "corrected_source_cap_recovery_comparison_missing_evidence_gate",
+  "passed": true,
+  "actual_corrected_human_inputs_used": true,
+  "missing_mutation_recovery_evidence_rejected_before_output": true,
+  "files_sha256": {
+    "scripts/compare_semantic_token_cap_recovery_v3.py": "600b6374c80066a8000171d558c6026c4319f6198cec555d871ac379ca66d720",
+    "scripts/verify_semantic_cap_recovery_v3.py": "77626508892f8b9457df47afbf1bd8adfae1eb2140194421abfd56f759308531",
+    "scripts/compare_semantic_token_cap_validation.py": "26e8586fe08e31fc3f15d77eec9b8bdb48e728f2a56bb2aadfdbe1012974ce35",
+    "outputs/source-token-caps-semantic-v2/recovery-v3/comparison-missing-evidence-gate.log": "697bef2fcb5c5ecbb80913593dea9c4e619386be3d978244a87d0cd5ac460068"
+  },
+  "limitations": "Negative integration check only. Positive complete recovered inference and paired audited comparison remain pending."
+}

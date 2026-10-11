@@ -1,0 +1,19 @@
+{
+  "role": "corrected_source_cap_recovery_execution_checks",
+  "passed": 6,
+  "checks": [
+    "41 model calls with original per-request seeds while preserving all 71 saved rows byte-for-byte",
+    "partial inference failure preserves output and forbids replay",
+    "changed prefix rejected before model loading",
+    "AST equality of generation and model/tokenizer loading calls with frozen original",
+    "three actual fresh CPU subprocesses archive distinct results and refuse replay",
+    "failure of the second subprocess preserves first archive and does not advance"
+  ],
+  "files_sha256": {
+    "scripts/colab/infer_semantic_cap_recovery_v3.py": "b9f6424e192f28b9a67694a60a14646dbb9cedb1143df7e372d5db54fbc6669f",
+    "scripts/colab/launch_semantic_cap_recovery_v3.py": "5b1baa1af7efac1b4dd551eb07052d40726d406af2dcd1cb452cd95d81b4729d",
+    "tests/test_semantic_cap_recovery.py": "ebc16849a4b9615644f957d5ce379788f7015fb0880c4b67488b9ba993cb5a0b",
+    "tests/test_semantic_cap_recovery_archiving.py": "dad5b39dc44c4ec33212c507e63ecdf22f3507e3d5daca40e2e3eb4a4338debe"
+  },
+  "limitations": "Fake model execution and CPU subprocess fixtures check control flow/provenance, not numerical equivalence across GPU sessions. No recovery efficacy result yet."
+}

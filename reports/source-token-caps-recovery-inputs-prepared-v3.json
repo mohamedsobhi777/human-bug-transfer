@@ -1,0 +1,37 @@
+{
+  "role": "corrected_source_cap_recovery_inputs_prepared",
+  "conditions": {
+    "mutation-target": {
+      "request_sha256": "5d3908898d324e3a4e66703f421814fa80629536838fccced71103c902a5becb",
+      "original_request_sha256": "825de9fd8832040e960145ba83485327cbb3e4b9198ea2a8857adbc909c7beb0",
+      "preserved_rows": 71,
+      "pending_rows": 41,
+      "prefix_sha256": "0ea8b80c3417e8830b434311c4ae85445af73d6f22681b4025bc11d070783f1c",
+      "ordered_prefix_identities_seeds_prompt_tokens_and_bounds_verified": true,
+      "adapter_sha256": "4b0bd5e07b314a305183088839969a9f580e734031d7d839969971301d05ed91"
+    },
+    "human-full": {
+      "request_sha256": "58e7a11edccc900e34606217f094fb5f199c7c4f43d4a162165d7282471a1a6d",
+      "original_request_sha256": "f75d45a339395723fc881860546d2a903f8331e22fe00325e0dbec62d99cff72",
+      "preserved_rows": 0,
+      "pending_rows": 112,
+      "prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordered_prefix_identities_seeds_prompt_tokens_and_bounds_verified": true,
+      "adapter_sha256": "746d030759c8261c955d649991f38848308c723c00390ee77ce017853e40ac88"
+    },
+    "mutation-full": {
+      "request_sha256": "495b9027f5d33b8da0abdd1d068196681f1b5aa8fe51c459770a40d050794ddb",
+      "original_request_sha256": "cba36c647858bc41f270688bd3bdc0c5d7e3c75a7bee48fa0ba62f2d0362e9ba",
+      "preserved_rows": 0,
+      "pending_rows": 112,
+      "prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordered_prefix_identities_seeds_prompt_tokens_and_bounds_verified": true,
+      "adapter_sha256": "6d7de9ce33e66683d9eeeeed798187fe89556b676aab444195bf5c1f9cde3cd4"
+    }
+  },
+  "amendment_sha256": "b0be24762f5b4215748744100a150a80605f5d8bc3e4fb1cdc815444caae98ec",
+  "runner_sha256": "b9f6424e192f28b9a67694a60a14646dbb9cedb1143df7e372d5db54fbc6669f",
+  "preparer_sha256": "b4ea26e4db6f2a6435df3fd1920f14fe235fa485b613b8cba44508fcb5ef726e",
+  "original_inference_unchanged": true,
+  "note": "Inputs only. All four final checkpoints and original evaluation requests are unchanged; human-target requires no replay. No recovery inference or source efficacy claim."
+}
