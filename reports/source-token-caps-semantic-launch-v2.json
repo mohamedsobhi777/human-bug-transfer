@@ -1,0 +1,64 @@
+{
+  "role": "corrected_source_token_cap_suite_started",
+  "worker": {
+    "role": "corrected_source_token_cap_worker_launched",
+    "pid": 3877,
+    "log": "/content/icips-source-token-caps-semantic-v2/worker.log"
+  },
+  "launch": {
+    "role": "corrected_source_token_cap_suite_launch",
+    "archive_sha256": "a3212c6f7e9f63bac98f45012fcc5f901d609051cd5945149d18c0f6a4dac12c",
+    "runner_sha256": "e7cba2850ad32a543f32b7c431d9a9cc88742498190a1357b0c72f162ca8bcb5",
+    "request_sha256": {
+      "human-target": "fb2235e4179d34d4eb69130ae1bfedf82c157c3d66c58260401357bfbba06bd3",
+      "mutation-target": "26bc7cc7af42ac25138362c124fb3ef2a96335230db60e970c91afba65c3cbc2",
+      "human-full": "407b54fc47a2b98c1242536bc336717b83a12e33cfbcf263d21e6aad64639fc1",
+      "mutation-full": "a912a38700f6d7ae981676a6cdb46403ccf9e8a058a23662112f47965aab61b2"
+    },
+    "files_sha256": {
+      "human-target/config.json": "19790d7fc239be51e209ccd537d3cd0ad19b4435b41dcc4f5afa802662d50c0d",
+      "human-target/manifest.json": "a9dbaef47f9573460000035dc098b0d8199f10d5584ea7db7aeda09d30e3173b",
+      "human-target/occurrences.json": "c1533317d57030bfaabeac9376e960e14d6a557cf4a711cc3b5d1cba1072a121",
+      "human-target/request.json": "fb2235e4179d34d4eb69130ae1bfedf82c157c3d66c58260401357bfbba06bd3",
+      "human-target/selector.py": "5e88511bf92cac35de63ee43dea690282a0e454dbb4944240c8dfdc3796da6cc",
+      "human-target/token-audit-expected.json": "c2922550acd7876a66263f6986555821f1139b8ca7ede00cfbec1604a633ba7e",
+      "human-target/train.jsonl": "18e2fbda2b8666ac65c4d6e405f8543fde3b72480ed258a711670aeec9f0d081",
+      "human-target/trainer.py": "48771ea88559bd360d0eb8059de89936de8f97af16235e7c853a9ac3d1d17707",
+      "mutation-target/config.json": "8a1a01eae4bf28a281ffaf89188b0299abba731c6e6b8c1f7ef4245a7f42d2dd",
+      "mutation-target/manifest.json": "ffb3048e0e931ab9002394f47098d056287f741ce38ead8c8a9d9d968bb0811a",
+      "mutation-target/occurrences.json": "9dc00af4d2aff2cf92e02ad33d9986b8a4be11bf4beef3d8b02e4d5a18c67599",
+      "mutation-target/request.json": "26bc7cc7af42ac25138362c124fb3ef2a96335230db60e970c91afba65c3cbc2",
+      "mutation-target/selector.py": "5e88511bf92cac35de63ee43dea690282a0e454dbb4944240c8dfdc3796da6cc",
+      "mutation-target/token-audit-expected.json": "a4d5d190abf469912d8bd29f8f2bc2c197892ecb2adecebf7199e815a0ad6041",
+      "mutation-target/train.jsonl": "ff07170c4b24cf14879bb541df901bb65707d2f2c1c589b0ec7bc212dcb55904",
+      "mutation-target/trainer.py": "48771ea88559bd360d0eb8059de89936de8f97af16235e7c853a9ac3d1d17707",
+      "human-full/config.json": "0ea1a6f56148cea5b1b45b0f611c5dfa0588a39b6f7103f91f66b7c8fff95085",
+      "human-full/manifest.json": "fe32d7974c2bc3f6879ae738d1ca6fbf5d0688a9873f9c341eaed9b24f6e3884",
+      "human-full/occurrences.json": "35610217f4a7cf6663ca7efb790e3d7fe58baae211156a5ed87c2725a5ad6c28",
+      "human-full/request.json": "407b54fc47a2b98c1242536bc336717b83a12e33cfbcf263d21e6aad64639fc1",
+      "human-full/selector.py": "5e88511bf92cac35de63ee43dea690282a0e454dbb4944240c8dfdc3796da6cc",
+      "human-full/token-audit-expected.json": "ad841be02f3eab6dfc67868e3661dfe71bb7b8f7c368702a7aee0936bcd0601d",
+      "human-full/train.jsonl": "a5f120235cf6c9ca59bd02e1e820b8632e05c7416b4c24f8669a391bfd038552",
+      "human-full/trainer.py": "48771ea88559bd360d0eb8059de89936de8f97af16235e7c853a9ac3d1d17707",
+      "mutation-full/config.json": "001154ebd78850ea5c94ddf52ceb0ca8e135791c5031506a501b6d347eebdbf3",
+      "mutation-full/manifest.json": "b74507a057ab0eccc746a746f1c768fc5e6cb657a057cf6924ae555b78635bc2",
+      "mutation-full/occurrences.json": "5e29f2e8f5ad23ca7081e2344c3e2e9f42b9a65e98500600c7bafe5d849fddd0",
+      "mutation-full/request.json": "a912a38700f6d7ae981676a6cdb46403ccf9e8a058a23662112f47965aab61b2",
+      "mutation-full/selector.py": "5e88511bf92cac35de63ee43dea690282a0e454dbb4944240c8dfdc3796da6cc",
+      "mutation-full/token-audit-expected.json": "2f4eb21bab9846df6b523dff5a0cbd8a109f9bbc06f4f8c56c071cb166d83081",
+      "mutation-full/train.jsonl": "efdcb5a5c6f2064b18100f33ba42d9bce3e195e8ab305072e4f9c3735f794a6b",
+      "mutation-full/trainer.py": "48771ea88559bd360d0eb8059de89936de8f97af16235e7c853a9ac3d1d17707"
+    }
+  },
+  "preflight": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.11.0+cu130",
+    "allocated": 0
+  },
+  "observed_condition": "human-target",
+  "observed_optimizer_steps": 66,
+  "fixed_optimizer_steps": 166,
+  "observation_sha256": "217dca0b3ba5e1f317971836d08b9ad0f94456cfc7dc02c71fee3272fc73005d",
+  "training_complete": false,
+  "note": "Four frozen corrected-data conditions run sequentially with separate fresh model processes. This is a live observation of the first condition, not endpoint verification or source efficacy. Budget caps, selector and ordered source identities match historical controls; repaired targets and derived witness hashes differ."
+}

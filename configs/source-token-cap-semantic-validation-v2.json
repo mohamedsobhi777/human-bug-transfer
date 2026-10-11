@@ -1,0 +1,60 @@
+{
+  "role": "corrected_source_token_cap_validation_protocol",
+  "stage": "development_validation",
+  "selection": "Final one-epoch checkpoint from each frozen whole-example multiset; no new validation-dependent checkpoint selection.",
+  "primary_outcome": "Equal-weight problem-mean discovery of verified normal-exit wrong answers on held-out human programs.",
+  "initial_attempts": 1,
+  "continuation": "Further attempt prefixes are secondary and require an explicit continuation record; this comparison uses the complete first attempt.",
+  "inference_harness_commit": "16f93b673f58c6b9276fc7265c57e76d532f5805",
+  "inference_script_sha256": "f3dd752cd0b671cc51d5ff45f57dca2f92751c6dde6dcab72c29e49871c02ad9",
+  "judge_script_sha256": "db8a007a6924c1953a2371b38df4ff68c954b3d0bea708e78801e208d34e2f37",
+  "reference_round_manifest_sha256": "2e75e11a84c942c6bdbcf6b0614b955ffeb680041bab16aff01135375a382ca3",
+  "requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+  "generation_config": {
+    "enable_thinking": false,
+    "initial_attempts": 1,
+    "max_context_tokens": 16384,
+    "max_input_bytes": 8192,
+    "max_new_tokens": 2048,
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "temperature": 0.7,
+    "top_k": 20,
+    "top_p": 0.8
+  },
+  "seed": 20261010,
+  "eligible": 112,
+  "source_export_manifest_sha256": "21b94f5ceb9e3a5c8f5895da131876bfa19566bb9813272a483148d2561452cf",
+  "stability_summary_sha256": "11ec42f57b3745c27b9e4f7b50150c6ed4b3bd5a7cf25d08c42fa1d505a353f4",
+  "conditions": {
+    "human-target": {
+      "config_path": "configs/source-human-target-cap-semantic-v2.json",
+      "config_sha256": "19790d7fc239be51e209ccd537d3cd0ad19b4435b41dcc4f5afa802662d50c0d",
+      "training_request_sha256": "fb2235e4179d34d4eb69130ae1bfedf82c157c3d66c58260401357bfbba06bd3",
+      "training_verifier_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344"
+    },
+    "mutation-target": {
+      "config_path": "configs/source-mutation-target-cap-semantic-v2.json",
+      "config_sha256": "8a1a01eae4bf28a281ffaf89188b0299abba731c6e6b8c1f7ef4245a7f42d2dd",
+      "training_request_sha256": "26bc7cc7af42ac25138362c124fb3ef2a96335230db60e970c91afba65c3cbc2",
+      "training_verifier_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344"
+    },
+    "human-full": {
+      "config_path": "configs/source-human-full-cap-semantic-v2.json",
+      "config_sha256": "0ea1a6f56148cea5b1b45b0f611c5dfa0588a39b6f7103f91f66b7c8fff95085",
+      "training_request_sha256": "407b54fc47a2b98c1242536bc336717b83a12e33cfbcf263d21e6aad64639fc1",
+      "training_verifier_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344"
+    },
+    "mutation-full": {
+      "config_path": "configs/source-mutation-full-cap-semantic-v2.json",
+      "config_sha256": "001154ebd78850ea5c94ddf52ceb0ca8e135791c5031506a501b6d347eebdbf3",
+      "training_request_sha256": "a912a38700f6d7ae981676a6cdb46403ccf9e8a058a23662112f47965aab61b2",
+      "training_verifier_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344"
+    }
+  },
+  "analysis": "Compare mutation minus human separately within each budget axis using equal-weight problem means and a paired whole-problem bootstrap. Report all four conditions and realized training/generation costs; no source winner selection across the two contrasts. Single-seed development evidence, not final-test evidence. Every positive requires independent semantic checking and 20 normal-exit wrong-answer repeats.",
+  "required_gpu": "A100",
+  "required_torch": "2.11.0+cu130",
+  "parent_protocol_sha256": "316a5b6c2c3d08dd449f1e1a66486f9ae773b9ff21ce63c1013f6c96d39e5140",
+  "replication_note": "Same canonical initial requests, seed, generation settings, caps and analysis as the historical source token-cap controls. All four models are freshly trained on corrected targets; old reference-round metadata supplies only unchanged empty episode state and public prompts. No old checkpoint initialization or old inference result is reused."
+}
