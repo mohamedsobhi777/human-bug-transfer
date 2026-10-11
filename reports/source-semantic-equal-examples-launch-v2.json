@@ -1,0 +1,15 @@
+{
+  "role": "corrected_source_training_launch_observation",
+  "session": "icips-source-semantic-v2",
+  "cli_handle": 17259,
+  "condition": "human",
+  "observed_optimizer_step": 164,
+  "planned_optimizer_steps": 168,
+  "source_pair_preparation_sha256": "6fac7d5b3df3b0af89713f369de43be1758580f4e0b241fab7ee901492d65bfc",
+  "wrapper_sha256": "3626923b42939d3242588358f8a880058dc99784d6dfb5fe5932e8e3f57e8837",
+  "progress_snapshot_sha256": "bdb999bda7eeff0a12f3c2b7d186b3b1a9b7fed2749e17035138412b4cb06cf3",
+  "input_artifact_run": "https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/7eycxdin",
+  "complete": false,
+  "note": "Progress observation only; independently verified endpoints and common validation remain required. Mutation starts from a fresh base after human completes.",
+  "progress_snapshot": "outputs/source-semantic-equal-examples-v2/launch-progress.log"
+}
