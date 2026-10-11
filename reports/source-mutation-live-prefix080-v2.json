@@ -1,0 +1,16 @@
+{
+  "role": "source_mutation_live_prefix_backup",
+  "responses": 80,
+  "previous_backup_responses": 79,
+  "strict_byte_prefix_growth": true,
+  "generated_tokens": 7034,
+  "generation_seconds": 697.1429416050019,
+  "prefix_sha256": "34f1e6d11162dfba41721484cfb08c8bed4eb94a2a03f43b220063fe1d4b3ca9",
+  "metadata_sha256": "5809f8e93a3bea6e45ec45724c2318c79d1db8f952e3d8ea709b37218e2e8e73",
+  "kernel_api_state": "busy",
+  "kernel_api_last_activity": "2026-10-11T07:07:18.078973Z",
+  "client_connections": 0,
+  "rerun": false,
+  "complete": false,
+  "note": "Read-only Jupyter kernel API confirms active original execution after CLI connection loss. CLI status uses local s.running and is not authoritative kernel state. Eighty complete responses preserved; full independent prefix token verification remains pending. Do not restart or resample."
+}

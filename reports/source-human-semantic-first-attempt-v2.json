@@ -1,0 +1,103 @@
+{
+  "active": 98,
+  "by_problem": {
+    "1030_E": {
+      "eligible": 6,
+      "found": 1
+    },
+    "1053_C": {
+      "eligible": 6,
+      "found": 0
+    },
+    "1107_D": {
+      "eligible": 6,
+      "found": 2
+    },
+    "1129_A2": {
+      "eligible": 6,
+      "found": 0
+    },
+    "1195_D2": {
+      "eligible": 6,
+      "found": 3
+    },
+    "1227_A": {
+      "eligible": 6,
+      "found": 0
+    },
+    "1334_D": {
+      "eligible": 6,
+      "found": 1
+    },
+    "167_C": {
+      "eligible": 6,
+      "found": 0
+    },
+    "331_E2": {
+      "eligible": 6,
+      "found": 0
+    },
+    "379_A": {
+      "eligible": 6,
+      "found": 2
+    },
+    "39_H": {
+      "eligible": 6,
+      "found": 1
+    },
+    "425_D": {
+      "eligible": 6,
+      "found": 0
+    },
+    "544_E": {
+      "eligible": 6,
+      "found": 0
+    },
+    "662_C": {
+      "eligible": 6,
+      "found": 0
+    },
+    "709_E": {
+      "eligible": 6,
+      "found": 1
+    },
+    "820_A": {
+      "eligible": 6,
+      "found": 0
+    },
+    "915_A": {
+      "eligible": 4,
+      "found": 0
+    },
+    "938_B": {
+      "eligible": 6,
+      "found": 2
+    },
+    "990_E": {
+      "eligible": 6,
+      "found": 1
+    }
+  },
+  "eligible": 112,
+  "executions": {
+    "candidate_runs": 102,
+    "checker_runs": 202,
+    "reference_runs": 204,
+    "validator_runs": 112
+  },
+  "found": 14,
+  "generated_tokens": 2576,
+  "generation_seconds": 257.83773296800086,
+  "judgments_sha256": "5e9aecafcb13dedefb2b13bff5ab3fcc730edb6d95005f5d0c9adb49d7cc10f0",
+  "note": "Cumulative development evaluation, conditional on construction and stability screening. Oracle failures earn no discovery credit. Independent semantic and repeat audits remain required for positive findings.",
+  "prompt_tokens": 132877,
+  "role": "validation_episode_progress",
+  "round_manifest_sha256": "1f21007e8357977ae7693a35da3d474efab23baf5fc4aa0cee28c351bda63a48",
+  "rounds_completed": 1,
+  "status_counts": {
+    "accepted": 86,
+    "candidate_runtime_error": 2,
+    "invalid_input": 10,
+    "wrong_answer": 14
+  }
+}

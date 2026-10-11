@@ -1,0 +1,22 @@
+{
+  "role": "corrected_source_validation_inference_verified",
+  "condition": "human",
+  "passed": true,
+  "examples": 112,
+  "problems": 19,
+  "generated_tokens": 2576,
+  "prompt_tokens": 132877,
+  "generation_seconds": 257.83773296800086,
+  "truncated": 0,
+  "files_sha256": {
+    "configs/source-semantic-validation-v2.json": "fc20a90063dbeb1b418cf7bfbbdf4053c127149f7f1155165cc93dab8093c1f4",
+    "reports/source-human-semantic-equal-examples-verified-v2.json": "ee6c06de725d49d6864dbdff0748b33371b945fd94cfa0840340a70a8d13ddf8",
+    "../counterexample-search-rl/outputs/episodes-source-human-semantic-v2/round-000/manifest.json": "d9a2c3da74c30a5edf1b4d75bf6fa45b8d4ec12eed8efc0307c36bc77a780e16",
+    "../counterexample-search-rl/outputs/episodes-source-human-semantic-v2/round-000/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "../counterexample-search-rl/outputs/episodes-source-human-semantic-v2/round-000/result/metadata.json": "58c9ce98be5a39734735d3410cb7995a7146b8fdae545a779a0397f8dcba1a17",
+    "../counterexample-search-rl/outputs/episodes-source-human-semantic-v2/round-000/result/complete.json": "47dc180cc4832df9a9b5ff54866e349011aa311c3b2393f7ebfd1f04fb9a9f76",
+    "../counterexample-search-rl/outputs/episodes-source-human-semantic-v2/round-000/result/predictions.jsonl": "4b549ce37878a6962ee40119f4e62ce26f6c451269178c4e35d3ebe182eda042",
+    "/home/mohamed/tries/2026-10-10-icips-2026/human-bug-transfer/scripts/verify_semantic_source_inference.py": "347741dc7aa002aaccb610d20009ca45b3122692fdb87ba81c0eb4cb084f2aa4"
+  },
+  "note": "Exact ordered identities, prompts, seeds, metadata and reported token bounds verified. Raw generated token IDs were not retained; generation counts cannot be independently reconstructed from decoded text. No judging or efficacy claim."
+}
