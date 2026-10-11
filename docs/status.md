@@ -1,5 +1,7 @@
 # Current source-transfer state — 2026-10-11
 
+Latest corrected-data milestone: all75 focused reviews complete; all663 candidate inputs pass supplied validators plus applicable supplements. Five verified witness repairs preserve source identities; token eligibility438 human/223 mutation and matching221 per source across59 tasks are verified. New training/reward protocols and fresh runs remain outstanding; historical conditions remain diagnostic. [Evidence](https://wandb.ai/mohamedsobhi777/counterexample-search-rl/runs/0uo95j5p).
+
 Latest semantic review: 44/75 training problems reviewed; 31 remain. Four 1236A multi-case witnesses (three human, one mutation) have verified single-case replacements matching the stated hack domain. All 22 targeted tests pass. Earlier candidate exports need these additional repairs; training remains held. Evidence: [W&B audit](https://wandb.ai/mohamedsobhi777/counterexample-search-rl/runs/dzo77w3o).
 
 Semantic correction progress: 25 additional focused statement/validator reviews complete (26 including 260B; 49 remain). Three further validator gaps are reproduced and supplemental checks pass 15 targeted tests. Separate candidate exports stage the one verified human-target repair while preserving all prompts and source identities; they are explicitly not training-ready. See the primary `docs/semantic-guard-batch01.md` and corresponding audit reports.
