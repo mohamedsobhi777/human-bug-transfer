@@ -1,0 +1,22 @@
+{
+  "role": "corrected_source_validation_negative_checks",
+  "passed": true,
+  "cases": [
+    {
+      "case": "intermediate_endpoint",
+      "returncode": 1,
+      "error": "ValueError: Only the fixed final checkpoint is eligible",
+      "output_created": false,
+      "fixture_sha256": "82976c1a6845f133104d37ff68cb7f0c38f3e6e30296872a7d68294d4dfa1201"
+    },
+    {
+      "case": "wrong_source_condition",
+      "returncode": 1,
+      "error": "ValueError: Wrong verified source endpoint",
+      "output_created": false,
+      "fixture_sha256": "76d10806d7a5a020bc3a868c6217aa98fc3ebc4acbaf7b665923338931e3eeef"
+    }
+  ],
+  "preparer_sha256": "dd84310ca3a7d7e7237010a06c62a2bbfc9f969e2b4e809d96e6115d59d80958",
+  "note": "Resealed JSON fixtures intentionally change endpoint or condition; both rejected before writing validation inputs."
+}
