@@ -1,0 +1,24 @@
+{
+  "role": "corrected_token_cap_validation_inference_verified",
+  "condition": "human-full",
+  "passed": true,
+  "examples": 112,
+  "problems": 19,
+  "generated_tokens": 5011,
+  "prompt_tokens": 132877,
+  "generation_seconds": 487.24802660999853,
+  "truncated": 1,
+  "files_sha256": {
+    "configs/source-token-cap-semantic-validation-v2.json": "32f58c0286f34fe5858914b2ffc6298ba4ba92f2941905e803561fe14fcd6971",
+    "reports/source-human-full-cap-semantic-v2.json": "9ba831d86c8d8b419e7bc4c25c7375b1fb74abf5a8ab475f6ffaec9222fac706",
+    "configs/source-human-full-cap-semantic-v2.json": "0ea1a6f56148cea5b1b45b0f611c5dfa0588a39b6f7103f91f66b7c8fff95085",
+    "outputs/source-token-caps-semantic-v2/human-full/request.json": "407b54fc47a2b98c1242536bc336717b83a12e33cfbcf263d21e6aad64639fc1",
+    "../counterexample-search-rl/outputs/episodes-source-human-full-cap-semantic-v2/round-000/manifest.json": "9963f43dc4763e19717712d4ea3bfa3648b96cd5780ebcb7731b8e193e3e5a63",
+    "../counterexample-search-rl/outputs/episodes-source-human-full-cap-semantic-v2/round-000/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "outputs/source-token-caps-semantic-v2/human-full-inference-downloaded/result/metadata.json": "5a978d69de28aade1b737d73588f71aa62dff106b6aa3c756a8f028a2f4b9c79",
+    "outputs/source-token-caps-semantic-v2/human-full-inference-downloaded/result/complete.json": "76ce3cd266e3195cd914ceea69b83936fd7f3e4bdb4568243ecc8567b569b3ee",
+    "outputs/source-token-caps-semantic-v2/human-full-inference-downloaded/result/predictions.jsonl": "9f5f7a0b03de5ccf26e11182fe22f53c278f56ee92a92803634b22ad99a2425d",
+    "/home/mohamed/tries/2026-10-10-icips-2026/human-bug-transfer/scripts/verify_semantic_token_cap_inference.py": "52791bdd811086d18262a494c79a94b3a42e6abd6628adf3f651d35c06b2f2b3"
+  },
+  "note": "Exact ordered identities, prompts, seeds, metadata and reported token bounds verified. Raw generated token IDs were not retained; generation counts cannot be independently reconstructed from decoded text. No judging or efficacy claim."
+}
