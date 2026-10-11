@@ -1,0 +1,17 @@
+{
+  "role": "corrected_source_validation_launch_observation",
+  "session": "icips-source-semantic-v2",
+  "cli_handle": 5983,
+  "condition_started": "human",
+  "condition_order": [
+    "human",
+    "mutation"
+  ],
+  "snapshot_sha256": "9cdf0a4b0bcddd902bde0332f5ea3fcc344d59262c6ea7b25a309205346ade9f",
+  "wrapper_sha256": "ddd1d51c9f53b13609d7aceb0fab583d98aac826964d3d0ec88cffdba5dd5b6c",
+  "prepared_pair_sha256": "c41e52b009dfa2f988f0d8e6d3ea3012aaedee59275c2e9e19e346575b5c9f75",
+  "observed_generated_rows": 6,
+  "complete": false,
+  "judged": false,
+  "note": "Same A100 VM; kernel restarted only after both trained endpoints were downloaded, independently verified and archived. Both inference bundles retain the original unchanged shared runner. No source efficacy result yet."
+}
