@@ -1,5 +1,7 @@
 # Current source-transfer state — 2026-10-10
 
+Latest recovery state (2026-10-11): full-token human-source inference responses were lost with the Colab VM before download; only 112 progress records / 4,852 generated tokens survive, with no judged outcomes and unknown measured generation time. All trained adapters and audited target-cap comparisons remain preserved. Full-token replay requires an explicit amendment; mutation full-token inference has not run.
+
 The first matched equal-example training and validation comparison is complete and audited. A separate paper remains conditional on a stronger independent contribution. Final-test programs remain unexecuted.
 
 Both conditions initialize independently from the same pinned Qwen3-4B base and seed, using 221 examples on the same 59 training problems, rank-16 LoRA, and 168 optimizer steps over three epochs. Final checkpoints were selected before validation. Downloaded hashes, complete GPU token audits, measured exposure, and finite adapter weights pass verification.

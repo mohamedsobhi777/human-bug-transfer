@@ -101,3 +101,9 @@ Mutation finds 4/112 and all four discoveries (1030E, 1053C, 1107D, 709E) pass i
 Canonical report `reports/source-target-cap-validation-audited-v1.json`. This common target cap leaves unequal occurrences (661/266), optimizer steps (166/67) and full-token exposure (991,085/442,456). Five pooled-count differences come from 379A. Single seed and development selection apply; no general source-quality or equal-compute claim follows. Full-sequence-budget controls, repeated seeds and model-generated source comparisons remain outstanding.
 
 Paired report, both findings audits, training reports and frozen evaluation config are archived at https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/vrrqf9sn.
+
+## 2026-10-11: runtime loss before full-sequence validation download
+
+The original Colab runtime is authoritatively absent. All trained adapters and completed target-cap validation responses/audits remain secured. Human full-sequence-cap inference printed 112 completed actions and 4,852 generated tokens, but its response artifact was not downloaded; no outcomes are available or judged. Measured generation seconds are unavailable. Mutation full-sequence-cap inference has not run. Preserve the original frozen input bundles and record a recovery/hardware amendment before replay. Do not count unavailable cost as zero. The primary repository holds `reports/colab-runtime-loss-20261011-v1.json` and the archived session history: https://wandb.ai/mohamedsobhi777/counterexample-search-rl/runs/llo4q7si. Local GPU diagnostics now pass, permitting a fallback while new Colab allocations are rejected.
+
+The updated manuscript is synced to Overleaf and a fresh remote diff is clean. Overleaf compilation returns `unavailable` on two attempts; local Tectonic compilation succeeds, including BibTeX, and extracted PDF text confirms the lost-work/replay disclosure. The local PDF is generated from the synchronized source and is not committed.
