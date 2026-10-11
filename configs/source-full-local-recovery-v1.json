@@ -1,0 +1,46 @@
+{
+  "role": "source_full_token_validation_recovery_amendment",
+  "reason": "Authoritative Colab runtime loss before download of human-full responses; mutation-full has not run. Both full-token conditions will use matched local execution.",
+  "original_validation_protocol_sha256": "316a5b6c2c3d08dd449f1e1a66486f9ae773b9ff21ce63c1013f6c96d39e5140",
+  "runtime_loss_report_sha256": "87e120e77b488fa653ae5be07bdcdfd1a5d7e5beaf3d1d589d38864749b1bafe",
+  "conditions": {
+    "human-full": {
+      "original_request_sha256": "12899c81e4839ae62da9f557ac661f37ae8e5bfbe65507f8f616aabf191482fa",
+      "original_archive_sha256": "4d24aff89fffe510e119ce5c922a516f37aef5813f6d2342aa358ec7885c8565",
+      "adapter_sha256": "a0c6bfd6476be54e84972893a718f28a0c8bcb2b85a62643d93ddcb330eb0f06"
+    },
+    "mutation-full": {
+      "original_request_sha256": "19953e47eb627723c2ea849a24854946e49e9e27d48a7f560132e3232c3bf9ff",
+      "original_archive_sha256": "624a116ae480f418243c316f2e77861c55ccb1a9ef3abe36622fac686ff47291",
+      "adapter_sha256": "18209157032639ca4e2f98e9a546531cd429275329cb998e458cb7020eb7ffc7"
+    }
+  },
+  "lost_human_full_work": {
+    "completed_progress_rows": 112,
+    "generated_tokens": 4852,
+    "generation_seconds": null,
+    "responses_available": false,
+    "outcomes_judged": false,
+    "cost_rule": "Retain separately as irrecoverable work; unavailable seconds are unknown, not zero."
+  },
+  "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "torch": "2.11.0+cu130",
+  "packages": {
+    "transformers": "4.57.1",
+    "accelerate": "1.10.1",
+    "peft": "0.17.1"
+  },
+  "allowed_runner_changes": [
+    "Absolute bundle root and adapter path",
+    "Replace runtime pip install with strict package-version checks"
+  ],
+  "preserved": [
+    "Original model and checkpoint identities",
+    "All 112 original requests, seeds, generation settings and action/context budgets",
+    "BF16 base and SDPA attention, no quantization",
+    "Independent judging and all-positive semantic/20-repeat audits"
+  ],
+  "replay_rule": "Exactly one complete local attempt per condition, with no outcome-based selection or seed changes. Original human response artifact is unavailable. Preserve all locally completed responses if another interruption occurs; do not silently replay.",
+  "comparison_limitation": "Within-full-cap human/mutation runs share local hardware. Target-cap and equal-example runs used A100; cross-axis differences may also reflect hardware-dependent numerical generation. No cross-hardware equivalence claim.",
+  "durability": "Flush every completed response directly to local disk and archive complete artifacts before judging."
+}
