@@ -1,0 +1,7 @@
+{
+  "role": "full_cap_comparison_negative_check",
+  "omitted_lost_cost_rejected": true,
+  "comparison_output_created": false,
+  "comparison_script_sha256": "b081c472a6e3267aad2eda481e09003599d513938dc280958319ad3df0903334",
+  "positive_comparison_sha256": "e438130d9f74fae755f97c6605181ec0494d796eaa0033c654aa2438159f138b"
+}
