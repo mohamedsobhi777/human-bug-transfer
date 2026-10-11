@@ -1,0 +1,185 @@
+{
+  "role": "corrected_source_token_cap_training_suite_verified",
+  "conditions": {
+    "human-target": {
+      "training_report_sha256": "4a1f1ca6504bb1cf80fa869a24e3065f4a7b303d93d9abc656cf0974b7260bf7",
+      "archive": {
+        "condition": "human-target",
+        "path": "/content/source-semantic-cap-human-target-result.tar.gz",
+        "bytes": 126016325,
+        "sha256": "a257395fab1863a48af7750ab60c3a47480995eca41d71ad82720e3b8a111f49",
+        "completion": {
+          "adapter_sha256": "f6dfdd760ca427239106379580426a709c5b5f015f59c31cfe5e88aea03b7a1e",
+          "report_sha256": "817e961baec0f3eb35a8191f17a96886f9a75462b90ec3f85b6d5ce87702c6ca",
+          "history_sha256": "2a043eae4f36237ade4cdc769d1290bc4185cc9905c7c7dee45382676369316d",
+          "optimizer_steps": 166,
+          "epoch": 1.0
+        },
+        "request_sha256": "fb2235e4179d34d4eb69130ae1bfedf82c157c3d66c58260401357bfbba06bd3"
+      },
+      "exposure": {
+        "forwards": 661,
+        "examples": 661,
+        "input_tokens": 990980,
+        "target_tokens": 77303
+      },
+      "optimizer_steps": 166,
+      "adapter_sha256": "f6dfdd760ca427239106379580426a709c5b5f015f59c31cfe5e88aea03b7a1e",
+      "verification": {
+        "all_completion_hashes_match": true,
+        "exact_gpu_token_audit_match": true,
+        "exact_training_exposure_match": true,
+        "finite_adapter_tensors": 504,
+        "nonzero_lora_B_tensors": 252,
+        "token_audit_sha256": "c7b09ed16254ae1a20bf3743b30ca47f42017247ae120571583ee7cc4e8576ed",
+        "verification_script_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344"
+      }
+    },
+    "mutation-target": {
+      "training_report_sha256": "814db8b9847339970576699e25c6f0d337bd5ed416da0220b531ccab31a90f0a",
+      "archive": {
+        "condition": "mutation-target",
+        "path": "/content/source-semantic-cap-mutation-target-result.tar.gz",
+        "bytes": 125859792,
+        "sha256": "5fd3b45aa21c90bb6f6df786d06e5d2519c21a3d7a586621667a062134941fe4",
+        "completion": {
+          "adapter_sha256": "4b0bd5e07b314a305183088839969a9f580e734031d7d839969971301d05ed91",
+          "report_sha256": "31f8c48a9e88fdeba3c5e2239d67b1cbf4f812169deb39f3c192f6808a66608d",
+          "history_sha256": "8b302c3924e093790256e8c584969b417fe9c8e55775dd3daebec0ee854f6805",
+          "optimizer_steps": 67,
+          "epoch": 1.0
+        },
+        "request_sha256": "26bc7cc7af42ac25138362c124fb3ef2a96335230db60e970c91afba65c3cbc2"
+      },
+      "exposure": {
+        "forwards": 266,
+        "examples": 266,
+        "input_tokens": 442421,
+        "target_tokens": 78232
+      },
+      "optimizer_steps": 67,
+      "adapter_sha256": "4b0bd5e07b314a305183088839969a9f580e734031d7d839969971301d05ed91",
+      "verification": {
+        "all_completion_hashes_match": true,
+        "exact_gpu_token_audit_match": true,
+        "exact_training_exposure_match": true,
+        "finite_adapter_tensors": 504,
+        "nonzero_lora_B_tensors": 252,
+        "token_audit_sha256": "3d3ef6840f3de183977454140977c1c0ed76862dc34a763ef6d8e7419e186b6d",
+        "verification_script_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344"
+      }
+    },
+    "human-full": {
+      "training_report_sha256": "9ba831d86c8d8b419e7bc4c25c7375b1fb74abf5a8ab475f6ffaec9222fac706",
+      "archive": {
+        "condition": "human-full",
+        "path": "/content/source-semantic-cap-human-full-result.tar.gz",
+        "bytes": 125999181,
+        "sha256": "e1adf8463744e2b66695699a13df650ac9b5839d710dd61ba9351ec3874f4f02",
+        "completion": {
+          "adapter_sha256": "746d030759c8261c955d649991f38848308c723c00390ee77ce017853e40ac88",
+          "report_sha256": "c014bda6d4f0e5dcd9cf4886360235216c593e0e9a966478ee5235369d07b902",
+          "history_sha256": "dffec2860e9421e44a9e68873bf7a6c85f663d4072a27b78eb427d8c1d70abe8",
+          "optimizer_steps": 166,
+          "epoch": 1.0
+        },
+        "request_sha256": "407b54fc47a2b98c1242536bc336717b83a12e33cfbcf263d21e6aad64639fc1"
+      },
+      "exposure": {
+        "forwards": 664,
+        "examples": 664,
+        "input_tokens": 999716,
+        "target_tokens": 81654
+      },
+      "optimizer_steps": 166,
+      "adapter_sha256": "746d030759c8261c955d649991f38848308c723c00390ee77ce017853e40ac88",
+      "verification": {
+        "all_completion_hashes_match": true,
+        "exact_gpu_token_audit_match": true,
+        "exact_training_exposure_match": true,
+        "finite_adapter_tensors": 504,
+        "nonzero_lora_B_tensors": 252,
+        "token_audit_sha256": "07c66ae2378f00e59b7a1ffae33713f40ba7818fde9585067b73c0942677e272",
+        "verification_script_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344"
+      }
+    },
+    "mutation-full": {
+      "training_report_sha256": "3688447ea262216d5597c952d8d32acfecc39da54737e1df6ef3c2b8a0fd8564",
+      "archive": {
+        "condition": "mutation-full",
+        "path": "/content/source-semantic-cap-mutation-full-result.tar.gz",
+        "bytes": 125940479,
+        "sha256": "728a7672a7917a5fd476476b40dcd1e35b3f5a3658e3a99f727e5a4630ddf433",
+        "completion": {
+          "adapter_sha256": "6d7de9ce33e66683d9eeeeed798187fe89556b676aab444195bf5c1f9cde3cd4",
+          "report_sha256": "3c821aacafa3e6e9e9fad63a5acd330bdb9ac794e8d8a0ca5fe7d9f5bfa5c8f5",
+          "history_sha256": "010ef5725b8f399cca5eb3145d554d786b4a3a489fb1995c494d16181477eda4",
+          "optimizer_steps": 152,
+          "epoch": 1.0
+        },
+        "request_sha256": "a912a38700f6d7ae981676a6cdb46403ccf9e8a058a23662112f47965aab61b2"
+      },
+      "exposure": {
+        "forwards": 606,
+        "examples": 606,
+        "input_tokens": 999520,
+        "target_tokens": 154932
+      },
+      "optimizer_steps": 152,
+      "adapter_sha256": "6d7de9ce33e66683d9eeeeed798187fe89556b676aab444195bf5c1f9cde3cd4",
+      "verification": {
+        "all_completion_hashes_match": true,
+        "exact_gpu_token_audit_match": true,
+        "exact_training_exposure_match": true,
+        "finite_adapter_tensors": 504,
+        "nonzero_lora_B_tensors": 252,
+        "token_audit_sha256": "ac9f367f283cdc45a82a1353854344f1df1560a171e0f891ac02cd1fa28b5717",
+        "verification_script_sha256": "73791c67ebc39dfc3f1ef4415ca44721c6d118f72f3fd4ad87f72a2f1cf1a344"
+      }
+    }
+  },
+  "validation_launch": {
+    "role": "corrected_source_token_cap_validation_suite_launch",
+    "conditions": [
+      "human-target",
+      "mutation-target",
+      "human-full",
+      "mutation-full"
+    ],
+    "validation_protocol_sha256": "32f58c0286f34fe5858914b2ffc6298ba4ba92f2941905e803561fe14fcd6971",
+    "archive_sha256": "259a9d4fe7d90d8edd6ff158a82ecfc85134ba1d3035c39ded7dad6f70bf37d6",
+    "files_sha256": {
+      "human-target/manifest.json": "4a89a00b4bdc6392adaad629ec4b9ee2840204ecd17640b94afe40aa9b7570a1",
+      "human-target/request.json": "e906c3b7851821ed148b9ec40738b1f5e1d35c0b7c01e88c37c8f7d68c8d5ee4",
+      "human-target/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+      "human-target/run.json": "820b40b76d1560031bf8e6e0a5b58d8f9959f5f0ff55d51618ab5c91660d961e",
+      "human-target/runner.py": "f3dd752cd0b671cc51d5ff45f57dca2f92751c6dde6dcab72c29e49871c02ad9",
+      "mutation-target/manifest.json": "a2b81c48c36ae2367f0db852e5d3e60205c982b3cd19734344defeea24fbc300",
+      "mutation-target/request.json": "825de9fd8832040e960145ba83485327cbb3e4b9198ea2a8857adbc909c7beb0",
+      "mutation-target/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+      "mutation-target/run.json": "c264271ed8404c12767b385fb6002188df4778b0df6460fc86f9067a5ef484ce",
+      "mutation-target/runner.py": "f3dd752cd0b671cc51d5ff45f57dca2f92751c6dde6dcab72c29e49871c02ad9",
+      "human-full/manifest.json": "9963f43dc4763e19717712d4ea3bfa3648b96cd5780ebcb7731b8e193e3e5a63",
+      "human-full/request.json": "f75d45a339395723fc881860546d2a903f8331e22fe00325e0dbec62d99cff72",
+      "human-full/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+      "human-full/run.json": "9cfd32608e441b7f785cfc711ed57732126af64494f185948f67c42343d76392",
+      "human-full/runner.py": "f3dd752cd0b671cc51d5ff45f57dca2f92751c6dde6dcab72c29e49871c02ad9",
+      "mutation-full/manifest.json": "c06e9f85d76e32967c371dfa03b96b7ddff707d970605fb686f391f54b326dcf",
+      "mutation-full/request.json": "cba36c647858bc41f270688bd3bdc0c5d7e3c75a7bee48fa0ba62f2d0362e9ba",
+      "mutation-full/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+      "mutation-full/run.json": "2e6d191efe9698dc9c472910bbd53826d9c5dd4ee172d5e6750bda4434cc6c2b",
+      "mutation-full/runner.py": "f3dd752cd0b671cc51d5ff45f57dca2f92751c6dde6dcab72c29e49871c02ad9"
+    },
+    "request_sha256": {
+      "human-target": "e906c3b7851821ed148b9ec40738b1f5e1d35c0b7c01e88c37c8f7d68c8d5ee4",
+      "mutation-target": "825de9fd8832040e960145ba83485327cbb3e4b9198ea2a8857adbc909c7beb0",
+      "human-full": "f75d45a339395723fc881860546d2a903f8331e22fe00325e0dbec62d99cff72",
+      "mutation-full": "cba36c647858bc41f270688bd3bdc0c5d7e3c75a7bee48fa0ba62f2d0362e9ba"
+    },
+    "launcher_sha256": "962c3f8b671b6c4aab28ce1089be9effe0acba62b1b1fd072c717de7b3b20f02"
+  },
+  "validation_verifier_sha256": "52791bdd811086d18262a494c79a94b3a42e6abd6628adf3f651d35c06b2f2b3",
+  "cpu_archiver_tests_passed": 3,
+  "historical_inference_negative_gate_sha256": "20909de6549caf02d872cef24377f4c6df281cfa5b1a089ea15eaa33225ddd92",
+  "note": "All four exact frozen training endpoints are locally verified. Same 112-program first-attempt validation inputs packaged before inference. These training checks do not establish a source advantage."
+}

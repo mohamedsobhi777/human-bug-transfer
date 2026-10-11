@@ -1,0 +1,10 @@
+{
+  "role": "corrected_token_cap_inference_historical_rejection",
+  "passed": true,
+  "historical_predictions_rejected": true,
+  "no_verification_output_created": true,
+  "reason": "Historical metadata does not match the corrected frozen validation manifest",
+  "verifier_sha256": "52791bdd811086d18262a494c79a94b3a42e6abd6628adf3f651d35c06b2f2b3",
+  "cpu_archiver_tests_passed": 3,
+  "note": "Negative integration and CPU transport checks only; corrected GPU inference not yet executed."
+}
