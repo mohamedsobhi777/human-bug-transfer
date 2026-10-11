@@ -1,0 +1,24 @@
+{
+  "role": "corrected_token_cap_validation_inference_verified",
+  "condition": "human-target",
+  "passed": true,
+  "examples": 112,
+  "problems": 19,
+  "generated_tokens": 9645,
+  "prompt_tokens": 132877,
+  "generation_seconds": 922.1406502309992,
+  "truncated": 3,
+  "files_sha256": {
+    "configs/source-token-cap-semantic-validation-v2.json": "32f58c0286f34fe5858914b2ffc6298ba4ba92f2941905e803561fe14fcd6971",
+    "reports/source-human-target-cap-semantic-v2.json": "4a1f1ca6504bb1cf80fa869a24e3065f4a7b303d93d9abc656cf0974b7260bf7",
+    "configs/source-human-target-cap-semantic-v2.json": "19790d7fc239be51e209ccd537d3cd0ad19b4435b41dcc4f5afa802662d50c0d",
+    "outputs/source-token-caps-semantic-v2/human-target/request.json": "fb2235e4179d34d4eb69130ae1bfedf82c157c3d66c58260401357bfbba06bd3",
+    "../counterexample-search-rl/outputs/episodes-source-human-target-cap-semantic-v2/round-000/manifest.json": "4a89a00b4bdc6392adaad629ec4b9ee2840204ecd17640b94afe40aa9b7570a1",
+    "../counterexample-search-rl/outputs/episodes-source-human-target-cap-semantic-v2/round-000/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "outputs/source-token-caps-semantic-v2/human-target-inference-downloaded/result/metadata.json": "ec91a6c5749e97c082f0c8e4189e1d4ce61463a76627c13dad49d729ab2fc32f",
+    "outputs/source-token-caps-semantic-v2/human-target-inference-downloaded/result/complete.json": "c537b981e47e392f19ad122a296047664c505297c13eddcd81edfb4ea9b28eab",
+    "outputs/source-token-caps-semantic-v2/human-target-inference-downloaded/result/predictions.jsonl": "82df80bdb41603addae29b66fb72baaea36afcd08fb67904c3e46b115e87a703",
+    "/home/mohamed/tries/2026-10-10-icips-2026/human-bug-transfer/scripts/verify_semantic_token_cap_inference.py": "52791bdd811086d18262a494c79a94b3a42e6abd6628adf3f651d35c06b2f2b3"
+  },
+  "note": "Exact ordered identities, prompts, seeds, metadata and reported token bounds verified. Raw generated token IDs were not retained; generation counts cannot be independently reconstructed from decoded text. No judging or efficacy claim."
+}

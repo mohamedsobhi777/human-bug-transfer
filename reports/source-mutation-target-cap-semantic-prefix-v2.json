@@ -1,0 +1,12 @@
+{
+  "role": "partial_corrected_token_cap_inference_preserved",
+  "completed_rows": 71,
+  "scheduled_rows": 112,
+  "generated_tokens": 2141,
+  "prompt_tokens": 92822,
+  "generation_seconds": 212.80880009099928,
+  "prefix_sha256": "0ea8b80c3417e8830b434311c4ae85445af73d6f22681b4025bc11d070783f1c",
+  "requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+  "ordered_request_identity_checked": true,
+  "note": "Immutable partial response backup from the original live run; no resampling and no judging. Full completion and final prefix equality remain to be checked."
+}
