@@ -1,0 +1,18 @@
+{
+  "role": "cached_judge_equivalence",
+  "model": "human-s20261010",
+  "reference": "unchanged advance_episodes.py, one process per sample",
+  "cached_script_sha256": "d879bab32db08b03822b47a9abd2721ab60106bdb96cd892777e7bf1d5a5bda4",
+  "samples": [
+    "sample 0 identical",
+    "sample 1 identical",
+    "sample 2 identical",
+    "sample 3 identical",
+    "sample 4 identical",
+    "sample 5 identical",
+    "sample 6 identical",
+    "sample 7 identical"
+  ],
+  "all_identical": true,
+  "compared": "Every judgment field except wall-clock judging_seconds and candidate execution seconds"
+}

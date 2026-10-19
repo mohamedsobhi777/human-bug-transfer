@@ -25,6 +25,13 @@ manifest = json.loads((a.round/'manifest.json').read_text())
 requests = json.loads((a.round/'requests.json').read_text())
 if manifest['round_index'] != 0 or digest(a.round/'requests.json') != manifest['requests_sha256']:
     raise ValueError('Expected an unmodified first-attempt validation round')
+split = manifest.get('split', 'validation')
+if split == 'test':
+    gate = json.loads(Path('../counterexample-search-rl/configs/test-construction-v1.json').read_text())
+    if not gate['model_inference_authorized']:
+        raise ValueError('Model inference on the test split is not authorized')
+elif split != 'validation':
+    raise ValueError('Unknown split')
 params = manifest['generation_config']
 if params['enable_thinking']:
     raise ValueError('Non-thinking protocol only')
@@ -67,8 +74,8 @@ with predictions.open('a') as stream:
         payload = {k: v for k, v in request.items() if k != 'request_sha256'}
         if hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest() != request['request_sha256']:
             raise ValueError('Conversation hash mismatch')
-        if request['split'] != 'validation' or request['attempt'] != 0:
-            raise ValueError('Only first-attempt validation requests are allowed')
+        if request['split'] != split or request['attempt'] != 0:
+            raise ValueError('Only first-attempt requests of the round split are allowed')
         key = request['id'], request['source_sha256']
         text = tokenizer.apply_chat_template(request['messages'], tokenize=False,
             add_generation_prompt=True, enable_thinking=False)

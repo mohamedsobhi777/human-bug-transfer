@@ -18,7 +18,7 @@ AUDIT = Path('outputs/source-multiseed-v4/findings-audit.json')
 SEED = 20261010
 
 
-def load_model(name, audits):
+def load_model(name, audits, EPISODES=EPISODES):
     """Return {problem: array[programs, samples]} for verified and audited discovery."""
     samples = sorted(EPISODES.glob(f'{name}/sample-*/round-001/judgments.json'))
     if not samples:
@@ -77,11 +77,15 @@ def contrast(per_seed_a, per_seed_b, rng, draws=10000):
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--output', type=Path, default=Path('reports/source-multiseed-v4-analysis.json'))
+    p.add_argument('--split', choices=['validation', 'test'], default='validation')
     a = p.parse_args()
+    if a.split == 'test':
+        EPISODES = SHARED/'outputs/episodes-test-v4'
+        AUDIT = Path('outputs/test-k-sample-v4/findings-audit.json')
     audits = json.loads(AUDIT.read_text())['audits'] if AUDIT.exists() else {}
     names = sorted(d.name for d in EPISODES.iterdir() if d.is_dir()) if EPISODES.exists() else []
-    models = {n: m for n in names if (m := load_model(n, audits))}
-    report = dict(role='source_multiseed_v4_analysis', models={}, contrasts={})
+    models = {n: m for n in names if (m := load_model(n, audits, EPISODES))}
+    report = dict(role='source_multiseed_v4_analysis', split=a.split, models={}, contrasts={})
     for name, model in models.items():
         row = dict(samples=model['k'], statuses=model['statuses'], generated_tokens=model['generated_tokens'])
         for kind in ['verified', 'audited']:
