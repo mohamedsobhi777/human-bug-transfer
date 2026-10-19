@@ -2,8 +2,9 @@
 
 The frozen trainer materializes fp32 logits over the full 151k vocabulary for every
 position (32 GB peak on an A100). Loss only uses completion tokens, so the patched
-trainer requests logits at target positions only (`logits_to_keep`) and computes the
-same summed cross-entropy divided by `num_items_in_batch`. Exposure is counted in the
+trainer projects only target positions through the frozen (non-LoRA) output layer, in
+checkpointed chunks of 1024 positions so long completions fit, and computes the same
+summed cross-entropy divided by `num_items_in_batch`. Exposure is counted in the
 loss call because the model forward no longer receives labels.
 
 `tests/test_target_logit_trainer.py` checks the loss and gradients against the stock
@@ -15,7 +16,15 @@ PIP = """subprocess.run([sys.executable, '-m', 'pip', 'install', '--quiet',
                 'transformers==4.57.1', 'accelerate==1.10.1', 'peft==0.17.1'], check=True)
 """
 CLASS = '''
+import torch
 import torch.nn.functional as _F
+from torch.utils.checkpoint import checkpoint as _checkpoint
+
+CHUNK = 1024
+
+
+def _chunk_loss(hidden, targets, weight):
+    return _F.cross_entropy((hidden @ weight.T).float(), targets, reduction='sum')
 
 
 class TargetLogitTrainer(Trainer):
@@ -30,11 +39,18 @@ class TargetLogitTrainer(Trainer):
             exposure['examples'] += int(inputs['input_ids'].shape[0])
             exposure['input_tokens'] += int(inputs['attention_mask'].sum())
             exposure['target_tokens'] += int((labels != -100).sum())
-        outputs = model(input_ids=inputs['input_ids'], attention_mask=inputs['attention_mask'],
-                        logits_to_keep=keep)
-        logits = outputs.logits.float()
-        loss = _F.cross_entropy(logits.view(-1, logits.shape[-1]), shifted[keep],
-                                reduction='sum' if num_items_in_batch is not None else 'mean')
+        base = model.get_base_model() if hasattr(model, 'get_base_model') else model
+        if hasattr(base.lm_head, 'lora_A'):
+            raise ValueError('Chunked loss assumes a frozen, non-LoRA output layer')
+        hidden = base.model(input_ids=inputs['input_ids'], attention_mask=inputs['attention_mask']).last_hidden_state
+        targets = shifted[keep]
+        loss = hidden.new_zeros((), dtype=torch.float32)
+        for start in range(0, len(keep), CHUNK):  # checkpointed chunks: fp32 logits never all live at once
+            loss = loss + _checkpoint(_chunk_loss, hidden[0, keep[start:start+CHUNK]], targets[start:start+CHUNK],
+                                      base.lm_head.weight, use_reentrant=False)
+        if num_items_in_batch is None:
+            loss = loss / len(keep)
+        outputs = None
         if num_items_in_batch is not None:
             loss = loss / num_items_in_batch
         return (loss, outputs) if return_outputs else loss

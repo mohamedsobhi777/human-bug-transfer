@@ -4,69 +4,70 @@
     {
       "row": 0,
       "tokens": 1123,
-      "stock_loss": 0.2466888129711151,
-      "patched_loss": 0.2466888129711151,
-      "relative_loss_difference": 0.0,
-      "relative_gradient_difference": 0.014688784324643362,
+      "stock_loss": 0.240412637591362,
+      "patched_loss": 0.2404126226902008,
+      "relative_loss_difference": 6.198160522316509e-08,
+      "relative_gradient_difference": 0.014935693044094474,
       "stock_shape_noise_loss_difference": 0.0,
-      "stock_shape_noise_gradient_difference": 0.013806763309175752
+      "stock_shape_noise_gradient_difference": 0.014656322710976449
     },
     {
       "row": 1,
       "tokens": 1198,
-      "stock_loss": 0.2864311635494232,
-      "patched_loss": 0.2864311635494232,
-      "relative_loss_difference": 0.0,
-      "relative_gradient_difference": 0.01617567183340025,
+      "stock_loss": 0.28936371207237244,
+      "patched_loss": 0.28936368227005005,
+      "relative_loss_difference": 1.0299260461602555e-07,
+      "relative_gradient_difference": 0.01583537067910355,
       "stock_shape_noise_loss_difference": 0.0,
-      "stock_shape_noise_gradient_difference": 0.01502280142805538
+      "stock_shape_noise_gradient_difference": 0.014264693767646008
     },
     {
       "row": 2,
       "tokens": 785,
-      "stock_loss": 0.2896515429019928,
-      "patched_loss": 0.2896515429019928,
+      "stock_loss": 0.2858276963233948,
+      "patched_loss": 0.2858276963233948,
       "relative_loss_difference": 0.0,
-      "relative_gradient_difference": 0.013276362662845716,
+      "relative_gradient_difference": 0.012763899925737584,
       "stock_shape_noise_loss_difference": 0.0,
-      "stock_shape_noise_gradient_difference": 0.011649104126845052
+      "stock_shape_noise_gradient_difference": 0.012321542207686921
     },
     {
       "row": 3,
       "tokens": 1181,
-      "stock_loss": 0.8442540168762207,
-      "patched_loss": 0.8442540168762207,
-      "relative_loss_difference": 0.0,
-      "relative_gradient_difference": 0.013664251853847818,
+      "stock_loss": 0.8394815921783447,
+      "patched_loss": 0.8394814729690552,
+      "relative_loss_difference": 1.4200345863623855e-07,
+      "relative_gradient_difference": 0.01463619996182009,
       "stock_shape_noise_loss_difference": 0.0,
-      "stock_shape_noise_gradient_difference": 0.013140019702701696
+      "stock_shape_noise_gradient_difference": 0.013509388813116167
     },
     {
       "row": 4,
       "tokens": 1082,
-      "stock_loss": 0.1278170496225357,
-      "patched_loss": 0.1278170496225357,
+      "stock_loss": 0.12156359851360321,
+      "patched_loss": 0.12156359851360321,
       "relative_loss_difference": 0.0,
-      "relative_gradient_difference": 0.014549070903083869,
+      "relative_gradient_difference": 0.012860680086384819,
       "stock_shape_noise_loss_difference": 0.0,
-      "stock_shape_noise_gradient_difference": 0.013785094714834264
+      "stock_shape_noise_gradient_difference": 0.012730662927980951
     },
     {
       "row": 5,
       "tokens": 1082,
-      "stock_loss": 0.1274077445268631,
-      "patched_loss": 0.1274077445268631,
-      "relative_loss_difference": 0.0,
-      "relative_gradient_difference": 0.013485730202134593,
+      "stock_loss": 0.11999599635601044,
+      "patched_loss": 0.11999598890542984,
+      "relative_loss_difference": 6.20902432012736e-08,
+      "relative_gradient_difference": 0.013414947392358567,
       "stock_shape_noise_loss_difference": 0.0,
-      "stock_shape_noise_gradient_difference": 0.012534849054859265
+      "stock_shape_noise_gradient_difference": 0.012213225447146075
     }
   ],
-  "max_relative_loss_difference": 0.0,
-  "max_relative_gradient_difference": 0.01617567183340025,
+  "max_relative_loss_difference": 1.4200345863623855e-07,
+  "max_relative_gradient_difference": 0.01583537067910355,
   "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
   "torch": "2.11.0+cu130",
-  "max_stock_shape_noise_gradient_difference": 0.01502280142805538,
+  "max_stock_shape_noise_gradient_difference": 0.014656322710976449,
   "passed": true,
+  "chunk": 8,
   "note": "bf16 forward/backward; differences reflect kernel shape effects in the output projection, not a different objective."
 }

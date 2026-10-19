@@ -13,7 +13,7 @@ os.chdir(Path(__file__).resolve().parent.parent/'../counterexample-search-rl')
 from cexsearch.provenance import sha256_file, sha256_text, write_json
 from cexsearch.semantic_guards import check_supplement
 
-source = Path('outputs/sft-llm-stable-repaired-v1')
+source = Path('outputs/sft-llm-stable-repaired-v2')
 output = Path('outputs/semantic-candidate-llm-v2')
 if output.exists():
     raise ValueError('Refusing to overwrite')

@@ -1,4 +1,4 @@
-"""GPU check: target-only logits reproduce the stock Trainer loss and LoRA gradients.
+"""GPU check: chunked target-only logits reproduce the stock Trainer loss and LoRA gradients.
 
 Uses real rows from the frozen human and mutation exports, the pinned Qwen3-4B base and
 the frozen LoRA settings. Dropout masks are matched by reseeding before each pass.
@@ -42,6 +42,7 @@ model.enable_input_require_grads()
 model.train()
 namespace = {'Trainer': Trainer, 'exposure': dict(forwards=0, examples=0, input_tokens=0, target_tokens=0)}
 exec(CLASS, namespace)
+namespace['CHUNK'] = 8  # short rows still span several checkpointed chunks
 args = TrainingArguments(output_dir='/tmp/unused-target-logit-check', report_to='none', bf16=True,
                          per_device_train_batch_size=1)
 stock = Trainer(model=model, args=args)
@@ -76,6 +77,6 @@ report = dict(role='target_logit_trainer_equivalence', rows=results, max_relativ
               max_stock_shape_noise_gradient_difference=max(r['stock_shape_noise_gradient_difference'] for r in results),
               passed=worst <= 1.5*max(r['stock_shape_noise_gradient_difference'] for r in results)
                      and all(r['relative_loss_difference'] < 1e-3 for r in results),
-              note='bf16 forward/backward; differences reflect kernel shape effects in the output projection, not a different objective.')
+              chunk=8, note='bf16 forward/backward; differences reflect kernel shape effects in the output projection, not a different objective.')
 Path('reports/target-logit-trainer-equivalence-v4.json').write_text(json.dumps(report, indent=2)+'\n')
 print('PASSED' if report['passed'] else 'FAILED', worst)
