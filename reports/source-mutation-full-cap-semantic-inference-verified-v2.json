@@ -1,0 +1,24 @@
+{
+  "role": "corrected_token_cap_validation_inference_verified",
+  "condition": "mutation-full",
+  "passed": true,
+  "examples": 112,
+  "problems": 19,
+  "generated_tokens": 6434,
+  "prompt_tokens": 132877,
+  "generation_seconds": 618.8042724319969,
+  "truncated": 2,
+  "files_sha256": {
+    "configs/source-token-cap-semantic-validation-v2.json": "32f58c0286f34fe5858914b2ffc6298ba4ba92f2941905e803561fe14fcd6971",
+    "reports/source-mutation-full-cap-semantic-v2.json": "3688447ea262216d5597c952d8d32acfecc39da54737e1df6ef3c2b8a0fd8564",
+    "configs/source-mutation-full-cap-semantic-v2.json": "001154ebd78850ea5c94ddf52ceb0ca8e135791c5031506a501b6d347eebdbf3",
+    "outputs/source-token-caps-semantic-v2/mutation-full/request.json": "a912a38700f6d7ae981676a6cdb46403ccf9e8a058a23662112f47965aab61b2",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-full-cap-semantic-v2/round-000/manifest.json": "c06e9f85d76e32967c371dfa03b96b7ddff707d970605fb686f391f54b326dcf",
+    "../counterexample-search-rl/outputs/episodes-source-mutation-full-cap-semantic-v2/round-000/requests.json": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "outputs/source-token-caps-semantic-v2/mutation-full-inference-downloaded/result/metadata.json": "bb4b7aeb6fdf57aa9962e588cd29eff7b0f42141f4370ce468cba225ad35e2aa",
+    "outputs/source-token-caps-semantic-v2/mutation-full-inference-downloaded/result/complete.json": "d20db2a6a624b4c50f737e3595e963c0dbdc9c5dbf29c9a5cb198187de3b00da",
+    "outputs/source-token-caps-semantic-v2/mutation-full-inference-downloaded/result/predictions.jsonl": "394e96668237090d1eaaf728843baa6ae978b8c9ff203d40103e56a43ea9e96c",
+    "/home/mohamed/tries/2026-10-10-icips-2026/human-bug-transfer/scripts/verify_semantic_token_cap_inference.py": "52791bdd811086d18262a494c79a94b3a42e6abd6628adf3f651d35c06b2f2b3"
+  },
+  "note": "Exact ordered identities, prompts, seeds, metadata and reported token bounds verified. Raw generated token IDs were not retained; generation counts cannot be independently reconstructed from decoded text. No judging or efficacy claim."
+}
