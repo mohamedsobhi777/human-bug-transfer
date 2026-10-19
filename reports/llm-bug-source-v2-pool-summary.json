@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "candidate_compile_failure": 321,
+    "candidates_considered": 649,
+    "conflicting_sources": 3,
+    "generator_compile_failure": 1,
+    "invalid_candidate_inputs": 402,
+    "no_wrong_answer_witness": 152,
+    "public_execution_failure": 7,
+    "public_wrong_answer": 153,
+    "reference_compile_failure": 8,
+    "reference_execution_failure": 7,
+    "sample_passing_candidates": 168,
+    "verified_inputs": 1729
+  },
+  "problems_attempted": 78,
+  "retained_bugs": 16,
+  "role": "training_pool_construction",
+  "source_kind": "model_generated",
+  "status_counts": {
+    "component_compile_failure": 1,
+    "no_retained_bugs": 64,
+    "no_source_proposals": 1,
+    "validator_negative_probe_accepted": 1,
+    "verified": 11
+  }
+}

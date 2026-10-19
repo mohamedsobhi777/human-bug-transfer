@@ -1,0 +1,10 @@
+{
+  "role": "llm_bug_generation_complete",
+  "requests": 75,
+  "samples": 1800,
+  "seconds": 1095.458099957,
+  "vllm": "0.32.0",
+  "torch": "2.13.0+cu130",
+  "gpu": "Tesla T4",
+  "generations_sha256": "ccfd46786d4895168cb8807455684822068294454dd76b57706e586a10c88434"
+}

@@ -1,0 +1,90 @@
+{
+  "role": "bug_source_construction_yield_v1",
+  "sources": {
+    "human": {
+      "candidates_considered": 904,
+      "candidate_compile_failure": 52,
+      "public_wrong_answer": 244,
+      "public_execution_failure": 37,
+      "sample_passing_candidates": 571,
+      "no_wrong_answer_witness": 130,
+      "retained_bugs": 441,
+      "problems_with_bugs": 75,
+      "witness_rate_among_sample_passing": 0.7723292469352014,
+      "compile_rate": 0.9424778761061947
+    },
+    "mutation": {
+      "candidates_considered": 2804,
+      "candidate_compile_failure": 28,
+      "public_wrong_answer": 1524,
+      "public_execution_failure": 345,
+      "sample_passing_candidates": 907,
+      "no_wrong_answer_witness": 682,
+      "retained_bugs": 225,
+      "problems_with_bugs": 60,
+      "witness_rate_among_sample_passing": 0.24807056229327454,
+      "compile_rate": 0.9900142653352354
+    },
+    "llm": {
+      "candidates_considered": 649,
+      "candidate_compile_failure": 321,
+      "public_wrong_answer": 153,
+      "public_execution_failure": 7,
+      "sample_passing_candidates": 168,
+      "no_wrong_answer_witness": 152,
+      "retained_bugs": 16,
+      "problems_with_bugs": 11,
+      "witness_rate_among_sample_passing": 0.09523809523809523,
+      "compile_rate": 0.5053929121725732
+    }
+  },
+  "pool_summaries_sha256": {
+    "verified-pool-v1": "442e0c2cbc77129f23ef34dd09ae4d770d9073391587569903c6c96ab07b29cf",
+    "verified-pool-rest-v1": "747f844f15107d86753a75618ce6784b914cc4ae965a0a002755ea251ae3fca7",
+    "verified-mutations-v2": "9d7e0e376b9338744395ad27d3c6cb28f9f0173b453853a393a48f12a52eac8a",
+    "verified-mutations-rest-v1": "2fe9c488d6ee02ddbd918222ccc4d76c3f8bddefa29bd2fb8df3165c763d7c07",
+    "verified-llm-bugs-v2": "2335c5bf2fcfdb31ebb5818dddcbe1ccecf8910d8229f3d0fedf12758e8e94ec"
+  },
+  "llm_generation_v1": {
+    "role": "llm_bug_generation_complete",
+    "requests": 75,
+    "samples": 1800,
+    "seconds": 9443.588527634,
+    "vllm": "0.32.0",
+    "torch": "2.13.0+cu130",
+    "gpu": "Tesla T4",
+    "generations_sha256": "7075db2502bb0a18c5a7ad57fbdbec8508fa84a3e3e85963aade1d47aaacb145",
+    "proposal_counts": {
+      "unchanged_parent": 1401,
+      "proposals": 96,
+      "duplicate": 303
+    },
+    "construction_cost": {
+      "generated_tokens": 1126770,
+      "samples": 1800,
+      "prompt_tokens": 2480304
+    }
+  },
+  "llm_generation_v2": {
+    "role": "llm_bug_generation_complete",
+    "requests": 75,
+    "samples": 1800,
+    "seconds": 1095.458099957,
+    "vllm": "0.32.0",
+    "torch": "2.13.0+cu130",
+    "gpu": "Tesla T4",
+    "generations_sha256": "ccfd46786d4895168cb8807455684822068294454dd76b57706e586a10c88434",
+    "proposal_counts": {
+      "proposals": 649,
+      "duplicate": 1130,
+      "unchanged_parent": 3,
+      "unparsable_edits": 18
+    },
+    "construction_cost": {
+      "generated_tokens": 136228,
+      "samples": 1800,
+      "prompt_tokens": 3155352
+    }
+  },
+  "note": "Human candidates are contestant submissions judged incorrect; mutation and LLM candidates edit one verified accepted parent per problem. Counts are candidates the builder scanned (up to 80 per problem)."
+}
