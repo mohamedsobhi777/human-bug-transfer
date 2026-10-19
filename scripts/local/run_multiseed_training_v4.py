@@ -14,7 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from target_logit_trainer import patch
 
-PY = Path('../counterexample-search-rl/outputs/local-gpu-env-v1/bin/python').resolve()
+PY = Path('../counterexample-search-rl/outputs/local-gpu-env-v1/bin/python').absolute()
 root = Path('outputs/source-multiseed-v4/training')
 digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 names = sys.argv[1:] or sorted(p.parent.name for p in root.glob('*/request.json'))
