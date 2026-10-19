@@ -1,0 +1,72 @@
+{
+  "role": "target_logit_trainer_equivalence",
+  "rows": [
+    {
+      "row": 0,
+      "tokens": 1123,
+      "stock_loss": 0.2466888129711151,
+      "patched_loss": 0.2466888129711151,
+      "relative_loss_difference": 0.0,
+      "relative_gradient_difference": 0.014688784324643362,
+      "stock_shape_noise_loss_difference": 0.0,
+      "stock_shape_noise_gradient_difference": 0.013806763309175752
+    },
+    {
+      "row": 1,
+      "tokens": 1198,
+      "stock_loss": 0.2864311635494232,
+      "patched_loss": 0.2864311635494232,
+      "relative_loss_difference": 0.0,
+      "relative_gradient_difference": 0.01617567183340025,
+      "stock_shape_noise_loss_difference": 0.0,
+      "stock_shape_noise_gradient_difference": 0.01502280142805538
+    },
+    {
+      "row": 2,
+      "tokens": 785,
+      "stock_loss": 0.2896515429019928,
+      "patched_loss": 0.2896515429019928,
+      "relative_loss_difference": 0.0,
+      "relative_gradient_difference": 0.013276362662845716,
+      "stock_shape_noise_loss_difference": 0.0,
+      "stock_shape_noise_gradient_difference": 0.011649104126845052
+    },
+    {
+      "row": 3,
+      "tokens": 1181,
+      "stock_loss": 0.8442540168762207,
+      "patched_loss": 0.8442540168762207,
+      "relative_loss_difference": 0.0,
+      "relative_gradient_difference": 0.013664251853847818,
+      "stock_shape_noise_loss_difference": 0.0,
+      "stock_shape_noise_gradient_difference": 0.013140019702701696
+    },
+    {
+      "row": 4,
+      "tokens": 1082,
+      "stock_loss": 0.1278170496225357,
+      "patched_loss": 0.1278170496225357,
+      "relative_loss_difference": 0.0,
+      "relative_gradient_difference": 0.014549070903083869,
+      "stock_shape_noise_loss_difference": 0.0,
+      "stock_shape_noise_gradient_difference": 0.013785094714834264
+    },
+    {
+      "row": 5,
+      "tokens": 1082,
+      "stock_loss": 0.1274077445268631,
+      "patched_loss": 0.1274077445268631,
+      "relative_loss_difference": 0.0,
+      "relative_gradient_difference": 0.013485730202134593,
+      "stock_shape_noise_loss_difference": 0.0,
+      "stock_shape_noise_gradient_difference": 0.012534849054859265
+    }
+  ],
+  "max_relative_loss_difference": 0.0,
+  "max_relative_gradient_difference": 0.01617567183340025,
+  "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "torch": "2.11.0+cu130",
+  "max_stock_shape_noise_gradient_difference": 0.01502280142805538,
+  "passed": true,
+  "note": "bf16 forward/backward; differences reflect kernel shape effects in the output projection, not a different objective."
+}

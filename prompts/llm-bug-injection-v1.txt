@@ -1,0 +1,19 @@
+You are helping build a dataset of realistic mistakes made in programming contests.
+
+Below is a competitive programming problem and a correct C++ solution. Rewrite the solution so that it contains exactly one subtle bug of the kind a contestant could plausibly make, for example an off-by-one error, a wrong loop bound, a mishandled edge or special case, an integer overflow, a wrong initial value, an incorrect comparison or a wrong formula detail.
+
+Requirements:
+- The program must still compile.
+- It should still print correct output for the example tests in the statement.
+- It must print a wrong answer for some other valid input.
+- Keep the rest of the program unchanged and do not add comments that point to the bug.
+
+Output only the complete modified program in one ```cpp code block.
+
+PROBLEM:
+{statement}
+
+CORRECT C++ SOLUTION:
+```cpp
+{source}
+```

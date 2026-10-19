@@ -1,0 +1,39 @@
+{
+  "role": "source_transfer_multiseed_k_sample_protocol",
+  "frozen": "2026-10-20, before any v4 training or inference",
+  "motivation": "Single-seed, single-sample v2 comparisons have run-to-run noise comparable to the source effect (minimum detectable effect about 11 pp). v4 adds training seeds and repeated samples per program.",
+  "training_conditions": ["human", "mutation"],
+  "existing_seed": 20261010,
+  "new_seeds": [20261011, 20261012, 20261013, 20261014],
+  "training_recipe": "Byte-identical corrected equal-example v2 bundles (221 examples on 59 tasks per source); only the seed changes. Final 168-step checkpoint; no validation-based selection.",
+  "evaluated_models": {
+    "base": "Untrained pinned Qwen3-4B (no adapter)",
+    "human-s*": "Equal-example human source, five seeds (20261010 reused from v2)",
+    "mutation-s*": "Equal-example mutation source, five seeds (20261010 reused from v2)",
+    "human-target, mutation-target, human-full, mutation-full": "Corrected v2 token-cap models, single seed, secondary"
+  },
+  "evaluation": {
+    "split": "validation",
+    "cohort": "../counterexample-search-rl/outputs/episodes-sft-repaired-feedback-v1/round-000",
+    "cohort_requests_sha256": "53ff7fff287847be833a520a26bdb9c7d06b81096357bd0a2bf96996eaf684a5",
+    "programs": 112,
+    "problems": 19,
+    "samples_per_program": 8,
+    "engine": "vLLM, one engine for every model, same local GPU; LoRA adapters attached per model",
+    "sampling": {"temperature": 0.7, "top_p": 0.8, "top_k": 20, "max_new_tokens": 2048, "max_context_tokens": 16384, "enable_thinking": false},
+    "seed": 20261010,
+    "judge": "Unchanged ../counterexample-search-rl/scripts/advance_episodes.py on each sample independently (first attempt only)",
+    "audit": "Every distinct positive (program, input) is rechecked with the bounded independent oracle and 20 repeated executions; positives that fail or fall outside oracle bounds are reported separately"
+  },
+  "metrics": {
+    "primary": "Problem-mean per-sample discovery rate: mean over problems of the mean over programs and samples of judge-verified wrong-answer discovery",
+    "secondary": ["problem-mean pass@8 (any of 8 samples succeeds)", "invalid-input and invalid-JSON rates", "generated tokens"]
+  },
+  "analysis": {
+    "contrast": "mutation minus human, averaging the five seeds within each source",
+    "uncertainty": "Two-level bootstrap: resample problems (paired across sources), then resample seeds within each source; 10000 draws, seed 20261010. Report per-seed values and the between-seed standard deviation alongside.",
+    "test": "Problem-level sign-flip permutation test on the seed-averaged paired differences (exact over 2^19 sign patterns)",
+    "multiplicity": "Equal-example contrast is primary. Token-cap and base comparisons are secondary and descriptive."
+  },
+  "final_test": "Not executed under this protocol. The 23 held-out test problems require a separately frozen construction and audit."
+}

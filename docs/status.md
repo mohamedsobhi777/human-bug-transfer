@@ -1,4 +1,24 @@
-# Current source-transfer state — 2026-10-11
+# Current source-transfer state — 2026-10-20
+
+The Codex session that ran this project stopped on 2026-10-11 at its usage limit; work resumed on 2026-10-20 with Claude Code.
+
+**Single-seed, single-sample corrected comparisons (all positives independently audited).** Each interval includes zero, but all three point estimates favour the human source.
+
+| comparison | human | mutation | mutation − human (problem mean) | 95% problem bootstrap |
+|---|---|---|---|---|
+| equal examples (221 each) | 14/112 | 12/112 | −1.75 pp | [−8.77, 5.26] |
+| target-token cap | 11/112 | 6/112 | −4.82 pp | [−10.53, 0.88] |
+| full-token cap | 13/112 | 9/112 | −3.51 pp | [−10.53, 3.51] |
+
+The full-token comparison was completed on 2026-10-20: all nine mutation positives pass the bounded independent oracles with twenty normal-exit wrong-answer repeats (`reports/source-mutation-full-cap-semantic-findings-audit-v2.json`, `reports/source-full-cap-semantic-comparison-v3.json`).
+
+**In progress — multiseed k-sample study (`configs/source-multiseed-v4.json`).** Single-seed runs cannot resolve effects of this size (minimum detectable effect about 11 pp). v4 trains four more seeds per equal-example source with byte-identical data and recipe, and draws eight first-attempt samples per validation program for every model (base, five human seeds, five mutation seeds, four token-cap models). Colab rejected every GPU type except T4 on 2026-10-20, so training and evaluation run on the local RTX 4090 Laptop GPU. The frozen trainer needs 32 GB because it builds full-vocabulary fp32 logits; the local runner computes logits only at completion positions. The loss is bit-identical and gradient differences match the stock trainer's own bf16 shape noise (`reports/target-logit-trainer-equivalence-v4.json`). Inference merges each adapter and uses chunked `num_return_sequences` sampling; the unchanged episode judge scores each sample.
+
+**In progress — third source (`configs/llm-bug-source-v1.json`).** An instruction-tuned LLM injects one realistic bug into the same verified parent program that the AST-mutation source uses, followed by the unchanged witness, stability, semantic and token audits.
+
+Earlier state follows.
+
+## State on 2026-10-11
 
 Three corrected online update pairs are complete and independently verified. The third batch contains 128 fresh actions (12,652 generated tokens, 1,192.1 seconds), with 40 wrong-answer rewards among 124 eligible actions: fourteen mixed, thirteen all-zero, four all-one and one wholly excluded group. RLOO forwards 124 sequences with gradients from 56; success-NLL uses 40 successes and 1,148 completion tokens. Updates take 43.9/22.9 seconds and bring each branch to three cumulative optimizer steps. All 504 adapter tensors and AdamW states pass the unchanged verifiers. Both complete archives are downloaded and hash-checked. These are training checks, not the fixed 32-round endpoint or validation efficacy. [Paired evidence](https://wandb.ai/mohamedsobhi777/counterexample-search-rl/runs/c9195a6n).
 
