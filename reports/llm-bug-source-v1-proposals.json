@@ -1,0 +1,207 @@
+{
+  "role": "unverified_source_proposals",
+  "source_kind": "model_generated",
+  "counts": {
+    "unchanged_parent": 1401,
+    "proposals": 96,
+    "duplicate": 303
+  },
+  "construction_cost": {
+    "generated_tokens": 1126770,
+    "samples": 1800,
+    "prompt_tokens": 2480304
+  },
+  "generations_sha256": "7075db2502bb0a18c5a7ad57fbdbec8508fa84a3e3e85963aade1d47aaacb145",
+  "problems": [
+    {
+      "id": "1037_B",
+      "proposals": 20,
+      "parent_sha256": "3220a1f345e0512d737cc12cb4b27f9fb869bd12a1b6489ce25d7d4144d8550f"
+    },
+    {
+      "id": "1065_F",
+      "proposals": 1,
+      "parent_sha256": "a836b671067ffa67a5b07a3c80f334a242843c700651142feedd175814ae4feb"
+    },
+    {
+      "id": "1081_D",
+      "proposals": 1,
+      "parent_sha256": "cbc208f2f43a1ec84175a3c543c4c6b106b753eed9d04422eff082f6d4bbf5ff"
+    },
+    {
+      "id": "1081_G",
+      "proposals": 3,
+      "parent_sha256": "f0daf82c4adfabc5618ebaff7170a58a722729cd9f43f63e8fbc87ed47bdcf70"
+    },
+    {
+      "id": "1136_D",
+      "proposals": 2,
+      "parent_sha256": "802c8bf7fa9381c0697ffdca287191dcf9f59efe409d708d5b0d1d55211931ea"
+    },
+    {
+      "id": "1176_F",
+      "proposals": 2,
+      "parent_sha256": "974247b42cd67b36a06cbe1e22e899fef60b3e7c87766fe581f229bf6acfe5e1"
+    },
+    {
+      "id": "1184_B3",
+      "proposals": 2,
+      "parent_sha256": "f29a991241b1758c49eb09410f34f2afa3809116ddf85e2c209cd1a8e0c434cf"
+    },
+    {
+      "id": "1208_A",
+      "proposals": 2,
+      "parent_sha256": "e999d0257d2425cee40ecd12c81325af9f162c1647ef6f8fa0bd1a92e4ec34ee"
+    },
+    {
+      "id": "1236_A",
+      "proposals": 1,
+      "parent_sha256": "9a8fdaea3405ed32a2b082acca452352194c885f60987adfcc903a36579c326b"
+    },
+    {
+      "id": "1253_F",
+      "proposals": 2,
+      "parent_sha256": "d353179648c13ac4a22a1e389f42ae4dcf475ddd98fec1630895486b07910e08"
+    },
+    {
+      "id": "1311_C",
+      "proposals": 4,
+      "parent_sha256": "365aedc76041ee9c9589c12e6f9594f431cfa85cce5a69c9998c8dc25c5f6cd6"
+    },
+    {
+      "id": "133_D",
+      "proposals": 1,
+      "parent_sha256": "96ecfc517b2a71859673726a365a99ef283a3a1141f7d89c6be90582dcf20e33"
+    },
+    {
+      "id": "1369_D",
+      "proposals": 10,
+      "parent_sha256": "9798b9ca1ce4e0f715a58318787c805b59ef13799bdf552293c928ee4601b244"
+    },
+    {
+      "id": "1391_C",
+      "proposals": 1,
+      "parent_sha256": "e0566173796e8d9a93afbdd1aef580c3f765dfd338d81d72584dcf38f102d5a0"
+    },
+    {
+      "id": "1413_F",
+      "proposals": 1,
+      "parent_sha256": "d02fed26eca0c68ca04e9ef04fe281e3cbfbb43cf4715caf7cc8224354cdb771"
+    },
+    {
+      "id": "1420_D",
+      "proposals": 3,
+      "parent_sha256": "9902f0081c30bf5fddbec07b4d67533089529ebc98f5816e9af5a6f7da4ac227"
+    },
+    {
+      "id": "1439_C",
+      "proposals": 2,
+      "parent_sha256": "889c0d33d9ac7e57f54b112c24514c0e8369e2a3acf988ae5bad69e8da31af89"
+    },
+    {
+      "id": "1466_F",
+      "proposals": 1,
+      "parent_sha256": "7bc589569a168176d116422315e4d3280343544bd24fc2d475b24d72f59e1e18"
+    },
+    {
+      "id": "1490_D",
+      "proposals": 1,
+      "parent_sha256": "52289973cb2add4b8bb4d2c9debbffe8d9b720fdc9c7c067284bbd76158ce263"
+    },
+    {
+      "id": "1506_F",
+      "proposals": 2,
+      "parent_sha256": "9c0fabfe18ab3a42dafc288f20b11ef78cf2479ce861670cfb3a984bb1275c3c"
+    },
+    {
+      "id": "1512_G",
+      "proposals": 1,
+      "parent_sha256": "df5f19a1e4dafa24a5a9802732199e03c1ac06775df3e7abb4cb3821951cd4cd"
+    },
+    {
+      "id": "1513_C",
+      "proposals": 1,
+      "parent_sha256": "92db33837541d9cdf4dd3007ac655670fae651ca986df61d36a4b5fc326e2439"
+    },
+    {
+      "id": "174_E",
+      "proposals": 1,
+      "parent_sha256": "7e79df68e5465524d40e6f6642a58d0faf56f041d6806e1e9a5270f31c0d8fcf"
+    },
+    {
+      "id": "260_B",
+      "proposals": 1,
+      "parent_sha256": "1b0314e7feeb3a2b0f6277c1f6f7df52828dd0e2e842af505f42ebe38d2988c4"
+    },
+    {
+      "id": "283_D",
+      "proposals": 5,
+      "parent_sha256": "6d717db4b5619a75b4dd9b0e1133b19ae3ddc50df4ab3cfb2133a7a33547331f"
+    },
+    {
+      "id": "316_B2",
+      "proposals": 4,
+      "parent_sha256": "2f1c27ffedb91a697e736424d601c1787c4ecc29538dfcdabf82d6c86ca52768"
+    },
+    {
+      "id": "500_C",
+      "proposals": 1,
+      "parent_sha256": "d499876f87cf090e26ca60e2d0094a2d9f493bce101af46b5ef2ecba05d58eab"
+    },
+    {
+      "id": "519_B",
+      "proposals": 1,
+      "parent_sha256": "7ab01acf68f32114b3043faff6b080aca8d3d8fce8222ddf6f1c35d7277ee075"
+    },
+    {
+      "id": "571_B",
+      "proposals": 1,
+      "parent_sha256": "43da8b988d217355e9c0870b72eb60afd33a65d1eb3aabed9fa1b4f63975d0d8"
+    },
+    {
+      "id": "634_C",
+      "proposals": 2,
+      "parent_sha256": "0b0e3009b2a406154b2445f7b7c9f80fbc9442fce736d5321df80c41756aeaa7"
+    },
+    {
+      "id": "670_B",
+      "proposals": 1,
+      "parent_sha256": "36385444aa57b27ada475eb8e67a83172d85dd711a3821432fdd1da212b7b2ab"
+    },
+    {
+      "id": "687_D",
+      "proposals": 1,
+      "parent_sha256": "a1277f64628fc8453c57011e59ead043eed4301242838252f293b117f60f3bc2"
+    },
+    {
+      "id": "730_G",
+      "proposals": 3,
+      "parent_sha256": "7f208df23ccaee627270453a7de293fab5b1f80b5014a3001244356f22eb98be"
+    },
+    {
+      "id": "760_F",
+      "proposals": 6,
+      "parent_sha256": "f5a5fa418697c86d96a6fa53b841ae8b3743d9f7670fde0e864e9e815a650d80"
+    },
+    {
+      "id": "79_D",
+      "proposals": 2,
+      "parent_sha256": "775ea8402d987b0a5616822548fccffa35238c7da5b2e3a2138fd79c23d7f931"
+    },
+    {
+      "id": "875_D",
+      "proposals": 1,
+      "parent_sha256": "e80e08ca9b06ef9cf5f8e14ffbf57f14ea9bc2b36a17b942b87b21c1959514ab"
+    },
+    {
+      "id": "920_E",
+      "proposals": 1,
+      "parent_sha256": "45678a80ae2181dbdff5d1b0d478a9170456ef66e2c1b993e29fc7252302f3bf"
+    },
+    {
+      "id": "962_F",
+      "proposals": 1,
+      "parent_sha256": "07ab4abe8eca94fcebecd4a73ef3d0275d0c1e0a37d31d7decf9714e7479389b"
+    }
+  ]
+}

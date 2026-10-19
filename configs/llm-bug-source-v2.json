@@ -1,0 +1,24 @@
+{
+  "role": "llm_injected_bug_source_protocol",
+  "frozen": "2026-10-20, after the v1 run and before any v2 generation",
+  "source_kind": "model_generated",
+  "purpose": "Third training source: bugs injected by an instruction-tuned LLM into the same verified correct parent program per problem that the AST-mutation source uses. Mutation and LLM sources then differ only in how the single faulty edit is produced.",
+  "parents": "reference_hashes[0] of each verified human training problem, exactly as recorded in outputs/mutation-proposals-v1/summary.json and outputs/mutation-proposals-rest-v1/summary.json (75 problems)",
+  "generator": {
+    "model": "Qwen/Qwen3-8B-AWQ",
+    "engine": "vLLM on a Colab T4 (fp16 activations)",
+    "enable_thinking": false,
+    "samples_per_parent": 24,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_new_tokens": 1024,
+    "seed": 20261020
+  },
+  "prompt_template": "prompts/llm-bug-injection-v2.txt",
+  "postprocessing": "Parse the last ```json block (or the last {...} object if there is no fence); require 1-3 edits with distinct integer lines inside the program; strip a leading echoed \"N|\" line-number prefix from each replacement; replace those lines (a replacement may span several lines or be empty); drop unparsable, unchanged-from-parent and duplicate programs; record every generated token. No other filtering before verification.",
+  "verification": "Unchanged build_verified_pool.py with --source-kind model_generated and the frozen training generator-command manifest: compile, pass all public examples, wrong-answer witness against two agreeing references; up to 80 proposals scanned and 6 bugs retained per problem; then the same stability, semantic-supplement and tokenizer audits as the other sources.",
+  "cost_accounting": "Prompt and generated tokens and wall time of the generation run are reported as construction cost.",
+  "revision_reason": "v1 asked for the whole rewritten program; Qwen3-8B returned the parent unchanged in 1401 of 1800 samples and only 96 distinct changed programs remained (outputs/llm-bug-source-v1/proposals/summary.json). v2 keeps the model, parents, sampling and verification and changes only the output format to line edits.",
+  "source_rendering": "Each parent line i (1-based, after rstrip of the source) is shown as f\"{i:>4}| {line}\"."
+}

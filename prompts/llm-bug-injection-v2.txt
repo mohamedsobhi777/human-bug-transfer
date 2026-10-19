@@ -1,0 +1,21 @@
+You are helping build a dataset of realistic mistakes made in programming contests.
+
+Below is a competitive programming problem and a correct C++ solution with numbered lines. Introduce exactly one subtle bug of the kind a contestant could plausibly make, for example an off-by-one error, a wrong loop bound, a mishandled edge or special case, an integer overflow, a wrong initial value, an incorrect comparison or a wrong formula detail.
+
+Requirements:
+- The modified program must still compile.
+- It should still print correct output for the example tests in the statement.
+- It must print a wrong answer for some other valid input.
+- Change between one and three lines. Do not add comments that point to the bug.
+
+Answer in exactly this format, where each edit replaces the whole numbered line with new text (without the line number):
+BUG: <one sentence describing the bug>
+```json
+{"edits": [{"line": <line number>, "new": "<replacement text for that line>"}]}
+```
+
+PROBLEM:
+{statement}
+
+CORRECT C++ SOLUTION (line numbers are not part of the code):
+{numbered_source}
