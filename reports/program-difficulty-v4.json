@@ -1,0 +1,117 @@
+{
+  "role": "program_difficulty_v4",
+  "programs": 112,
+  "tercile_edges": [
+    0.16049382716049382,
+    0.40384615384615385
+  ],
+  "families": {
+    "base": {
+      "models": [
+        "base"
+      ],
+      "mean_rate": 0.05357142857142857,
+      "rate_by_detectability_tercile": [
+        0.0,
+        0.05555555555555555,
+        0.10256410256410256
+      ],
+      "programs_ever_found": 11,
+      "spearman_rate_vs_detectability": 0.3057453787542283
+    },
+    "human": {
+      "models": [
+        "human-s20261010"
+      ],
+      "mean_rate": 0.11272321428571429,
+      "rate_by_detectability_tercile": [
+        0.057432432432432436,
+        0.07291666666666667,
+        0.20192307692307693
+      ],
+      "programs_ever_found": 39,
+      "spearman_rate_vs_detectability": 0.42700823453035847
+    },
+    "human-full": {
+      "models": [
+        "human-full"
+      ],
+      "mean_rate": 0.11383928571428571,
+      "rate_by_detectability_tercile": [
+        0.0777027027027027,
+        0.0763888888888889,
+        0.18269230769230768
+      ],
+      "programs_ever_found": 45,
+      "spearman_rate_vs_detectability": 0.29373526497420305
+    },
+    "human-target": {
+      "models": [
+        "human-target"
+      ],
+      "mean_rate": 0.109375,
+      "rate_by_detectability_tercile": [
+        0.057432432432432436,
+        0.0763888888888889,
+        0.1891025641025641
+      ],
+      "programs_ever_found": 48,
+      "spearman_rate_vs_detectability": 0.39658147401510235
+    },
+    "mutation": {
+      "models": [
+        "mutation-s20261010"
+      ],
+      "mean_rate": 0.13058035714285715,
+      "rate_by_detectability_tercile": [
+        0.07432432432432433,
+        0.0798611111111111,
+        0.23076923076923078
+      ],
+      "programs_ever_found": 39,
+      "spearman_rate_vs_detectability": 0.27817166091502377
+    },
+    "mutation-full": {
+      "models": [
+        "mutation-full"
+      ],
+      "mean_rate": 0.08258928571428571,
+      "rate_by_detectability_tercile": [
+        0.04391891891891892,
+        0.04861111111111111,
+        0.15064102564102563
+      ],
+      "programs_ever_found": 29,
+      "spearman_rate_vs_detectability": 0.1903081969453651
+    },
+    "mutation-target": {
+      "models": [
+        "mutation-target"
+      ],
+      "mean_rate": 0.0625,
+      "rate_by_detectability_tercile": [
+        0.04391891891891892,
+        0.034722222222222224,
+        0.10576923076923077
+      ],
+      "programs_ever_found": 30,
+      "spearman_rate_vs_detectability": 0.18373936515529435
+    }
+  },
+  "human_vs_mutation": {
+    "found_by_human_only": 8,
+    "found_by_mutation_only": 8,
+    "found_by_both": 31,
+    "found_by_neither": 65,
+    "mean_difference_by_tercile": [
+      0.016891891891891893,
+      0.006944444444444444,
+      0.028846153846153848
+    ],
+    "programs_per_tercile": [
+      37,
+      36,
+      39
+    ]
+  }
+}
