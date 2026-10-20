@@ -17,10 +17,10 @@ The full-token comparison was completed on 2026-10-20: all nine mutation positiv
 | model | per-sample rate | pass@8 |
 |---|---|---|
 | base | 5.26% | 9.65% |
-| human seeds (5) | 10.36–11.29% (mean 10.89%) | 34.2–38.6% (mean 36.1%) |
-| mutation seeds (5) | 9.65–12.83% (mean 11.45%) | 27.2–36.8% (mean 32.0%) |
-| human target-cap / full-cap (1 seed) | 10.80% / 11.18% | 43.4% / 39.5% |
-| mutation target-cap / full-cap (1 seed) | 6.14% / 8.11% | 28.1% / 26.3% |
+| human seeds (5) | 10.36–11.29% (mean 10.89%) | 34.2–38.2% (mean 35.9%) |
+| mutation seeds (5) | 9.65–12.83% (mean 11.45%) | 27.2–36.0% (mean 31.8%) |
+| human target-cap / full-cap (1 seed) | 10.80% / 11.18% | 42.5% / 39.5% |
+| mutation target-cap / full-cap (1 seed) | 6.14% / 8.11% | 26.3% / 25.4% |
 
 Mutation − human: per-sample +0.56 pp, two-level bootstrap 95% [−2.19, 3.51], sign-flip p = 0.66; pass@8 −4.12 pp [−11.05, 2.28], p = 0.16. Between-seed SD of the per-sample rate is 0.38 pp (human) and 1.34 pp (mutation). Both sources double the base rate; at equal examples the source does not matter measurably. The single-run inference-token gap (5.4×) does not replicate: per-model generated tokens range 23.6k–60.0k (human) and 31.0k–75.5k (mutation) over 896 samples. Reports: `reports/source-multiseed-v4-analysis.json`, `reports/program-difficulty-v4.json`; [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/17cux553).
 
