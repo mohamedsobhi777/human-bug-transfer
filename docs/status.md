@@ -24,7 +24,17 @@ The full-token comparison was completed on 2026-10-20: all nine mutation positiv
 
 Mutation − human: per-sample +0.56 pp, two-level bootstrap 95% [−2.19, 3.51], sign-flip p = 0.66; pass@8 −4.12 pp [−11.05, 2.28], p = 0.16. Between-seed SD of the per-sample rate is 0.38 pp (human) and 1.34 pp (mutation). Both sources double the base rate; at equal examples the source does not matter measurably. The single-run inference-token gap (5.4×) does not replicate: per-model generated tokens range 23.6k–60.0k (human) and 31.0k–75.5k (mutation) over 896 samples. Reports: `reports/source-multiseed-v4-analysis.json`, `reports/program-difficulty-v4.json`; [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/17cux553).
 
-**In progress — held-out test evaluation (`configs/test-evaluation-v4.json`, frozen after the validation analysis).** 120 consistent human submissions on 22 test problems, same k=8 protocol for the 11 primary models, then the four token-cap models. Positives are audited by a third accepted reference plus 20 repeats (no hand-written test oracles exist). Test inference was authorized in `counterexample-search-rl/configs/test-construction-v1.json` after a problem-specific statement-versus-validator review (`reports/test-semantic-review-v2.json`).
+**Held-out test evaluation complete (`configs/test-evaluation-v4.json`, frozen after validation).** 120 consistent human submissions on 22 test problems, k=8, evaluated once. All 802 distinct positives are confirmed by a third accepted reference plus 20 normal-exit wrong-answer repeats.
+
+| model | per-sample rate | pass@8 | tokens/sample |
+|---|---|---|---|
+| base | 10.61% | 14.4% | 30 |
+| human seeds (5) | 17.41–17.97% (mean 17.66%) | 43.3–48.9% (mean 45.6%) | 66 |
+| mutation seeds (5) | 14.02–15.85% (mean 14.97%) | 38.8–41.2% (mean 40.4%) | 52 |
+
+Pre-registered primary contrast (mutation − human, audited per-sample): −2.69 pp, two-level bootstrap 95% [−6.17, 0.63], sign-flip p = 0.11; pass@8 −5.21 pp [−14.12, 2.88], p = 0.22. Every human seed beats every mutation seed, but problems split 11 human / 9 mutation / 2 tied, so the interval includes zero. Reports: `reports/source-multiseed-v4-test-analysis.json`, `reports/source-multiseed-v4-test-findings-audit.json`; [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/nzvguasd). Token-cap models (secondary) are still running on test.
+
+**Next: RL learning-rate pilot** (`counterexample-search-rl/configs/online-rloo-lr-pilot-v1.json`, frozen) once the GPU is free.
 
 **Third source: LLM-injected bugs — construction yield too low for a matched training arm.** Qwen3-8B-AWQ (vLLM, Colab T4, 24 samples per parent at temperature 0.8) was asked to inject one plausible contest bug into the same verified parent as the mutation source. v1 (`configs/llm-bug-source-v1.json`, whole rewritten program) returned the parent unchanged in 1,401/1,800 samples; only 96 distinct edited programs remained. v2 (`configs/llm-bug-source-v2.json`, frozen before its run) asks for a bug description and 1–3 numbered line replacements applied mechanically: 649 distinct proposals on all 75 parents (18 min of T4). The unchanged pool builder retains only **16 bugs on 11 problems**: 321 proposals do not compile, 153 fail public examples and 152 of the 168 example-passing proposals have no wrong-answer witness. The 59-problem quota (221 examples) is far out of reach, so no LLM-source model is trained. `reports/bug-source-yield-v1.json` compares funnels under the same builder: among example-passing candidates a verified witness exists for 77% of human submissions, 25% of single-edit mutants and 9.5% of LLM-injected bugs.
 
