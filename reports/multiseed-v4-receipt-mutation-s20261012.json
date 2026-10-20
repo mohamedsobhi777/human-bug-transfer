@@ -1,0 +1,17 @@
+{
+  "name": "mutation-s20261012",
+  "completion": {
+    "adapter_sha256": "f0b48b0ea728d5a7838d5da60a84922d3bf705351543d79daa350de21dfb98c0",
+    "report_sha256": "c6d5adcc0b37d6f619d262cdb674d41164c290581e1d173fca350254f5c0419c",
+    "history_sha256": "7d80d1e3987b9fdab2e5da962afbf51d79fa8176ff6f518ad72d840305e6ba01",
+    "optimizer_steps": 168,
+    "epoch": 3.0
+  },
+  "trainer_local_sha256": "9109cf284cc7d7d1d5a0e7244d47b2cc58baf6144e004e4108510a1bfa091ba6",
+  "report": {
+    "forwards": 663,
+    "examples": 663,
+    "input_tokens": 1095144,
+    "target_tokens": 174993
+  }
+}

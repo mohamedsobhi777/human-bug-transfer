@@ -21,16 +21,20 @@
     },
     "human": {
       "models": [
-        "human-s20261010"
+        "human-s20261010",
+        "human-s20261011",
+        "human-s20261012",
+        "human-s20261013",
+        "human-s20261014"
       ],
-      "mean_rate": 0.11272321428571429,
+      "mean_rate": 0.11071428571428572,
       "rate_by_detectability_tercile": [
-        0.057432432432432436,
-        0.07291666666666667,
-        0.20192307692307693
+        0.06689189189189189,
+        0.06736111111111111,
+        0.19230769230769232
       ],
-      "programs_ever_found": 39,
-      "spearman_rate_vs_detectability": 0.42700823453035847
+      "programs_ever_found": 56,
+      "spearman_rate_vs_detectability": 0.3217104588786005
     },
     "human-full": {
       "models": [
@@ -60,16 +64,20 @@
     },
     "mutation": {
       "models": [
-        "mutation-s20261010"
+        "mutation-s20261010",
+        "mutation-s20261011",
+        "mutation-s20261012",
+        "mutation-s20261013",
+        "mutation-s20261014"
       ],
-      "mean_rate": 0.13058035714285715,
+      "mean_rate": 0.11651785714285713,
       "rate_by_detectability_tercile": [
-        0.07432432432432433,
-        0.0798611111111111,
-        0.23076923076923078
+        0.058108108108108104,
+        0.06736111111111111,
+        0.21730769230769229
       ],
-      "programs_ever_found": 39,
-      "spearman_rate_vs_detectability": 0.27817166091502377
+      "programs_ever_found": 54,
+      "spearman_rate_vs_detectability": 0.32753613284586736
     },
     "mutation-full": {
       "models": [
@@ -99,14 +107,14 @@
     }
   },
   "human_vs_mutation": {
-    "found_by_human_only": 8,
-    "found_by_mutation_only": 8,
-    "found_by_both": 31,
-    "found_by_neither": 65,
+    "found_by_human_only": 9,
+    "found_by_mutation_only": 7,
+    "found_by_both": 47,
+    "found_by_neither": 49,
     "mean_difference_by_tercile": [
-      0.016891891891891893,
-      0.006944444444444444,
-      0.028846153846153848
+      -0.008783783783783784,
+      -9.637352644315595e-19,
+      0.02499999999999999
     ],
     "programs_per_tercile": [
       37,

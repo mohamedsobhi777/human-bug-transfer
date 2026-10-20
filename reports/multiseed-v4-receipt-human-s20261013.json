@@ -1,0 +1,17 @@
+{
+  "name": "human-s20261013",
+  "completion": {
+    "adapter_sha256": "0e67a506ec7d1ac6d07979707bc2c628f9087baeb7e8e0f4fb5ef9e185db6c1b",
+    "report_sha256": "9eab84e7b6c7ee622e912685d9786bd5689c2bb449f0fd8030c377a07ae1ad4b",
+    "history_sha256": "290961834eabf197fbfd863fbb5485f900870016bbf448cb68fda53a0a719096",
+    "optimizer_steps": 168,
+    "epoch": 3.0
+  },
+  "trainer_local_sha256": "9109cf284cc7d7d1d5a0e7244d47b2cc58baf6144e004e4108510a1bfa091ba6",
+  "report": {
+    "forwards": 663,
+    "examples": 663,
+    "input_tokens": 998019,
+    "target_tokens": 81630
+  }
+}
