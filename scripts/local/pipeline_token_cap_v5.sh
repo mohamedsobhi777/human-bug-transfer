@@ -17,11 +17,22 @@ infer() {  # round out-dir name adapter
   $PY scripts/local/infer_k_samples_v4.py --round $1 --adapter "$4" --samples 8 --output "$2/$3" > "$2/$3.log" 2>&1
   echo "INFERENCE_DONE $2/$3 $(date -Is)"
 }
+train() {  # name; a crashed run (e.g. out of memory while another process holds GPU memory) leaves a
+  # partial result: discard it, wait until other processes use under 1 GiB of GPU memory, and retry.
+  for attempt in 1 2 3; do
+    TRAINING_ROOT=$TRAIN python3 scripts/local/run_multiseed_training_v4.py $1 && return
+    echo "TRAINING_FAILED $1 attempt $attempt $(date -Is)"
+    mv $TRAIN/$1/training.log $TRAIN/$1/training-failed-$attempt.log; rm -rf $TRAIN/$1/result
+    until [ "$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits)" -lt 1024 ]; do sleep 60; done
+    echo "GPU_FREE $(date -Is)"
+  done
+  return 1
+}
 for cap in target full; do
   for seed in 20261011 20261012 20261013 20261014; do
     for source in human mutation; do
       name=$source-$cap-s$seed
-      TRAINING_ROOT=$TRAIN python3 scripts/local/run_multiseed_training_v4.py $name
+      train $name
       infer $VAL_ROUND $VAL_OUT $name $TRAIN/$name/result/adapter
       infer $TEST_ROUND $TEST_OUT $name $TRAIN/$name/result/adapter
     done
