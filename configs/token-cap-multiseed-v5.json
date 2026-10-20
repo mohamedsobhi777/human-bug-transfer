@@ -1,0 +1,32 @@
+{
+  "role": "token_cap_multiseed_protocol_v5",
+  "frozen": "2026-10-20, before any v5 training or inference",
+  "motivation": "The paper's efficiency claim (human data are more useful per training target token) rests on single-seed token-cap models: target cap -4.66 pp on validation and -8.30 pp on test (reports/token-cap-k-sample-contrasts-v4{,-test}.json). Equal-example mutation runs varied by 1.34 pp SD across seeds, so one seed per cap cannot separate a source effect from seed noise. The seed-20261010 results are already known; the four new seeds therefore form an independent replication.",
+  "conditions": {
+    "human-target": "outputs/source-token-caps-semantic-v2/human-target (80k target-token cap, 166 steps, 1 epoch)",
+    "mutation-target": "outputs/source-token-caps-semantic-v2/mutation-target (80k target-token cap, 67 steps, 1 epoch)",
+    "human-full": "outputs/source-token-caps-semantic-v2/human-full (1M full-token cap, 166 steps, 1 epoch)",
+    "mutation-full": "outputs/source-token-caps-semantic-v2/mutation-full (1M full-token cap, 152 steps, 1 epoch)"
+  },
+  "existing_seed": 20261010,
+  "new_seeds": [20261011, 20261012, 20261013, 20261014],
+  "training_recipe": "Byte-identical frozen v2 cap bundles (data multiset, manifest, token audit, optimization settings); only the seed (model init order and data order) changes. Local RTX 4090 with the chunked target-logit trainer (reports/target-logit-trainer-equivalence-v4.json), as for the v4 equal-example seeds. Final one-epoch checkpoint; expected optimizer steps must match the frozen config; no validation-based selection.",
+  "order": "Target-cap pairs first (seed by seed), then full-cap pairs.",
+  "evaluation": {
+    "validation": "Same as configs/source-multiseed-v4.json: 112 programs on 19 problems, k=8, scripts/local/infer_k_samples_v4.py, scripts/judge_k_samples_cached_v4.py and the bounded-oracle audit (scripts/audit_k_sample_findings_v4.py).",
+    "test": "Same as configs/test-evaluation-v4.json: 120 programs on 22 problems, k=8, scripts/judge_test_k_samples_v4.py with the third-reference audit. These are new models, not reruns of the frozen test models; nothing evaluated under test-evaluation-v4 is changed or re-run.",
+    "model_names": "<condition>-s<seed> for the new seeds; the seed-20261010 model of each condition is the existing <condition> evaluation."
+  },
+  "metrics": "Audited problem-mean per-sample discovery rate (primary) and problem-mean pass@8, exactly as in v4.",
+  "analysis": {
+    "script": "scripts/analyze_token_cap_multiseed_v5.py",
+    "primary": "Test split, target cap, mutation minus human over the four NEW seeds per source: two-level bootstrap (problems paired, then seeds within source; 10000 draws, seed 20261010) and exact problem-level sign-flip test.",
+    "secondary": [
+      "Test split, full cap, four new seeds",
+      "Both caps, both splits, all five seeds (pooled estimate including the already-known seed)",
+      "Between-seed SD per condition"
+    ],
+    "multiplicity": "One primary contrast. Secondary results are descriptive."
+  },
+  "reporting": "All results are reported whatever their direction. If the primary contrast's interval includes zero, the paper's efficiency claim is weakened accordingly."
+}

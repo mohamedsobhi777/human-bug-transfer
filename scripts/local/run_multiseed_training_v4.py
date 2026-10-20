@@ -1,4 +1,4 @@
-"""Train the multiseed v4 jobs on the local GPU with the target-logit trainer patch.
+"""Train the multiseed v4 (or, with TRAINING_ROOT, v5 token-cap) jobs on the local GPU with the target-logit trainer patch.
 
 Each job runs in its own process. Finished jobs (result/complete.json) are skipped,
 intermediate epoch checkpoints are deleted after verification to save disk, and a
@@ -6,6 +6,7 @@ partial result directory stops the run for inspection.
 """
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -15,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from target_logit_trainer import patch
 
 PY = Path('../counterexample-search-rl/outputs/local-gpu-env-v1/bin/python').absolute()
-root = Path('outputs/source-multiseed-v4/training')
+root = Path(os.environ.get('TRAINING_ROOT', 'outputs/source-multiseed-v4/training'))
 digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 names = sys.argv[1:] or sorted(p.parent.name for p in root.glob('*/request.json'))
 for name in names:
@@ -37,7 +38,8 @@ for name in names:
                        stderr=subprocess.STDOUT, env={'HF_HUB_OFFLINE': '1', 'PATH': '/usr/bin:/bin',
                        'PYTORCH_CUDA_ALLOC_CONF': 'expandable_segments:True', 'HOME': str(Path.home())})
     complete = json.loads((job/'result/complete.json').read_text())
-    if complete['optimizer_steps'] != 168 or complete['epoch'] != 3.0:
+    config = json.loads((job/'config.json').read_text())
+    if complete['optimizer_steps'] != config.get('expected_optimizer_steps', 168) or complete['epoch'] != float(config['epochs']):
         raise ValueError(f'{name}: unexpected endpoint')
     if digest(job/'result/adapter/adapter_model.safetensors') != complete['adapter_sha256']:
         raise ValueError(f'{name}: adapter hash mismatch')
