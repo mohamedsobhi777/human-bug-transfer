@@ -32,7 +32,7 @@ Mutation − human: per-sample +0.56 pp, two-level bootstrap 95% [−2.19, 3.51]
 | human seeds (5) | 17.41–17.97% (mean 17.66%) | 43.3–48.9% (mean 45.6%) | 66 |
 | mutation seeds (5) | 14.02–15.85% (mean 14.97%) | 38.8–41.2% (mean 40.4%) | 52 |
 
-Pre-registered primary contrast (mutation − human, audited per-sample): −2.69 pp, two-level bootstrap 95% [−6.17, 0.63], sign-flip p = 0.11; pass@8 −5.21 pp [−14.12, 2.88], p = 0.22. Every human seed beats every mutation seed, but problems split 11 human / 9 mutation / 2 tied, so the interval includes zero. Reports: `reports/source-multiseed-v4-test-analysis.json`, `reports/source-multiseed-v4-test-findings-audit.json`; [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/nzvguasd). Token-cap models (secondary) are still running on test.
+Pre-registered primary contrast (mutation − human, audited per-sample): −2.69 pp, two-level bootstrap 95% [−6.17, 0.63], sign-flip p = 0.11; pass@8 −5.21 pp [−14.12, 2.88], p = 0.22. Every human seed beats every mutation seed, but problems split 11 human / 9 mutation / 2 tied, so the interval includes zero. Reports: `reports/source-multiseed-v4-test-analysis.json`, `reports/source-multiseed-v4-test-findings-audit.json`; [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/nzvguasd). Secondary token-cap models on test (single seeds, `reports/token-cap-k-sample-contrasts-v4-test.json`): target cap human 18.71% vs mutation 10.42% (−8.30 pp, problem bootstrap [−13.92, −3.33], p = 0.003), replicating validation; full cap 16.88% vs 15.42% (−1.46 pp [−7.12, 3.84], p = 0.64), not replicating.
 
 **Next: RL learning-rate pilot** (`counterexample-search-rl/configs/online-rloo-lr-pilot-v1.json`, frozen) once the GPU is free.
 
