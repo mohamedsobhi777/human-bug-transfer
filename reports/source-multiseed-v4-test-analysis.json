@@ -22,6 +22,27 @@
         "discoveries": 80
       }
     },
+    "human-full": {
+      "samples": 8,
+      "statuses": {
+        "accepted": 679,
+        "invalid_input": 104,
+        "invalid_json": 20,
+        "wrong_answer": 154,
+        "candidate_timeout": 3
+      },
+      "generated_tokens": 71370,
+      "verified": {
+        "per_sample_rate": 0.16874999999999998,
+        "pass_at_k": 0.4681818181818183,
+        "discoveries": 154
+      },
+      "audited": {
+        "per_sample_rate": 0.16874999999999998,
+        "pass_at_k": 0.4681818181818183,
+        "discoveries": 154
+      }
+    },
     "human-s20261010": {
       "samples": 8,
       "statuses": {
@@ -128,6 +149,49 @@
         "discoveries": 158
       }
     },
+    "human-target": {
+      "samples": 8,
+      "statuses": {
+        "accepted": 641,
+        "wrong_answer": 175,
+        "invalid_input": 122,
+        "invalid_json": 18,
+        "candidate_runtime_error": 1,
+        "candidate_timeout": 3
+      },
+      "generated_tokens": 77433,
+      "verified": {
+        "per_sample_rate": 0.1871212121212121,
+        "pass_at_k": 0.496969696969697,
+        "discoveries": 175
+      },
+      "audited": {
+        "per_sample_rate": 0.1871212121212121,
+        "pass_at_k": 0.496969696969697,
+        "discoveries": 175
+      }
+    },
+    "mutation-full": {
+      "samples": 8,
+      "statuses": {
+        "accepted": 672,
+        "invalid_input": 134,
+        "invalid_json": 24,
+        "wrong_answer": 126,
+        "candidate_timeout": 4
+      },
+      "generated_tokens": 66779,
+      "verified": {
+        "per_sample_rate": 0.15416666666666667,
+        "pass_at_k": 0.4196969696969697,
+        "discoveries": 126
+      },
+      "audited": {
+        "per_sample_rate": 0.15416666666666667,
+        "pass_at_k": 0.4196969696969697,
+        "discoveries": 126
+      }
+    },
     "mutation-s20261010": {
       "samples": 8,
       "statuses": {
@@ -232,6 +296,27 @@
         "per_sample_rate": 0.14242424242424245,
         "pass_at_k": 0.38787878787878793,
         "discoveries": 123
+      }
+    },
+    "mutation-target": {
+      "samples": 8,
+      "statuses": {
+        "accepted": 671,
+        "invalid_input": 167,
+        "invalid_json": 36,
+        "wrong_answer": 85,
+        "candidate_timeout": 1
+      },
+      "generated_tokens": 105671,
+      "verified": {
+        "per_sample_rate": 0.10416666666666669,
+        "pass_at_k": 0.3227272727272727,
+        "discoveries": 85
+      },
+      "audited": {
+        "per_sample_rate": 0.10416666666666669,
+        "pass_at_k": 0.3227272727272727,
+        "discoveries": 85
       }
     }
   },

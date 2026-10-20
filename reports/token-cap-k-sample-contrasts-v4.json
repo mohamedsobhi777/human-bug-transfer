@@ -1,5 +1,6 @@
 {
   "role": "token_cap_k_sample_contrasts_v4",
+  "split": "validation",
   "note": "single seed per source: problem bootstrap only, no seed variance",
   "contrasts": {
     "target/per_sample_rate": {
@@ -18,7 +19,9 @@
       "between_seed_sd_a": null,
       "between_seed_sd_b": null,
       "problems_b_better": 2,
-      "problems_a_better": 11
+      "problems_a_better": 11,
+      "human": 0.10800438596491227,
+      "mutation": 0.06140350877192983
     },
     "target/pass_at_k": {
       "difference": -0.16228070175438603,
@@ -36,7 +39,9 @@
       "between_seed_sd_a": null,
       "between_seed_sd_b": null,
       "problems_b_better": 1,
-      "problems_a_better": 10
+      "problems_a_better": 10,
+      "human": 0.4254385964912281,
+      "mutation": 0.2631578947368421
     },
     "full/per_sample_rate": {
       "difference": -0.03070175438596491,
@@ -54,7 +59,9 @@
       "between_seed_sd_a": null,
       "between_seed_sd_b": null,
       "problems_b_better": 3,
-      "problems_a_better": 9
+      "problems_a_better": 9,
+      "human": 0.1118421052631579,
+      "mutation": 0.08114035087719298
     },
     "full/pass_at_k": {
       "difference": -0.1403508771929825,
@@ -72,7 +79,9 @@
       "between_seed_sd_a": null,
       "between_seed_sd_b": null,
       "problems_b_better": 0,
-      "problems_a_better": 10
+      "problems_a_better": 10,
+      "human": 0.39473684210526316,
+      "mutation": 0.25438596491228066
     }
   }
 }

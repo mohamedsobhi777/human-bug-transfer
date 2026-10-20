@@ -1,0 +1,87 @@
+{
+  "role": "token_cap_k_sample_contrasts_v4",
+  "split": "test",
+  "note": "single seed per source: problem bootstrap only, no seed variance",
+  "contrasts": {
+    "target/per_sample_rate": {
+      "difference": -0.08295454545454542,
+      "bootstrap_95": [
+        -0.13920454545454547,
+        -0.033333333333333326
+      ],
+      "sign_flip_p": 0.003208160400390625,
+      "seeds_a": [
+        0.1871212121212121
+      ],
+      "seeds_b": [
+        0.10416666666666669
+      ],
+      "between_seed_sd_a": null,
+      "between_seed_sd_b": null,
+      "problems_b_better": 4,
+      "problems_a_better": 15,
+      "human": 0.1871212121212121,
+      "mutation": 0.10416666666666669
+    },
+    "target/pass_at_k": {
+      "difference": -0.1742424242424243,
+      "bootstrap_95": [
+        -0.25757575757575774,
+        -0.09090909090909094
+      ],
+      "sign_flip_p": 0.00152587890625,
+      "seeds_a": [
+        0.496969696969697
+      ],
+      "seeds_b": [
+        0.3227272727272727
+      ],
+      "between_seed_sd_a": null,
+      "between_seed_sd_b": null,
+      "problems_b_better": 2,
+      "problems_a_better": 13,
+      "human": 0.496969696969697,
+      "mutation": 0.3227272727272727
+    },
+    "full/per_sample_rate": {
+      "difference": -0.01458333333333331,
+      "bootstrap_95": [
+        -0.07121212121212117,
+        0.038446969696969674
+      ],
+      "sign_flip_p": 0.6351470947265625,
+      "seeds_a": [
+        0.16874999999999998
+      ],
+      "seeds_b": [
+        0.15416666666666667
+      ],
+      "between_seed_sd_a": null,
+      "between_seed_sd_b": null,
+      "problems_b_better": 8,
+      "problems_a_better": 10,
+      "human": 0.16874999999999998,
+      "mutation": 0.15416666666666667
+    },
+    "full/pass_at_k": {
+      "difference": -0.04848484848484863,
+      "bootstrap_95": [
+        -0.15757575757575765,
+        0.06060606060606055
+      ],
+      "sign_flip_p": 0.43701171875,
+      "seeds_a": [
+        0.4681818181818183
+      ],
+      "seeds_b": [
+        0.4196969696969697
+      ],
+      "between_seed_sd_a": null,
+      "between_seed_sd_b": null,
+      "problems_b_better": 5,
+      "problems_a_better": 8,
+      "human": 0.4681818181818183,
+      "mutation": 0.4196969696969697
+    }
+  }
+}
