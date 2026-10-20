@@ -1,0 +1,38 @@
+{
+  "role": "test_evaluation_protocol_v4",
+  "decided": "2026-10-20, after the v4 validation analysis was frozen and before any model saw a test problem",
+  "validation_frozen": {
+    "analysis": "reports/source-multiseed-v4-analysis.json",
+    "analysis_sha256": "6bbbe84c069edda3a403301bc8a4a1bed7e2c041d12fb45e804751bffe70049b",
+    "commit": "f119e74109f1affa9f7565cbb307da5f5f55d441"
+  },
+  "requests": "outputs/test-k-sample-v4/round-000 (120 consistent human submissions on 22 test problems; built by scripts/prepare_test_requests_v4.py in the exact validation format)",
+  "models": {
+    "primary": [
+      "base",
+      "human-s20261010",
+      "human-s20261011",
+      "human-s20261012",
+      "human-s20261013",
+      "human-s20261014",
+      "mutation-s20261010",
+      "mutation-s20261011",
+      "mutation-s20261012",
+      "mutation-s20261013",
+      "mutation-s20261014"
+    ],
+    "secondary": [
+      "human-target",
+      "mutation-target",
+      "human-full",
+      "mutation-full"
+    ]
+  },
+  "inference": "scripts/local/infer_k_samples_v4.py with k=8 and the validation sampling settings, on the same local GPU; adapters exactly as evaluated on validation",
+  "judging": "scripts/judge_test_k_samples_v4.py: unchanged VerifiedJudge and judge_prediction, with each distinct (program, raw input) evaluated once",
+  "audit_amendment": "test-construction-v1 listed independent bounded oracles as required before inference. No hand-written oracles exist for the 22 test problems, and writing them after seeing model outputs would not be independent. Each distinct positive is instead audited by a third accepted C++ reference (not one of the two judge references) that must agree with the expected output under the supplied checker, plus 20 repeated normal-exit wrong-answer executions. Positives without an available third reference are reported separately; the audited metric counts only confirmed positives.",
+  "semantic_review": "../counterexample-search-rl/reports/test-semantic-review-v2.json (only gap: 1208_D, excluded from the cohort)",
+  "analysis": "scripts/analyze_multiseed_v4.py --split test --output reports/source-multiseed-v4-test-analysis.json: identical metrics, two-level bootstrap and sign-flip test as validation (22 problems)",
+  "primary_contrast": "mutation-minus-human/audited/per_sample_rate",
+  "no_reruns": "Test results are reported once, whatever their direction; no model, prompt or setting is changed after test inference starts."
+}
