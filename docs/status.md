@@ -12,7 +12,7 @@ The Codex session that ran this project stopped on 2026-10-11 at its usage limit
 
 The full-token comparison was completed on 2026-10-20: all nine mutation positives pass the bounded independent oracles with twenty normal-exit wrong-answer repeats (`reports/source-mutation-full-cap-semantic-findings-audit-v2.json`, `reports/source-full-cap-semantic-comparison-v3.json`).
 
-**Multiseed k-sample validation complete (`configs/source-multiseed-v4.json`).** Five seeds per equal-example source, eight first-attempt samples per validation program (112 programs, 19 problems), all 394 distinct positives audited by the bounded oracles plus 20 repeats (6 outside oracle bounds, counted as unaudited). Problem-mean audited rates:
+**Multiseed k-sample validation complete (`configs/source-multiseed-v4.json`).** Five seeds per equal-example source, eight first-attempt samples per validation program (112 programs, 19 problems), 400 distinct positives across all validation models, 394 confirmed by the bounded oracles plus 20 repeats (6 outside oracle bounds, counted as unaudited). Problem-mean audited rates:
 
 | model | per-sample rate | pass@8 |
 |---|---|---|

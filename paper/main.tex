@@ -17,7 +17,7 @@
 \maketitle
 
 \begin{abstract}
-Language models are increasingly trained to find inputs that break incorrect programs, yet the incorrect programs used for training are often synthetic mutations rather than real mistakes. We ask whether the source of training bugs matters when the target is authentic contestant submissions on unseen problems. Using CodeContests+, we construct matched training sets of human-written incorrect submissions and single-edit mutations of accepted solutions on the same 59 Codeforces problems, fine-tune Qwen3-4B on verified counterexamples from each source, and evaluate first-attempt counterexample discovery on 112 human submissions from 19 held-out problems. Every reported discovery is independently re-validated. Along the way we find that supplied input validators omit stated constraints on 5 of 75 training problems, admitting invalid ``counterexamples'' into training data; correcting a single such example changes a source comparison from 16 vs.\ 4 to 11 vs.\ 6 discoveries. Under equal example counts, human and mutation training find 14 and 12 counterexamples; under an equal target-token budget, 11 and 6. Mutation-trained models consume 2.1$\times$ more training target tokens and up to 5.4$\times$ more inference tokens at equal example counts. \pend{[Multi-seed, multi-sample and test-split results pending.]} We release code, split manifests, validator supplements and audit records.
+Language models are increasingly trained to find inputs that break incorrect programs, yet the incorrect programs used for training are often synthetic mutations rather than real mistakes. We ask whether the source of training bugs matters when the target is authentic contestant submissions on unseen problems. Using CodeContests+, we build matched training sets of human-written incorrect submissions and single-edit mutations of accepted solutions on the same 59 Codeforces problems, fine-tune Qwen3-4B on verified counterexamples from each source, and evaluate first-attempt discovery on human submissions from held-out problems, with every discovery independently re-validated. With five training seeds per source and eight samples per program, both sources double the base model's discovery rate, and at equal example counts they are indistinguishable (mutation minus human: $+0.6$ points per sample, 95\% CI $[-2.2, 3.5]$). Under equal token budgets, where longer mutation witnesses buy fewer training steps, human data are ahead by 3--5 points per sample and 14--16 points in pass@8. Single-seed, single-sample comparisons, by contrast, swung between apparent human advantages and parity. We also find that supplied input validators omit stated constraints on 5 of 75 training problems, admitting invalid ``counterexamples'' into training data, and that an LLM asked to inject realistic bugs yields verified, exposable bugs for under 10\% of example-passing edits. \pend{[Test-split results pending.]} We release code, split manifests, validator supplements and audit records.
 \keywords{Counterexample generation \and Software testing \and Competitive programming \and Large language models \and Training data}
 \end{abstract}
 
@@ -30,8 +30,9 @@ We study this question under controlled conditions. Our contributions are:
 \begin{enumerate}
 \item \textbf{A matched, verified data pipeline.} From CodeContests+~\cite{wang2025codecontestsplus}, built on CodeContests~\cite{li2022alphacode}, we build human-source and mutation-source training sets with identical problem coverage and example counts, where every training target is a validator-accepted input on which two references agree and the candidate exits normally with a wrong answer.
 \item \textbf{A validator audit.} We show that supplied input validators omit stated constraints on 5 of 75 training problems (and one further excluded problem), that such invalid inputs reach training data, and that correcting a single invalid example materially changes a downstream comparison.
-\item \textbf{A controlled source comparison} under three budget definitions---equal examples, equal target tokens, and equal full-sequence tokens---with fully audited discoveries and explicit cost accounting.
-\item \textbf{A variance analysis} showing that, at the scale typical of such studies, training-run and sampling variance are comparable to the source effect, with recommendations for evaluation design. \pend{[Pending multi-seed results.]}
+\item \textbf{A controlled source comparison} under three budget definitions---equal examples, equal target tokens, and equal full-sequence tokens---with five training seeds per equal-example source, eight samples per evaluation program and fully audited discoveries. Sources are equivalent per example, but human data are more efficient per token.
+\item \textbf{A variance analysis} showing that single-seed, single-sample comparisons at this scale are dominated by training-run and sampling noise, and that mutation-trained runs vary 3.5$\times$ more across seeds than human-trained ones.
+\item \textbf{A construction-yield comparison} of human, mutation and LLM-injected bugs under one verified pipeline.
 \end{enumerate}
 
 \section{Related Work}
@@ -112,7 +113,7 @@ No condition equalises all axes simultaneously (Table~\ref{tab:budget}).
 
 \paragraph{Multi-seed, multi-sample protocol.} Because single-run comparisons cannot resolve effects of the observed size, our main analysis (frozen before any of its runs) trains \emph{five} seeds per equal-example source with byte-identical data and recipe, and draws $k=8$ first-attempt samples per evaluation program from every model. The primary metric is the problem-mean per-sample discovery rate: the mean over problems of the fraction of (program, sample) pairs that yield a verified counterexample. We also report problem-mean pass@8. Every sample is judged independently by the unchanged judge, and every distinct positive (program, input) is re-checked by the independent oracle with 20 repeats. Source contrasts average the five seeds within each source. Uncertainty comes from a two-level bootstrap that resamples problems (paired across sources) and then seeds within each source, plus an exact sign-flip permutation test over the 19 problem-level differences. Token-cap models (single seed) and the untrained base model are evaluated with the same protocol as secondary references.
 
-\paragraph{Compute.} The original runs used a Colab A100. The additional seeds were trained on a 16\,GB RTX 4090 Laptop GPU, where the original trainer does not fit because it materialises full-vocabulary fp32 logits for every position of sequences up to 7{,}557 tokens. The local trainer computes logits only at completion positions, which leaves the objective unchanged. The loss matches the original bit for bit on real training rows, and gradient differences (1.3--1.6\% relative) equal the original trainer's own bf16 rounding noise under a shape-only perturbation (1.2--1.5\%). All $k$-sample inference for every model uses the same local GPU, merged adapters and identical sampling settings.
+\paragraph{Compute.} The original runs used a Colab A100. The additional seeds were trained on a 16\,GB RTX 4090 Laptop GPU, where the original trainer does not fit because it materialises full-vocabulary fp32 logits for every position of sequences up to 7{,}557 tokens. The local trainer projects only completion positions through the frozen output layer, in checkpointed chunks, which leaves the objective unchanged. On real training rows its loss matches the original to within $1.4\times10^{-7}$ relative, and gradient differences (1.3--1.6\% relative) equal the original trainer's own bf16 rounding noise under a shape-only perturbation (1.2--1.5\%). Local runs reproduce the A100 run's exposure exactly (663 forwards, 998{,}019 input and 81{,}630 target tokens for human data). All $k$-sample inference for every model uses the same local GPU, merged adapters and identical sampling settings.
 
 \begin{table}[t]
 \centering
@@ -133,34 +134,64 @@ Full cap 1M & Human & 166 & 81{,}654 & 999{,}716 \\
 \end{table}
 
 \section{Results}
+\subsection{Single runs are not enough}
+Our first comparisons used one training seed and one sample per program (Table~\ref{tab:single}). All three point estimates favoured the human source, and before the validator correction the target-cap comparison (16 vs.\ 4 discoveries) even excluded zero. After correcting five witnesses it became 11 vs.\ 6 and no longer did. Across six human-source runs on nearly identical data, first-attempt discoveries ranged from 10 to 16 of 112. With a base rate near 10\% and 112 programs, a single-seed, single-sample design has 80\% power only for differences of roughly 11 points. We therefore treat Table~\ref{tab:single} as development results and base our conclusions on the frozen multi-seed protocol.
+
 \begin{table}[t]
 \centering
-\caption{First-attempt discoveries on 112 held-out human submissions (19 problems), single seed. All positives pass independent audits. $\Delta$: mutation minus human, equal-weight problem mean, percentage points; CI: paired problem bootstrap.}
-\label{tab:results}
+\caption{Development results: one seed, one sample per validation program (112 programs, 19 problems). All positives pass independent audits. $\Delta$: mutation minus human, equal-weight problem mean (pp); CI: paired problem bootstrap.}
+\label{tab:single}
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
 Budget & Human & Mutation & $\Delta$ (pp) & 95\% CI \\
 \midrule
 Equal examples & 14 & 12 & $-1.75$ & $[-8.77, 5.26]$ \\
 Target cap 80k & 11 & 6 & $-4.82$ & $[-10.53, 0.88]$ \\
-Full cap 1M & 13 & \pend{--} & \pend{--} & \pend{--} \\
+Full cap 1M & 13 & 9 & $-3.51$ & $[-10.53, 3.51]$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:results} shows that human-source training finds at least as many counterexamples as mutation-source training under every completed budget, but no single-seed comparison excludes zero. At equal example counts, mutation-trained inference also generates 13{,}787 tokens versus 2{,}576 for human-trained inference (5.4$\times$), with five outputs reaching the length cap; mutation training thus costs more at both training and inference time without a measurable benefit.
+\subsection{Equal examples: no measurable source effect}
+Table~\ref{tab:main} reports the multi-seed validation results. Both sources double the base model's per-sample discovery rate and more than triple its pass@8. At equal example counts the two sources are indistinguishable: mutation minus human is $+0.56$ points per sample (two-level bootstrap 95\% CI $[-2.19, 3.51]$, sign-flip $p=0.66$; mutation better on 8 problems, human on 7) and $-4.12$ points in pass@8 ($[-11.05, 2.28]$, $p=0.16$). Across all validation models, every one of the 400 distinct positive (program, input) pairs was re-checked: 394 are confirmed by the independent oracles with 20 normal-exit wrong-answer repeats, and the six that fall outside the oracles' input bounds are not counted.
 
-\paragraph{Sensitivity to label errors.} Before the validator correction (Section~\ref{sec:audit}), the target-cap comparison yielded 16 vs.\ 4 discoveries with an interval excluding zero. The corrected data differ by repairing one invalid human witness (present three times in that multiset) and four further witnesses. The corrected comparison, 11 vs.\ 6, no longer excludes zero. Either the original effect partly depended on noisy labels, or run-to-run variance at this scale is large; both readings argue against single-seed conclusions.
+Training-seed variance differs by source. The between-seed standard deviation of the per-sample rate is 0.38 points for human training and 1.34 points for mutation training, whose five seeds range from 9.65\% to 12.83\%. The original single mutation run (Table~\ref{tab:single}) is the best of its five seeds, and the worst mutation seed is below every human seed. The large inference-cost gap observed in the single runs (5.4$\times$ more generated tokens for mutation) also does not replicate: generated tokens per sample vary more between seeds of the same source (26--67 for human, 35--84 for mutation) than between sources (means 48 and 52).
 
-\paragraph{Run-to-run variance.} Across six human-source training runs on nearly identical data (before and after correction, three budgets), first-attempt discoveries were 10, 14, 16, 11, 14 and 13 out of 112. This spread is as large as the source differences in Table~\ref{tab:results}. With a base rate near 10\% and 112 programs per arm, the standard error of a difference in proportions is about 4 points, so a single-seed, single-sample design has 80\% power only for differences of roughly 11 points. \pend{\todo{Replace with multi-seed, $k$-sample estimates and seed-level intervals.}}
+\begin{table}[t]
+\centering
+\caption{Multi-seed validation results ($k=8$ samples for each of 112 programs; audited discoveries). Equal-example rows give the mean over five seeds with the range in parentheses; token-cap rows are single seeds. Tokens: generated tokens per sample.}
+\label{tab:main}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Training & Source & Per-sample (\%) & pass@8 (\%) & Tokens \\
+\midrule
+None (base) & -- & 5.26 & 9.65 & 29 \\
+Equal examples & Human & 10.89 (10.36--11.29) & 35.9 (34.2--38.2) & 48 \\
+ & Mutation & 11.45 (9.65--12.83) & 31.8 (27.2--36.0) & 52 \\
+Target cap 80k & Human & 10.80 & 42.5 & 85 \\
+ & Mutation & 6.14 & 26.3 & 82 \\
+Full cap 1M & Human & 11.18 & 39.5 & 37 \\
+ & Mutation & 8.11 & 25.4 & 41 \\
+\bottomrule
+\end{tabular}
+\end{table}
 
-\pend{\todo{Per-problem and bug-category analysis; which human bugs are found only by human-trained models.}}
+\subsection{Equal tokens: human data are more efficient}
+When training is limited by tokens rather than examples, the human source is clearly ahead. Under the target-token cap, mutation minus human is $-4.66$ points per sample (problem bootstrap $[-8.50, -1.10]$, $p=0.03$; human better on 11 problems, mutation on 2) and $-16.2$ points in pass@8 ($[-27.6, -5.3]$). Under the full-token cap the differences are $-3.07$ ($[-6.03, -0.55]$, $p=0.046$) and $-14.0$ points ($[-21.1, -7.0]$). These are single seeds, so the intervals do not include training-seed variance. The per-sample gaps are, however, 2.2 and 3.4 times the combined between-seed standard deviation of the equal-example runs (1.39 points). Because mutation witnesses are longer, an equal token budget buys the mutation source only 40\% (target cap) or 92\% (full cap) of the human source's optimizer steps. Mutation data are therefore no better per example and worse per token.
+
+\subsection{Which bugs are found?}
+We relate discovery to bug difficulty, measured as the fraction of official tests on which each validation program fails, and split the 112 programs into terciles (failing on fewer than 16\%, 16--40\% and more than 40\% of tests). For every trained model the discovery rate is lowest on the hardest-to-expose tercile and highest on the easiest. For the five-seed averages it is 6.7, 6.7 and 19.2\% for human training and 5.8, 6.7 and 21.7\% for mutation training; Spearman correlations with detectability are 0.32 and 0.33. Neither source specialises in hard bugs: of the 112 programs, 47 are found by both five-seed ensembles, 9 only by human-trained models, 7 only by mutation-trained models and 49 by neither. The 49 programs that no equal-example model exposes in 80 attempts (40 per source) mark the limit of first-attempt generation at this scale.
+
+\subsection{Held-out test problems}
+\pend{\todo{Test-split results ($k=8$, 120 programs on 22 test problems), frozen protocol \texttt{test-evaluation-v4}.}}
 
 \section{Discussion and Limitations}
-Our evidence so far suggests that mutation-sourced training is not a free substitute for human mistakes: at matched coverage it is more expensive and never better on authentic bugs, although we cannot yet claim a significant advantage for human data. The mutation family is narrow (single operator or constant edits from one parent per problem); richer mutation operators or model-sampled bugs may close the gap. The evaluation covers 19 validation problems and C++ only; results are first-attempt and do not use execution feedback. Public problems may appear in pretraining data. Validators and references can be wrong, as our audit shows; we treat inherited correctness labels as evidence to recheck rather than ground truth.
+\paragraph{What the source changes.} At matched examples, single-edit mutations teach first-attempt counterexample generation about as well as human mistakes, including on the human mistakes that are hardest to expose. The difference lies in efficiency and stability. Mutation witnesses are longer, so a fixed token budget buys fewer mutation examples, and mutation-trained runs vary more across seeds. For practitioners this suggests that mutations are an adequate substitute when examples are plentiful, but that human submissions give more signal per training token. Our development results also show how easily a single run suggests a source effect: three single-seed comparisons favoured human data, and one excluded zero before a label correction.
+
+\paragraph{Limitations.} The mutation family is narrow (single operator or constant edits from one parent per problem), and our LLM-injected bugs were too few to train on, so richer synthetic sources remain untested as training data. Token-cap conditions have one seed each. Evaluation covers first attempts without execution feedback, C++ programs and 19 validation problems \pend{(plus 22 test problems)}; held-out programs are the consistent human submissions that our builder could verify, which excludes bugs no generator input exposes. Public problems may appear in pretraining data. Validators and references can be wrong, as our audit shows; we treat inherited correctness labels as evidence to recheck rather than ground truth.
 
 \section{Conclusion}
-We presented a controlled study of training-bug sources for counterexample generation, together with a validator audit showing that invalid training targets slip through standard pipelines and can change conclusions. \pend{\todo{Final conclusion after multi-seed and test-split results.}}
+We presented a controlled, multi-seed study of training-bug sources for counterexample generation. Human mistakes and single-edit mutations are equally useful per example, but human data are more useful per token and give more stable training. Two methodological findings matter beyond this comparison: supplied validators admit invalid training targets that can change conclusions, and single-seed, single-sample evaluations at this scale cannot resolve source effects of a few points. \pend{\todo{Final sentence after the test split.}}
 
 \paragraph{Reproducibility.} Code, configurations, split manifests, validator supplements and per-finding audit records will be released at \todo{public URL}, subject to dataset licences.
 
