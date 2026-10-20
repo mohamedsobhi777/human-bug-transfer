@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."
 PILOT=../counterexample-search-rl/outputs/online-rloo-lr-pilot-v1
 until grep -q PILOT_TRAINING_COMPLETE $PILOT/run.log; do
-  grep -q Traceback $PILOT/run.log && { echo "PILOT_FAILED"; exit 1; }
+  sed -n '/PILOT_RESTART/h; /PILOT_RESTART/!H; ${x;p}' $PILOT/run.log | grep -q Traceback && { echo "PILOT_FAILED"; exit 1; }
   sleep 60
 done
 PY=../counterexample-search-rl/outputs/local-gpu-env-v1/bin/python
