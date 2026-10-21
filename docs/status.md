@@ -1,4 +1,4 @@
-# Current source-transfer state — 2026-10-20
+# Current source-transfer state — 2026-10-21
 
 The Codex session that ran this project stopped on 2026-10-11 at its usage limit; work resumed on 2026-10-20 with Claude Code.
 
@@ -33,6 +33,20 @@ Mutation − human: per-sample +0.56 pp, two-level bootstrap 95% [−2.19, 3.51]
 | mutation seeds (5) | 14.02–15.85% (mean 14.97%) | 38.8–41.2% (mean 40.4%) | 52 |
 
 Pre-registered primary contrast (mutation − human, audited per-sample): −2.69 pp, two-level bootstrap 95% [−6.17, 0.63], sign-flip p = 0.11; pass@8 −5.21 pp [−14.12, 2.88], p = 0.22. Every human seed beats every mutation seed, but problems split 11 human / 9 mutation / 2 tied, so the interval includes zero. Reports: `reports/source-multiseed-v4-test-analysis.json`, `reports/source-multiseed-v4-test-findings-audit.json`; [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/nzvguasd). Secondary token-cap models on test (single seeds, `reports/token-cap-k-sample-contrasts-v4-test.json`): target cap human 18.71% vs mutation 10.42% (−8.30 pp, problem bootstrap [−13.92, −3.33], p = 0.003), replicating validation; full cap 16.88% vs 15.42% (−1.46 pp [−7.12, 3.84], p = 0.64), not replicating.
+
+**Token-cap multiseed replication complete (`configs/token-cap-multiseed-v5.json`, frozen 2026-10-20 before any run).** Four new seeds per cap condition (16 models, local RTX 4090), evaluated with the v4 k=8 protocol on validation and test. All test positives are confirmed by third-reference audits; on validation 760 distinct positives are confirmed and 14 fall outside oracle bounds. One mutation-target training run ran out of memory while another process held 3.5 GiB of GPU memory. Its partial result was discarded, and it was retrained from scratch with the same bundle after the GPU was free. Five-seed means (audited per sample / pass@8):
+
+| split | human target | mutation target | human full | mutation full |
+|---|---|---|---|---|
+| validation | 9.66% / 35.4% | 6.64% / 23.9% | 11.10% / 33.7% | 9.32% / 28.1% |
+| test | 18.84% / 46.9% | 10.32% / 29.5% | 17.70% / 44.5% | 14.45% / 40.6% |
+
+**Primary (test, target cap, four new seeds only): mutation − human −8.58 pp, two-level bootstrap [−14.39, −3.81], sign-flip p = 1e-4; 17 problems human better, 2 mutation better.** Every human seed beats every mutation seed under the target cap on both splits. Secondary results:
+- Validation target cap, five seeds: −3.02 [−6.16, −0.08], p = 0.049.
+- Full cap, test, five seeds: −3.25 [−7.33, 0.22], p = 0.041.
+- Full cap, validation: −1.78 [−4.80, 1.01], p = 0.095.
+
+The first seeds' validation gaps were at the high end of the spread. Report: `reports/token-cap-multiseed-v5-analysis.json`; [W&B](https://wandb.ai/mohamedsobhi777/human-bug-transfer/runs/l0x1oesw). The paper now reports five seeds for every trained condition.
 
 **RL learning-rate pilot: negative** (`counterexample-search-rl/configs/online-rloo-lr-pilot-v1.json`, frozen). Eight RLOO rounds at lr 1e-5 and 5e-5 from the original human-source SFT model, each with a matched success-NLL control, evaluated on validation with this repository's v4 k=8 protocol: init 9.65%, RLOO 10.42% / 10.86%, NLL 10.96% / 11.07% audited per sample. RLOO beats neither init nor NLL at either lr (all problem-bootstrap intervals include zero), so the RL paper does not proceed; the result is reported in the Discussion of this paper. `counterexample-search-rl/reports/rloo-lr-pilot-v1.json`, [W&B](https://wandb.ai/mohamedsobhi777/counterexample-search-rl/runs/gnqgwjur).
 
