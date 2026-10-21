@@ -10,11 +10,12 @@ The repositories stay private until the user decides to publish (AGENTS.md, docs
 - [ ] Release URL for the manuscript's reproducibility paragraph (currently `\todo{public URL}`).
 - [ ] Author names and affiliations for the manuscript.
 
-## Licenses to verify
+## Upstream licenses (checked 2026-10-21)
 
-- [ ] CodeContests+ (problems, submissions, validators, checkers) — *verify* the dataset license and whether it permits redistributing derived records. Reports contain problem ids, hashes and generated inputs. The `outputs/verified-*` pools (not tracked) contain full submission sources.
-- [ ] Qwen3-4B — *verify* the license of the pinned revision `1cfa9a7208912126459214e8b04321603b3df60c` for adapter redistribution.
-- [ ] testlib (`../counterexample-search-rl/data/dependencies/testlib`, untracked) — *verify* its license before vendoring it.
+- **CodeContests+** (`ByteDance-Seed/Code-Contests-Plus`, `configs/ccplus.json`): the Hugging Face dataset card declares **CC BY 4.0**. A release must credit the dataset and indicate changes. The problems and submissions originate on Codeforces (via CodeContests, also CC BY 4.0; see `../counterexample-search-rl/docs/data-audit.md`). Releasing full submission sources (the untracked `outputs/verified-*` pools) therefore needs attribution and a check of platform-content rights. Releasing problem ids, hashes and generated inputs (what the tracked reports contain) avoids redistributing submissions.
+- **Qwen3-4B**: the model card declares **Apache-2.0**. Adapters are derivative weights, so include the license notice and state the modifications.
+- **testlib**: the repository is MIT-licensed. The vendored header v0.9.45 grants use, copying, modification and distribution "provided the above notices are retained" and that modifications are noted. Vendor it unmodified with its header.
+- [ ] Choose this project's code license. MIT or Apache-2.0 are both compatible with the above.
 
 ## Already in place
 
