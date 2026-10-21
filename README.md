@@ -1,8 +1,12 @@
 # From Synthetic Bugs to Human Mistakes: Transfer in Counterexample Generation
 
-**Status:** corrected equal-example human and mutation models are trained and independently verified (221 examples each across 59 tasks). Both completed the same 112-program first-attempt validation inference. All positive findings are independently audited: human 14/112 versus mutation 12/112. The problem-mean difference is inconclusive (95% descriptive interval includes zero); mutation inference uses 5.35 times as many generated tokens. All four corrected token-budget models are trained and verified; their common 112-program validation is resuming after a confirmed runtime loss, with preserved responses, exact checkpoint restoration and automatic local backups. The corrected target-token comparison is fully audited: human 11/112 versus mutation 6/112, with a descriptive problem-level interval that includes zero. The full-token comparison remains unfinished. Repeated seeds and broader evaluation remain outstanding. See [current status](docs/status.md).
+**Status (2026-10-21):** all experiments for the ICIPS 2026 manuscript are complete. Every trained condition has five seeds, evaluated with eight samples per program on 19 validation and 22 held-out test problems, and every discovery is independently audited.
+- **Equal examples:** human and mutation training are statistically indistinguishable (test −2.69 pp, 95% CI [−6.17, 0.63]).
+- **Equal training-target tokens:** human data are clearly better. In a pre-registered four-new-seed replication on test, mutation − human is −8.58 pp [−14.39, −3.81], p = 1e-4.
+- **Equal full-sequence tokens:** the gap is smaller and uncertain.
+- **Online RLOO pilot:** it did not improve on SFT.
 
-**Data correction (2026-10-11):** focused review of all 75 training problems led to four human-witness repairs and one mutation-witness repair on 260B and 1236A, preserving program identities. All 663 corrected candidate inputs pass the supplied validators plus applicable semantic supplements. New runs use separately versioned corrected exports; earlier runs remain development diagnostics. Further updates under the historical online protocol remain held.
+See [current status](docs/status.md) and the [experiment log](docs/experiment-log.md).
 
 ## Research question
 
@@ -26,9 +30,19 @@ This paper studies data provenance and transfer, not a new RL algorithm. It is c
 
 ## Publication status
 
-The manuscript uses a standard article layout for drafting. It is not yet formatted for conference submission. Author names and affiliations have not been supplied. The abstract is prospective and must be revised from verified results before submission.
+The manuscript in `paper/` uses the Springer LNNS (llncs) format, is 13 pages long, and is synced to Overleaf. It still needs author names, affiliations and a release URL. The repository is private. No public license has been selected, and dataset and model licenses must be checked before redistribution.
 
-No public license has been selected yet. Dataset and model licenses will be checked before redistribution. A public demo and open-source release are planned for later.
+## Demo
+
+`scripts/demo.py` attacks a C++ program on any of the 41 supported held-out problems; `--list` prints them. These problems have a verified judge: a validator, two agreeing accepted references and a checker. The fine-tuned model samples inputs with the evaluation prompt and settings. The unchanged judge checks each one and reports the first input that makes the program give a wrong answer. Requires Docker and a CUDA GPU:
+
+```
+PY=../counterexample-search-rl/outputs/local-gpu-env-v1/bin/python
+HF_HUB_OFFLINE=1 $PY scripts/demo.py --problem 691_D --example 4 --samples 4   # a recorded human submission
+HF_HUB_OFFLINE=1 $PY scripts/demo.py --problem 691_D --program my_solution.cpp
+```
+
+Demo results are judge-verified but not independently audited. The sandbox is not hardened for public multi-tenant use.
 
 ## Current executable work
 
