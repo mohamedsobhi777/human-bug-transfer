@@ -27,5 +27,5 @@ The repositories stay private until the user decides to publish (AGENTS.md, docs
 ## Before tagging a release
 
 - [ ] Replace absolute or sibling-relative paths (`../counterexample-search-rl`) with the pinned harness dependency.
-- [ ] Add a top-level reproduction guide: environment, data download, pool construction, training, k-sample evaluation, analysis.
-- [ ] Re-run the test suite in a fresh clone.
+- [x] Reproduction guide: `docs/reproduce.md` (fresh-clone run still outstanding).
+- [ ] Re-run the test suite in a fresh clone (in place on 2026-10-21: 17 passed here; 201 passed, 1 skipped in the harness).

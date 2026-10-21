@@ -6,7 +6,7 @@
 - **Equal full-sequence tokens:** the gap is smaller and uncertain.
 - **Online RLOO pilot:** it did not improve on SFT.
 
-See [current status](docs/status.md) and the [experiment log](docs/experiment-log.md).
+See [current status](docs/status.md), the [experiment log](docs/experiment-log.md), the [reproduction guide](docs/reproduce.md) and the [release checklist](docs/release-checklist.md).
 
 ## Research question
 
