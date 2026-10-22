@@ -30,7 +30,7 @@ This paper studies data provenance and transfer, not a new RL algorithm. It is c
 
 ## Publication status
 
-The manuscript in `paper/` uses the Springer LNNS (llncs) format, is 13 pages long, and is synced to Overleaf. It still needs author names, affiliations and a release URL. The repository is private. No public license has been selected, and dataset and model licenses must be checked before redistribution.
+The manuscript in `paper/` uses the Springer LNNS (llncs) format, is 13 pages long, and is synced to Overleaf. It still needs author names, affiliations and a release URL. The repository is private. The code is MIT-licensed (`LICENSE`); upstream data, model and testlib licenses are listed in `docs/release-checklist.md`.
 
 ## Demo
 

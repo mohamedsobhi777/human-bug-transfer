@@ -4,18 +4,18 @@ The repositories stay private until the user decides to publish (AGENTS.md, docs
 
 ## Decisions for the user
 
-- [ ] Publish `human-bug-transfer` and `counterexample-search-rl` (the shared harness it depends on), or a single merged artifact repository.
-- [ ] Code license (none selected).
+- [ ] (2026-10-22: user chose to stay private for now.) Publish `human-bug-transfer` and `counterexample-search-rl` (the shared harness it depends on), or a single merged artifact repository.
+- [x] Code license: MIT.
 - [ ] Whether to release trained LoRA adapters (about 130 MB each). At minimum this means the human and mutation equal-example seed 20261010 adapters used by the demo.
 - [ ] Release URL for the manuscript's reproducibility paragraph (currently `\todo{public URL}`).
-- [ ] Author names and affiliations for the manuscript.
+- [ ] Author names and affiliations for the manuscript (the user will add them on Overleaf; pull before any push).
 
 ## Upstream licenses (checked 2026-10-21)
 
 - **CodeContests+** (`ByteDance-Seed/Code-Contests-Plus`, `configs/ccplus.json`): the Hugging Face dataset card declares **CC BY 4.0**. A release must credit the dataset and indicate changes. The problems and submissions originate on Codeforces (via CodeContests, also CC BY 4.0; see `../counterexample-search-rl/docs/data-audit.md`). Releasing full submission sources (the untracked `outputs/verified-*` pools) therefore needs attribution and a check of platform-content rights. Releasing problem ids, hashes and generated inputs (what the tracked reports contain) avoids redistributing submissions.
 - **Qwen3-4B**: the model card declares **Apache-2.0**. Adapters are derivative weights, so include the license notice and state the modifications.
 - **testlib**: the repository is MIT-licensed. The vendored header v0.9.45 grants use, copying, modification and distribution "provided the above notices are retained" and that modifications are noted. Vendor it unmodified with its header.
-- [ ] Choose this project's code license. MIT or Apache-2.0 are both compatible with the above.
+- [x] Code license: MIT (chosen by the user 2026-10-22; `LICENSE` in both repositories). It covers this project's code only, not the upstream data, model weights or testlib.
 
 ## Already in place
 
